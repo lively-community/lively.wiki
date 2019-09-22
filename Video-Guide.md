@@ -1,3 +1,9 @@
+## Video Wallpaper
+Lively can play any video files as system wallpaper, navigate to Type & select Video to set video as wallpaper.
+
+Turn any of these media files into wallpaper:-
+
+_(*.wmv; *.3g2; *.3gp; *.3gp2; *.3gpp; *.amv; *.asf;  *.avi; *.bin; *.cue; *.divx; *.dv; *.flv; *.gxf; *.iso; *.m1v; *.m2v; *.m2t; *.m2ts; *.m4v;*.mkv; *.mov; *.mp2; *.mp2v; *.mp4; *.mp4v; *.mpa; *.mpe; *.mpeg; *.mpeg1; *.mpeg2; *.mpeg4; *.mpg; *.mpv2; *.mts; *.nsv; *.nuv; *.ogg; *.ogm; *.ogv; *.ogx; *.ps; *.rec; *.rm; *.rmvb; *.tod; *.ts; *.tts; *.vob; *.vro; *.webm")_
 ## Video Player Setup
 Currently lively supports these videoplayers for wallpaper:
 * Microsoft Media Foundation 
@@ -13,6 +19,7 @@ https://www.codecguide.com/windows_media_codecs.htm
 Media foundation has some resolution limitation & issues in older version of windows, if having issue/want better control then switch to Mediakit.
 #### Mediakit
 Mediakit can any mediaplayer under Directshow, you can use any external codec pack of your choice ( LAV, ffdshow, K-Lite codec pack...).
+
 I recommend LAV, download the latest release from: https://github.com/Nevcairiel/LAVFilters/releases
 
 LAV is very powerful, Once installed search for "LAV Video Configuration" in startmenu to access LAV settings.
