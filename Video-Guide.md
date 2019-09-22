@@ -1,8 +1,9 @@
 ## Video Player Setup
-Currently lively supports these videoplayers 
+Currently lively supports these videoplayers for wallpaper:
 * Microsoft Media Foundation 
 * Mediakit (Directshow)
-Under settings videoplayer can be switched realtime, if switching fails try restarting lively.
+
+Under settings videoplayer can be switched realtime during playback, if switching fails try restarting lively.
 
 #### Microsoft Media Foundation
 Media Foundation comes installed with Windows unless you are using special version of Windows like Windows N.
