@@ -4,7 +4,7 @@
 * [GIF Wallpaper][gif]
 * Web Wallpaper
   * [Cef][web_cef]
-  * [System Audio Data][web_audio]
+  * [Audio Data][web_audio]
 
 [installation]: https://github.com/rocksdanister/lively/wiki/Installation
 [video]: https://github.com/rocksdanister/lively/wiki/Video-Guide
