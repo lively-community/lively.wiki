@@ -7,7 +7,8 @@ Namely two reasons:
 * System audio visualiser.
 
 #### --allow-file-access-from-files
-Web browsers block local disk file access to webpages for security reasons, inorder to make html files on disk work offline it is required to either set up a server or use the browser flag --allow-file-access-from-files. The flag option is highly dangerous because it exposes all your disk data to the webpage.
+Web browsers block local disk file access to webpages for security reasons, inorder to make html files on disk work offline it is required to either set up a server or use the browser flag --allow-file-access-from-files. The flag option is highly dangerous because it exposes all your disk data to the website.
+
 There is a third option, you can make a custom function that scans the subdirectories of the parent html and load only the required files which is what lively is doing with Cefsharp using `RegisterScheme()` function that came with it.
 
 #### System audio visualiser
