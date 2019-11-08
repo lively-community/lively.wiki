@@ -4,11 +4,11 @@ Shaders are code run on the gpu. Currently lively uses web browser to run glsl s
 ### Shadertoy link
 Lively supports shadertoy.com link loading.
  
-_In Type page select "Website" & enter the link, eg: [The Drive Home](https://www.shadertoy.com/view/MdfBRX)_
+`In Type page select "Website" & enter the link, eg: [The Drive Home](https://www.shadertoy.com/view/MdfBRX)`
 
 Initial network connection is required to load the webpage, lively will launch the shadertoy page in fullscreen mode.
 
-As library is meant for offline files, it is not allowed to create url type wallpaper in Library; Once loaded the page will run the next time you launch lively as usual.
+As library is meant for offline files, it is not allowed to create url type wallpaper in Library; Once loaded the page will run the next time you launch lively just like other wallpapers.
 
 ### Offline Shaders
 The included "Hexagone by BigWING" is a shadertoy shader converted to offline using [glslCanvas](https://github.com/patriciogonzalezvivo/glslCanvas) library, check it out. 
