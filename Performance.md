@@ -3,7 +3,7 @@ It depends on the wallpaper, lively itself is lightweight.
 Every gpu, including Intel HD graphics have dedicated hardware to process video - so video wallpapers should be the least heavy to run.(provided you are playing supported video file by your hardware, if working correctly taskmanager will show it as Video in GPU Engine section).
 Web wallpapers & application wallpapers it depends on its contents.
 
-_Regardless of wallpaper type, lively will completetly pause the playback of the wallpaper when fullscreen apps or games run - weather its a web, application, video wallpaper._
+_Regardless of wallpaper type, lively will completetly pause the playback of the wallpaper when fullscreen apps or games run._
 
 Optionally lively has other options:-
 1. Pause wallpaper based on running application.
