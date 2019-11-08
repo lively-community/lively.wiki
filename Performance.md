@@ -17,8 +17,8 @@ Every cpu & gpu runs at various clockspeed based on performance demand, for exam
 _So high gpu or cpu usage can be due to low clockspeed, better to use utility like gpu-z to observe both clockspeed & usage._
 
 If you are still worried about performance, I recommend the following Wallpaper Playback settings:
-* Other Application Fullscreen -> Pause
-* Other Application Focused -> Pause or Kill
+* Other Application Fullscreen -> Pause or Kill
+* Other Application Focused -> Pause
 * Display Pause Rule(multiple screen system) -> All Display(s)
 * Pause Algorithm -> Foreground Process
  
