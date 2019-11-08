@@ -1,5 +1,4 @@
 ## Overview
-This wiki is still under constructions & constantly updated, some pages will be incomplete/blank.
 * [Home][home]
 * [Getting Started][setup]
 * [Video Wallpaper][video]
