@@ -2,7 +2,8 @@
 Lively is a native windows WPF application.
 
 Open in visual studio 2019 & let nuget package manage import the necessary libraries.
-.NET 4.7.2 development files are required. 
+
+**.NET 4.7.2 developer pack is required. **
 
 ### Cef Browser
 Cefsharp is a windowsform application, build process is similar to lively; once build copy the extracted folder to **external/cef**
