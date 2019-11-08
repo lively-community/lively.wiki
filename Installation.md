@@ -1,1 +1,16 @@
-...
+## System Requirement
+OS: Windows 10, 8.1, 7
+Processor: Intel i3 or equivalent
+Memory: 2048 MB RAM 
+Graphics: HD Graphics 3000 or above  
+DirectX: Version 10 or above  
+Storage: 512 MB available space  
+ 
+## Setup
+Lively is portable(require no installation), just extract the .zip file & open livelywpf.
+
+If enabled make sure to uncheck "Run on System start" to delete entry before uninstalling or delete the shortcut in the windows startup folder.
+
+### Windows settings
+Open “This PC”(My Computer)-> Right-click -> Properties -> Advanced System Settings -> Performance -> Settings-> Enable "Animate controls and elements inside windows" & Apply. 
+For windows 7 just enable "Adjust for best appearance."
