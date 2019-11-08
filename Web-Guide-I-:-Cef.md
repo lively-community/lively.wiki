@@ -14,3 +14,5 @@ There is a third option, you can make a custom function that scans the subdirect
 #### System audio visualiser
 cscore is used to analyse the sound coming from the system and this data is sent to the webpage using chrimium's ipc,
 Just call `livelyAudioListener(audioArray)` in javascript file; Check out Audio documentation for more details.
+
+_Error/debug information for the loaded webpage will be saved in debug.log located at external/cef/ folder, access the file after closing the wallpaper._
