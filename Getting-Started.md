@@ -13,4 +13,7 @@ If enabled make sure to uncheck "Run on System start" to delete entry before uni
 
 ### Windows settings
 Open “This PC”(My Computer)-> Right-click empty area -> Properties -> Advanced System Settings -> Performance -> Settings-> Enable "Animate controls and elements inside windows." & Apply. 
+
 For windows 7 just enable "Adjust for best appearance." & Save.
+
+Certain video features require additional codec installation, [Check the video guide.](https://github.com/rocksdanister/lively/wiki/Video-Guide)
