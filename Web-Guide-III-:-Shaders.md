@@ -2,8 +2,12 @@
 Shaders are code run on the gpu. Currently lively uses web browser to run glsl shaders, native hlsl shader support is planned for future release.
 
 ### Shadertoy link
-Lively supports shadertoy.com link loading; in Type page select "Website" & enter the link, eg: [The Drive Home](https://www.shadertoy.com/view/MdfBRX)
+Lively supports shadertoy.com link loading.
+ 
+_In Type page select "Website" & enter the link, eg: [The Drive Home](https://www.shadertoy.com/view/MdfBRX)_
+
 Initial network connection is required to load the webpage, lively will launch the shadertoy page in fullscreen mode.
+
 As library is meant for offline files, it is not allowed to create url type wallpaper in Library; Once loaded the page will run the next time you launch lively as usual.
 
 ### Offline Shaders
