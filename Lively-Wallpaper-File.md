@@ -11,4 +11,4 @@ Application type wallpaper(unity, app, godot etc) will show a warning before sta
 
 Library is meant for offline files only, so certan wallpaper type such as _url_ will be unavailable. 
 
-Build in fully featured wallpaper editing software is planned for future release.
+_Build in fully featured wallpaper editing software is planned for future release._
