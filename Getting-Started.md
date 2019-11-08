@@ -4,8 +4,8 @@
 * Memory: 2048 MB RAM 
 * Graphics: HD Graphics 3000 or above  
 * DirectX: Version 10 or above  
-* Storage: 512 MB available space  
- Check the [Performance page](https://github.com/rocksdanister/lively/wiki/Performance) for additional information.
+* Storage: 512 MB available space 
+Check the [Performance page](https://github.com/rocksdanister/lively/wiki/Performance) for additional information.
 ## Setup
 Lively is portable(require no installation & administrator rights), just extract the .zip file & open livelywpf.exe
 
