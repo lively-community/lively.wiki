@@ -1,4 +1,5 @@
 This wiki is still under constructions & constantly updated, some pages will be incomplete/blank.
+### Index
 * [Home][home]
 * [Getting Started][setup]
 * [Video Wallpaper][video]
@@ -9,6 +10,10 @@ This wiki is still under constructions & constantly updated, some pages will be 
   * [Audio Data][web_audio]
   * [Shader][web_shader]
 * [Performance][perf]
+* [Common Problems][problems]
+* [Building][build]
+* [Todo list][todo]
+* [Contributing Guidelines][pull-request]
 
 [home]: https://github.com/rocksdanister/lively/wiki
 [setup]: https://github.com/rocksdanister/lively/wiki/Getting-Started
@@ -19,3 +24,7 @@ This wiki is still under constructions & constantly updated, some pages will be 
 [web_shader]: https://github.com/rocksdanister/lively/wiki/Web-Guide-III-:-Shaders
 [lively-zip]: https://github.com/rocksdanister/lively/wiki/Lively-Wallpaper-File
 [perf]: https://github.com/rocksdanister/lively/wiki/Performance
+[problems]: https://github.com/rocksdanister/lively/wiki/Common-Problems
+[build]: https://github.com/rocksdanister/lively/wiki/Building
+[todo]: https://github.com/rocksdanister/lively/wiki/Things-to-do
+[pull-request]: https://github.com/rocksdanister/lively/wiki/Contributing-Guidelines
