@@ -13,8 +13,8 @@ Lively is portable(require no installation & administrator rights), just extract
 If enabled make sure to uncheck "Run on System start" to delete entry before uninstalling or delete the shortcut in the windows startup folder.
 
 ### Windows settings
-Open “This PC”(My Computer)-> Right-click empty area -> Properties -> Advanced System Settings -> Performance -> Settings-> Enable "Animate controls and elements inside windows." & Apply. 
+_Open “This PC”(My Computer)-> Right-click empty area -> Properties -> Advanced System Settings -> Performance -> Settings-> Enable "Animate controls and elements inside windows." & Apply. _
 
-For windows 7 just enable "Adjust for best appearance." & Save.
+_For windows 7 just enable "Adjust for best appearance." & Save._
 
 Certain video features require additional codec installation, [Check the video guide.](https://github.com/rocksdanister/lively/wiki/Video-Guide)
