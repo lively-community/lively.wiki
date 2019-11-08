@@ -25,4 +25,5 @@
 [perf]: https://github.com/rocksdanister/lively/wiki/Performance
 [problems]: https://github.com/rocksdanister/lively/wiki/Common-Problems
 [build]: https://github.com/rocksdanister/lively/wiki/Building
+[todo]: https://github.com/rocksdanister/lively/wiki/Things-to-do
 [pull-request]: https://github.com/rocksdanister/lively/wiki/Contributing-Guidelines
