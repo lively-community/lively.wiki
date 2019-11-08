@@ -1,20 +1,23 @@
 ### What kind of system do I need to run lively?
 It depends on the wallpaper, lively itself is lightweight. 
-Every gpu, including Intel HD graphics have dedicated hardware to process video - so video wallpapers should be the least heavy to run.(provided you are playing supported video file by your hardware, if working correctly taskmanager will show it as Video in GPU Engine section).
+Every gpu, including Intel HD graphics have dedicated hardware to process video - so video wallpapers should be the least heavy to run.(provided you are playing supported video file by your hardware, if working correctly taskmanager will show it as **Video Decode** in **GPU Engine** section).
 Web wallpapers & application wallpapers it depends on its contents.
 
 _Regardless of wallpaper type, lively will completetly pause the playback of the wallpaper when fullscreen apps or games run._
 
 Optionally lively has other options:-
 1. Pause wallpaper based on running application.
-2. Play wallpaper only on desktop.
+2. Play wallpaper only on desktop. (Wallpaper Playback -> Other Application Focused -> Pause)
 3. Kill wallpaper(coming soon)
 
 **Just a quick note regarding taskmanager:-** Looking at Taskmanager cpu & gpu usage on the Processes tab can be misleading, because it is a relative measure based on clockspeed of the hardware(which is not shown for gpu, cpu you can check in Performance tab).
 
 Every cpu & gpu runs at various clockspeed based on performance demand, for example if the gpu is in low performance mode(usually on desktop, clockspeed 300mhz on my gtx 750) the gpu usage will be very high which is still normal & consumes less power.
-
 _So high gpu or cpu usage can be due to low clockspeed, better to use utility like gpu-z to observe both clockspeed & usage._
 
-
+If you are still worried about performance, I recommend the following Wallpaper Playback settings:
+* Other Application Fullscreen -> Pause
+* Other Application Focused -> Pause or Kill
+* Display Pause Rule(multiple screen system) -> All Display(s)
+* Pause Algorithm -> Foreground Process
  
