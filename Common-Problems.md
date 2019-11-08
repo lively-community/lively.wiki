@@ -12,7 +12,9 @@ The UI lag is something I noticed in certain systems. Its when the gpu downclock
 _(alternatively always running gpu in fullperformance mode is also a fix, not recommended.)_
 
 ### Antivirus warning/ Files missing?
-Some antivirus software's heuristics system will report lively as virus depending on its sensitivity, not a lot I can do here. _If you still wish to proceed exclude lively folder & exe in the antivirus software settings._
+Some antivirus software's heuristics system will report lively as virus depending on its sensitivity, not a lot I can do here. 
+
+**If you still wish to proceed exclude lively folder & exe in the antivirus software settings.**
  
 Lively is fully opensource, meaning the whole [code](https://github.com/rocksdanister/lively) is visible to anyone - you are free to audit/ build the software.
 
