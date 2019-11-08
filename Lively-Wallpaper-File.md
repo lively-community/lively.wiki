@@ -1,4 +1,4 @@
-## Lively Wallpaper File
+## .zip
 Currently the purpose of lively wallpaper file is for easy sharing of wallpaper. Just drag & drop the file into lively window and the wallpaper will get imported into library with live preview & details.
 
 Under the hood it is a compressed .zip file with _LivelyInfo.json_ metadata file.
