@@ -22,8 +22,9 @@ Certain video features require additional codec installation, [Check the video g
 ### High Contrast Mode
 High contrast mode in windows disables certain visual features, Lively will not be able to play wallpaper behind desktop icons if this windows feature is enabled.
 
-As a workaround I added an option to render the windows as bottom-most.
+As a workaround I added an option to render the windows as bottom-most(infront of icons).
 
 This feature was a last minute addition, have some weird behaviors that need fixing, if you want to try it then: 
 Open & close lively, goto:
+
 _Savedata/lively_config.json_ & Set WallpaperRendering to 1, save & open lively.
