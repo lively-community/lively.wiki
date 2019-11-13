@@ -18,3 +18,10 @@ Open “This PC”(My Computer)-> Right-click empty area -> Properties -> Advanc
 For windows 7 just enable "Adjust for best appearance" & Save.
 
 Certain video features require additional codec installation, [Check the video guide.](https://github.com/rocksdanister/lively/wiki/Video-Guide)
+
+### High Contrast Mode
+High contrast mode in windows disables certain visual features, Lively will not be able to play wallpaper behind desktop icons if this windows feature is enabled.
+
+As a workaround I added an option to render as bottom-most window, to enable this close lively Open _Savedata/lively_config.json_ & Set WallpaperRendering to 1 and save.
+
+This feature was a last minute addition, have some weird behaviors that need fixing.
