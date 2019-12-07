@@ -1,5 +1,5 @@
 ## System Requirement
-* OS: Windows 10, 8.1, 7
+* OS: Windows 10, 8.1
 * Processor: Intel i3 or equivalent
 * Memory: 2048 MB RAM 
 * Graphics: HD Graphics 3000 or above  
