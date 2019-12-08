@@ -26,4 +26,6 @@ LAV is very powerful, Once installed search for "LAV Video Configuration" in sta
 
 I recommend changing Hardware Decoder to DXVA2 for gpu video decoding(low cpu usage), if buggy switch back to None to do cpu decoding instead.
 
+After installing a codec, change video player to "DirectShow" in lively settings.
+
 If Lively is playing video using LAV while settings are changed, toggle Videoplayer from Mediakit -> Mediafoundation -> Mediakit to restart player with the new settings.
