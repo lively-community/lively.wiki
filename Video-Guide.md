@@ -17,7 +17,7 @@ If playback fails install the correct codec from
 https://www.codecguide.com/windows_media_codecs.htm
 
 Media foundation has some resolution limitation & issues in older version of windows, if having issue/want better control then switch to Mediakit.
-#### Mediakit
+#### Mediakit (DirectShow)
 Mediakit can any mediaplayer under Directshow, you can use any external codec pack of your choice ( LAV, ffdshow, K-Lite codec pack...).
 
 I recommend LAV, download the latest release from: https://github.com/Nevcairiel/LAVFilters/releases
