@@ -1,1 +1,29 @@
-...
+Using mpv player & youtube-dl lively can play video streams from youtube & other streaming sites as windows wallpaper.
+
+You can also use mpv player to play local video files, under "Video Player" select "mpv".
+
+### Setup:
+#### youtube-dl
+Download the latest release(youtube-dl.exe) from: [youtube-dl](https://github.com/ytdl-org/youtube-dl/releases)
+
+youtube-dl requires [Microsoft Visual C++ 2010 ](https://www.microsoft.com/en-US/download/details.aspx?id=5555) to run, install it if its not working.
+
+#### mpv player
+Download the newest mpv file from: [mpv player](https://sourceforge.net/projects/mpv-player-windows/files/32bit/)
+
+(its .7z file you will need [7-zip](https://www.7-zip.org/download.html) to open it)
+
+1. Right click downloaded mpv file, 7-zip -> Extract to...
+2. Open the extracted folder containing **mpv.exe** and copy everything to lively's
+ **/external/mpv/** folder.
+3. Copy **youtube-dl.exe** into the same folder.
+4. Video stream quality can be adjusted in "Settings" tab.
+### How to:
+Drag & drop youtube video link into lively window.
+
+For other video sites listed goto "Type" tab & select "Streams" under web wallpaper type.
+
+Supported sites: https://ytdl-org.github.io/youtube-dl/supportedsites.html
+
+##### Note:
+It will be your responsibility to keep youtube-dl updated, future youtube updates might break the program.
