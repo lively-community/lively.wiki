@@ -13,11 +13,12 @@ Download the newest mpv file from: [mpv player](https://sourceforge.net/projects
 
 (its .7z file you will need [7-zip](https://www.7-zip.org/download.html) to open it)
 
-1. Right click downloaded mpv file, 7-zip -> Extract to...
-2. Open the extracted folder containing **mpv.exe** and copy everything to lively's
+1. Make sure Lively version is 0.4 or above.
+2. Right click downloaded mpv file, 7-zip -> Extract to...
+3. Open the extracted folder containing **mpv.exe** and copy everything to lively's
  **/external/mpv/** folder.
-3. Copy **youtube-dl.exe** into the same folder.
-4. Video stream quality can be adjusted in "Settings" tab.
+4. Copy **youtube-dl.exe** into the same folder.
+5. Video stream quality can be adjusted in "Settings" tab.
 ### How to:
 Drag & drop youtube video link into lively window.
 
