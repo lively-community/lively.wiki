@@ -3,6 +3,7 @@ This wiki is still under constructions & constantly updated, some pages will be 
 * [Home][home]
 * [Getting Started][setup]
 * [Video Wallpaper][video]
+* [Youtube Wallpaper][y-tube]
 * [GIF Wallpaper][gif]
 * [Lively Wallpaper File][lively-zip]
 * Web Wallpaper
@@ -18,6 +19,7 @@ This wiki is still under constructions & constantly updated, some pages will be 
 [home]: https://github.com/rocksdanister/lively/wiki
 [setup]: https://github.com/rocksdanister/lively/wiki/Getting-Started
 [video]: https://github.com/rocksdanister/lively/wiki/Video-Guide
+[y-tube]: https://github.com/rocksdanister/lively/wiki/Youtube-Wallpaper
 [gif]: https://github.com/rocksdanister/lively/wiki/GIF-Guide
 [web_cef]: https://github.com/rocksdanister/lively/wiki/Web-Guide-I-:-Cef
 [web_audio]: https://github.com/rocksdanister/lively/wiki/Web-Guide-II-:-System-Audio-Data
