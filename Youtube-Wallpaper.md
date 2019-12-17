@@ -1,4 +1,4 @@
-Using mpv player & youtube-dl lively can play video streams from youtube & other streaming sites as windows wallpaper.
+Using mpv player & youtube-dl lively can play video streams from youtube & other websites as windows wallpaper.
 
 You can also use mpv player to play local video files, under "Video Player" select "mpv".
 
