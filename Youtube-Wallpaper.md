@@ -19,6 +19,7 @@ Download the newest mpv file from: [mpv player](https://sourceforge.net/projects
  **/external/mpv/** folder.
 4. Copy **youtube-dl.exe** into the same folder.
 5. Video stream quality can be adjusted in "Settings" tab.
+6. (optional) Can change default videoplayer for all files to mpv in "Settings"
 ### How to:
 Drag & drop youtube video link into lively window.
 
