@@ -4,10 +4,13 @@ Lively can play any video files as system wallpaper, navigate to Type & select V
 Turn any of these media files into wallpaper:-
 
 _(*.wmv; *.3g2; *.3gp; *.3gp2; *.3gpp; *.amv; *.asf;  *.avi; *.bin; *.cue; *.divx; *.dv; *.flv; *.gxf; *.iso; *.m1v; *.m2v; *.m2t; *.m2ts; *.m4v;*.mkv; *.mov; *.mp2; *.mp2v; *.mp4; *.mp4v; *.mpa; *.mpe; *.mpeg; *.mpeg1; *.mpeg2; *.mpeg4; *.mpg; *.mpv2; *.mts; *.nsv; *.nuv; *.ogg; *.ogm; *.ogv; *.ogx; *.ps; *.rec; *.rm; *.rmvb; *.tod; *.ts; *.tts; *.vob; *.vro; *.webm")_
+
+Lively can also stream videoclips from websites: [Streaming Guide](https://github.com/rocksdanister/lively/wiki/Youtube-Wallpaper)
 ## Video Player Setup
 Currently lively supports these videoplayers for wallpaper:
 * Microsoft Media Foundation 
 * Mediakit (Directshow)
+* External videoplayers: mpv
 
 Under settings videoplayer can be switched realtime during playback, if switching fails try restarting lively.
 
@@ -29,3 +32,15 @@ I recommend changing Hardware Decoder to DXVA2 for gpu video decoding(low cpu us
 After installing a codec, change video player to "DirectShow" in lively settings.
 
 If Lively is playing video using LAV while settings are changed, toggle Videoplayer from Mediakit -> Mediafoundation -> Mediakit to restart player with the new settings.
+
+#### Mpv
+Download the newest mpv file from: [mpv player](https://sourceforge.net/projects/mpv-player-windows/files/32bit/) (eg: mpv-i686-20191215-git-2dbe33c.7z)
+
+(its .7z file you will need [7-zip](https://www.7-zip.org/download.html) to open it)
+
+1. Make sure Lively version is 0.4 or above.
+2. Right click downloaded mpv file, 7-zip -> Extract to...
+3. Open the extracted folder containing **mpv.exe** and copy everything to lively's
+ **/external/mpv/** folder.
+4. Copy **youtube-dl.exe** into the same folder.
+5. In"Settings" under Video Player select "mpv"
