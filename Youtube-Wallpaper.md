@@ -29,3 +29,5 @@ Supported sites: https://ytdl-org.github.io/youtube-dl/supportedsites.html
 
 ##### Note:
 It will be your responsibility to keep youtube-dl updated, future youtube updates might break the program.
+
+[mpv](https://github.com/mpv-player) & [youtube-dl](https://github.com/ytdl-org/youtube-dl) are projects I'm not officially affiliated with, if you find issues with the software make a bug report directly.
