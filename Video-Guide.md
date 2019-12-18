@@ -44,5 +44,4 @@ Download the newest mpv file from: [mpv player](https://sourceforge.net/projects
 2. Right click downloaded mpv file, 7-zip -> Extract to...
 3. Open the extracted folder containing **mpv.exe** and copy everything to lively's
  **/external/mpv/** folder.
-4. Copy **youtube-dl.exe** into the same folder.
-5. In"Settings" under Video Player select "mpv"
+4. In"Settings" under Video Player select "mpv"
