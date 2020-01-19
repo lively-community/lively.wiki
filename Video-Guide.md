@@ -43,5 +43,5 @@ Download the newest mpv file from: [mpv player](https://sourceforge.net/projects
 1. Make sure Lively version is 0.4 or above.
 2. Right click downloaded mpv file, 7-zip -> Extract to...
 3. Open the extracted folder containing **mpv.exe** and copy everything to lively's
- **/external/mpv/** folder.
+ **Documents/Lively Wallpaper/external/mpv/** folder (create if does not exist)
 4. In"Settings" under Video Player select "mpv"
