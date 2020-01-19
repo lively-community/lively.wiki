@@ -3,7 +3,7 @@ Currently the purpose of lively wallpaper file is for easy sharing of wallpaper.
 
 Under the hood it is a compressed .zip file with _LivelyInfo.json_ metadata file.
 
-**It is recommended to use Lively wallpaper creator to create this file inorder to ensure compatibility with future versions of the software.**
+**It is recommended to use Lively to create this file inorder to ensure compatibility with future versions of the software.**
 
 For preview clip, gif file is used. [ezgif is a good site to convert videos to gif](https://ezgif.com/) 
 
