@@ -16,8 +16,16 @@ Download the newest mpv file from: [mpv player](https://sourceforge.net/projects
 1. Make sure Lively version is 0.4 or above.
 2. Right click downloaded mpv file, 7-zip -> Extract to...
 3. Open the extracted folder containing **mpv.exe** and copy everything to user's
- **Documents/Lively Wallpaper/external/mpv/** folder (create if does not exist.)
-4. Copy **youtube-dl.exe** into the same folder.
+  > Documents\Lively Wallpaper\external\mpv\ 
+
+folder (create if does not exist.)
+
+4. Copy **youtube-dl.exe** into the same folder; folder structure should look like this:
+
+> Documents\Lively Wallpaper\external\mpv\mpv.exe
+
+> Documents\Lively Wallpaper\external\mpv\youtube-dl.exe
+
 5. Video stream quality can be adjusted in "Settings" tab.
 6. (optional) Can change default videoplayer for all files to mpv in "Settings"
 ### How to:
