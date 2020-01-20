@@ -8,9 +8,16 @@
  
 Check the [Performance](https://github.com/rocksdanister/lively/wiki/Performance) page for additional information.
 ## Setup
-Lively is portable(require no installation & administrator rights), just extract the .zip file & open livelywpf.exe
+Default installation of lively does ot require administrator rights (recommended), 
 
-If enabled make sure to uncheck "Run on System start" to delete entry before uninstalling or delete the shortcut in the windows startup folder.
+while installing you will get option to select components to install; Lite version of lively only takes 40mb disk space.
+
+Plugins & wallpapers are located at user's
+> Documents/Lively Wallpaper
+
+folder.
+
+When uninstalling user will be prompted weather to delete this folder or not.
 
 ### Windows settings
 Open “This PC”(My Computer)-> Right-click empty area -> Properties -> Advanced System Settings -> Performance -> Settings-> Enable "Animate controls and elements inside windows" & Apply.
