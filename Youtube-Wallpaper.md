@@ -25,7 +25,9 @@ folder (create if does not exist.)
 > Documents\Lively Wallpaper\external\mpv\mpv.exe
 
 > Documents\Lively Wallpaper\external\mpv\youtube-dl.exe
-...
+
+etc...
+
 5. Video stream quality can be adjusted in "Settings" tab.
 6. (optional) Can change default videoplayer for all files to mpv in "Settings"
 ### How to:
