@@ -51,4 +51,6 @@ folder (create if does not exist.)
 
 > Documents\Lively Wallpaper\external\mpv\mpv.exe
 
+etc...
+
 5. In "Settings" under Video Player select "mpv"
