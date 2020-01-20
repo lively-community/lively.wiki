@@ -10,7 +10,7 @@ Check the [Performance](https://github.com/rocksdanister/lively/wiki/Performance
 ## Setup
 Default installation of lively does not require administrator rights (recommended). 
 
-While installing you will get option to select components to install; Lite version of lively only takes 40mb disk space.
+While installing you will get option to select components to install, minimal install only takes 40mb.
 
 Plugins & wallpapers are located at user's
 > Documents/Lively Wallpaper
