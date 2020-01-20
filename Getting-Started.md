@@ -17,7 +17,7 @@ Plugins & wallpapers are located at user's
 
 folder.
 
-When uninstalling user will be prompted weather to delete this folder or not.
+When uninstalling user will be prompted weather to delete this folder.
 
 ### Windows settings
 Open “This PC”(My Computer)-> Right-click empty area -> Properties -> Advanced System Settings -> Performance -> Settings-> Enable "Animate controls and elements inside windows" & Apply.
