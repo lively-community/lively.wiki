@@ -1,10 +1,10 @@
 ### Lively crashed, how do I share my problem?
-After crash the next time you launch lively you will be prompted with a message asking weather to _restore previously running wallpaper_ & the log file will be copied to ErrorLogs folder.
+After crash the next time you launch lively you will be prompted with a message asking weather to _restore previously running wallpaper_ & the log file will be copied to ErrorLogs folder (Documents/Lively Wallpaper)
 
 Share the log file(s) with detailed information on steps you took when the crash happened by either Raising an **Issue** on github (recommended) / sending email / social media.
 
 ### Video is glitchy/ Lively UI is laggy/ Video related issues?
-Change videoplayer from Mediafoundation to Directshow, install the codec & set hardware decoder to "**None/Software**".
+Change videoplayer from Mediafoundation to Directshow or mpv, install the codec & set hardware decoder to "**None/Software**".
 Follow complete instructions on [Video Guide.](https://github.com/rocksdanister/lively/wiki/Video-Guide)
 
 The UI lag is something I noticed in certain systems. Its when the gpu downclocks too much playing video thinking there is no load but the lively ui is fully gpu accelerated, resulting in laggy performance. 
