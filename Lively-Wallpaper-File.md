@@ -5,7 +5,7 @@ Under the hood it is a compressed .zip file with _LivelyInfo.json_ metadata file
 
 **It is recommended to use Lively to create this file inorder to ensure compatibility with future versions of the software.**
 
-For preview clip, gif file is used. [ezgif is a good site to convert videos to gif](https://ezgif.com/) 
+Lively can generate thumbnail and preview gif when opening wallpaper, after adding to library you can right click -> Export Lively .zip to generate this file.
 
 Application type wallpaper(unity, app, godot etc) will show a warning before starting.
 
