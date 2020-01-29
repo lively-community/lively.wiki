@@ -22,8 +22,6 @@ When uninstalling user will be prompted weather to delete this folder.
 ### Windows settings
 Open “This PC”(My Computer)-> Right-click empty area -> Properties -> Advanced System Settings -> Performance -> Settings-> Enable "Animate controls and elements inside windows" & Apply.
 
-For windows 7 just enable "Adjust for best appearance" & Save.
-
 Certain video features require additional codec installation, [Check the video guide.](https://github.com/rocksdanister/lively/wiki/Video-Guide)
 
 ### High Contrast Mode
