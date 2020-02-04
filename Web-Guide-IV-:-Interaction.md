@@ -57,7 +57,7 @@ LivelyProperties.json
 * [Checkbox](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#checkbox)
 #### Slider
 
-**Returns**: Integer.
+> **Returns**: Integer.
 ```javascript
 //LivelyProperties.json in wallpaper path
  {
@@ -73,7 +73,7 @@ LivelyProperties.json
 ```
 #### Textbox
 
-**Returns**: String.
+> **Returns**: String.
 
 Event is called each time a key is pressed.
 ```javascript
@@ -87,7 +87,7 @@ Event is called each time a key is pressed.
 ```
 #### Dropdown
 
-**Returns**: item array index, starting from 0
+> **Returns**: item array index, starting from 0
 ```javascript
 {
   "imgSelect": {
@@ -105,7 +105,7 @@ Event is called each time a key is pressed.
 ```
 #### Button
 
-**Returns**: value String.
+> **Returns**: value String.
 ```javascript
 "btnOK" : {
  "text" : "Click the "OK" button",
@@ -116,7 +116,7 @@ Event is called each time a key is pressed.
 ```
 #### Label
 
-**Returns**: value String.
+> **Returns**: value String.
 ```javascript
 {
  "label1": {
@@ -127,7 +127,7 @@ Event is called each time a key is pressed.
 ```
 #### Color Picker
 
-**Returns**: hex color string starting with #
+> **Returns**: hex color string starting with #
 ```javascript
  {
   "overlayColor": {
@@ -139,7 +139,7 @@ Event is called each time a key is pressed.
 ```
 #### Checkbox
 
-**Returns**: true or false.
+> **Returns**: true or false.
 ```javascript
 {
   "postProcessingChk": {
