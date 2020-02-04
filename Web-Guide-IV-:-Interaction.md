@@ -1,9 +1,10 @@
-interact with web wallpaper.
-coming soon, v0.8
+**//note: article under contruction, coming soon release v0.8**
 
-**//note: article under contruction**
+You can interact with web wallpaper through lively events, to set it up
+### Supported controls
+* Slider
 ```javascript
-//LivelyProperties.json file in wallpaper path.
+//LivelyProperties.json in wallpaper path
  {
   "rainIntensity": {
     "max": 100,
@@ -12,11 +13,6 @@ coming soon, v0.8
     "text": "Intensity",
     "type": "slider",
     "value": 43
-  },
-  "overlayColor": {
-    "text": "Overlay Color",
-    "type": "color",
-    "value": "#C0C0C0"
   }
 }
 ```
@@ -28,9 +24,69 @@ function livelyPropertyListener(name, val)
     {
       console.log(val); //43
     }
-    else if(name =="overlayColor")
-    {
-      console.log(val); //#C0C0C0
-    }
+}
+```
+* Textbox
+```javascript
+{
+ "apiKey": {
+   "text" : "Enter API Key",
+   "type" : "textbox",
+   "value" : "Enter text"
+  }
+}
+```
+* Dropdown Box
+```javascript
+{
+  "imgSelect": {
+    "type": "dropdown",
+    "value": 1,
+    "text": "Image",
+    "items": [
+      "City",
+      "Mountain",
+      "Forest",
+      "Leaves"
+    ]
+  }
+}
+```
+* Button
+```javascript
+"btnOK" : {
+ "text" : "Click the OK button",
+ "type" : "button",
+ "value" : "OK"
+ }
+}
+```
+* Label
+```javascript
+{
+ "label1": {
+  "type": "label",
+  "value": "This is a title"
+  }
+}
+```
+* Color Picker
+```javascript
+ {
+  "overlayColor": {
+    "text": "Overlay Color",
+    "type": "color",
+    "value": "#C0C0C0"
+  }
+}
+```
+* Checkbox
+```javascript
+{
+  "postProcessingChk": {
+    "type": "checkbox",
+    "value": true,
+    "text": "Post Processing"
+  }
 }
 ```
