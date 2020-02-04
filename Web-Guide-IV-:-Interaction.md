@@ -18,7 +18,8 @@ coming soon.
     "value": "#C0C0C0"
   }
 }
-
+```
+```javascript
 //inside the html, lively event.
 function livelyPropertyListener(name, val)
 {
