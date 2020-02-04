@@ -3,8 +3,8 @@
 One way to interact with web wallpaper is through lively events, to set it up:
 1. Make sure installed version of Lively is **v0.8** or above.
 2. Create a livel **LivelyProperties.json** text file in wallpaper location, lively will generate menu's based on this file.
-3. In the webpage write `livelyPropertyListener(name, val)` event function, this function will be called everytime user interacts with lively menu.
-4. Once wallpaper is launched you will get a **Customise Wallpaper** button in Lively & system-tray to access the menu.
+3. In the webpage write `livelyPropertyListener(name, val)` event function, this will be called everytime user interacts with the menu.
+4. Once wallpaper is launched you will get a **Customise Wallpaper** button in Lively window & system-tray to access the menu.
 
 Example:
 ```javascript
