@@ -1,5 +1,6 @@
 interact with web wallpaper.
-coming soon.
+coming soon, v0.8
+
 **//note: article under contruction**
 ```javascript
 //LivelyProperties.json file in wallpaper path.
