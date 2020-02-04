@@ -39,6 +39,8 @@ function livelyPropertyListener(name, val)
     }
 }
 ```
+You can check out the raindrop project for a complete example: 
+
 Note:
 * The property name should start with **lowercase** letter.
 * **livelyPropertyListener** is called once when page is loaded to initialize webpage based on the **value** field in 
@@ -47,12 +49,12 @@ LivelyProperties.json
 * All the fields are **required**, follow the syntax provided below.
 ### Supported controls
 * [Slider](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#slider)
-* Textbox
-* Dropdown
-* Button
-* Label
-* Color Picker 
-* Checkbox
+* [Textbox](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#textbox)
+* [Dropdown](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#dropdown)
+* [Button](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#button)
+* [Label](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#label)
+* [Color Picker](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#color-picker)
+* [Checkbox](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#checkbox)
 #### Slider
 
 **Returns**: Integer.
