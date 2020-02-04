@@ -46,6 +46,8 @@ LivelyProperties.json
 * All the fields are **required**, follow the syntax provided below.
 ### Supported controls
 * Slider
+
+**Returns**: Integer
 ```javascript
 //LivelyProperties.json in wallpaper path
  {
@@ -60,16 +62,22 @@ LivelyProperties.json
 }
 ```
 * Textbox
+
+**Returns**: String
+
+Event is called each time a key is pressed.
 ```javascript
 {
  "apiKey": {
    "text" : "Enter API Key",
    "type" : "textbox",
-   "value" : "Enter text"
+   "value" : "Text here"
   }
 }
 ```
 * Dropdown Box
+
+**Returns**: item array index, starting from 0
 ```javascript
 {
   "imgSelect": {
@@ -104,6 +112,8 @@ LivelyProperties.json
 }
 ```
 * Color Picker
+
+**Returns**: hex color string starting with #
 ```javascript
  {
   "overlayColor": {
@@ -114,6 +124,8 @@ LivelyProperties.json
 }
 ```
 * Checkbox
+
+**Returns**: true or false
 ```javascript
 {
   "postProcessingChk": {
