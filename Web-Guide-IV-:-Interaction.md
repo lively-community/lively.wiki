@@ -108,7 +108,7 @@ Event is called each time a key is pressed.
 > **Returns**: value String.
 ```javascript
 "btnOK" : {
- "text" : "Click the "OK" button",
+ "text" : "Click the OK button",
  "type" : "button",
  "value" : "OK"
  }
