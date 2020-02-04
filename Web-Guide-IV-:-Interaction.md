@@ -45,7 +45,7 @@ Note:
 * The property name should start with **lowercase** letter.
 * **livelyPropertyListener** is called once when page is loaded to initialize webpage based on the **value** field in 
 LivelyProperties.json
-* This is a one way communication, as the user interacts with gui the value property in json is updated; restoring the settings the next time wallpaper is launched.
+* This is a one way communication, as the user interacts with gui the **value** field in json is updated; restoring the settings the next time wallpaper is launched.
 * All the fields are **required**, follow the syntax provided below.
 ### Supported controls
 * [Slider](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#slider)
