@@ -10,6 +10,7 @@ This wiki is still under constructions & constantly updated, some pages will be 
   * [Cef][web_cef]
   * [Audio Data][web_audio]
   * [Shader][web_shader]
+  * [Interaction][web_interaction]
 * [Performance][perf]
 * [Common Problems][problems]
 * [Building][build]
@@ -24,6 +25,7 @@ This wiki is still under constructions & constantly updated, some pages will be 
 [web_cef]: https://github.com/rocksdanister/lively/wiki/Web-Guide-I-:-Cef
 [web_audio]: https://github.com/rocksdanister/lively/wiki/Web-Guide-II-:-System-Audio-Data
 [web_shader]: https://github.com/rocksdanister/lively/wiki/Web-Guide-III-:-Shaders
+[web_interaction]: https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction
 [lively-zip]: https://github.com/rocksdanister/lively/wiki/Lively-Wallpaper-File
 [perf]: https://github.com/rocksdanister/lively/wiki/Performance
 [problems]: https://github.com/rocksdanister/lively/wiki/Common-Problems
