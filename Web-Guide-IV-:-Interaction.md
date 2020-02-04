@@ -47,7 +47,7 @@ LivelyProperties.json
 ### Supported controls
 * Slider
 
-**Returns**: Integer
+**Returns**: Integer.
 ```javascript
 //LivelyProperties.json in wallpaper path
  {
@@ -63,7 +63,7 @@ LivelyProperties.json
 ```
 * Textbox
 
-**Returns**: String
+**Returns**: String.
 
 Event is called each time a key is pressed.
 ```javascript
@@ -94,6 +94,8 @@ Event is called each time a key is pressed.
 }
 ```
 * Button
+
+**Returns**: value String.
 ```javascript
 "btnOK" : {
  "text" : "Click the "OK" button",
@@ -103,6 +105,8 @@ Event is called each time a key is pressed.
 }
 ```
 * Label
+
+**Returns**: value String.
 ```javascript
 {
  "label1": {
