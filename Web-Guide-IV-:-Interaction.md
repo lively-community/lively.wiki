@@ -27,6 +27,7 @@ Example:
 //inside the html, lively event.
 function livelyPropertyListener(name, val)
 {
+    // or switch-case...
     if(name =="property1Class")
     {
       console.log(val); //43
