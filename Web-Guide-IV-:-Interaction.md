@@ -1,5 +1,3 @@
-**//note: article under contruction, coming soon release v0.8**
-
 One way to interact with web wallpaper is through lively events, to set it up:
 1. Make sure installed version of Lively is **v0.8** or above.
 2. Create **LivelyProperties.json** text file in wallpaper location, lively will generate menu's based on this file.
@@ -47,6 +45,7 @@ Note:
 LivelyProperties.json
 * This is a one way communication, as the user interacts with gui the **value** field in json is updated; restoring the settings next time wallpaper is launched.
 * All the fields are **required**, follow the syntax provided below.
+* Error/Debug log is saved as **debug.log** located at **external/cef/** folder.
 ### Supported controls
 * [Slider](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#slider)
 * [Textbox](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#textbox)
