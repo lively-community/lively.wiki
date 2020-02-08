@@ -38,7 +38,7 @@ function livelyPropertyListener(name, val)
     }
 }
 ```
-You can check out the raindrop project for a complete example: 
+You can check out the [Raindrop project](https://github.com/rocksdanister/shadertoy-heartfelt) for a complete example.
 
 Note:
 * The class names should start with **lowercase** letter.
