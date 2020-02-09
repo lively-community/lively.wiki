@@ -9,7 +9,7 @@ Download the latest release(youtube-dl.exe) from: [youtube-dl](https://github.co
 youtube-dl requires [Microsoft Visual C++ 2010 ](https://www.microsoft.com/en-US/download/details.aspx?id=5555) to run, install it if its not working.
 
 #### mpv player
-Download the newest mpv file from: [mpv player](https://sourceforge.net/projects/mpv-player-windows/files/32bit/) (eg: mpv-i686-20191215-git-2dbe33c.7z)
+Download mpv videoplayer from: [mpv player](https://sourceforge.net/projects/mpv-player-windows/files/32bit/mpv-i686-20191215-git-2dbe33c.7z/download)
 
 (its .7z file you will need [7-zip](https://www.7-zip.org/download.html) to open it)
 
