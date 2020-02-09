@@ -11,7 +11,7 @@ youtube-dl requires [Microsoft Visual C++ 2010 ](https://www.microsoft.com/en-US
 #### mpv player
 Download mpv videoplayer from: [mpv player](https://sourceforge.net/projects/mpv-player-windows/files/32bit/mpv-i686-20191215-git-2dbe33c.7z/download)
 
-(its .7z file you will need [7-zip](https://www.7-zip.org/download.html) to open it)
+(its .7z file you will need [7-zip](https://www.7-zip.org/download.html) or [winrar](https://www.rarlab.com/download.htm) to open it)
 
 1. Make sure Lively version is 0.4 or above.
 2. Right click downloaded mpv file, 7-zip -> Extract to...
