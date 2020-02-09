@@ -36,7 +36,7 @@ If Lively is playing video using LAV while settings are changed, toggle Videopla
 #### Mpv
 Use this if other players have issues on your system.
 
-Download the newest mpv file from: [mpv player](https://sourceforge.net/projects/mpv-player-windows/files/32bit/) (eg: mpv-i686-20191215-git-2dbe33c.7z)
+Download mpv videoplayer from: [mpv player](https://sourceforge.net/projects/mpv-player-windows/files/32bit/mpv-i686-20191215-git-2dbe33c.7z/download)
 
 (its .7z file you will need [7-zip](https://www.7-zip.org/download.html) to open it)
 
