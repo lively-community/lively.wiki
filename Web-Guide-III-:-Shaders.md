@@ -8,10 +8,8 @@ Lively supports shadertoy.com link loading.
 
 Initial network connection is required to load the webpage, lively will launch the shadertoy page in fullscreen mode.
 
-As library is meant for offline files, it is not allowed to create url type wallpaper in Library; Once loaded the page will run the next time you launch lively just like other wallpapers.
-
 ### Offline Shaders
-The included "Hexagone by BigWING" is a shadertoy shader converted to offline using [glslCanvas](https://github.com/patriciogonzalezvivo/glslCanvas) library, check it out. 
+Check out included rain shader with interaction example: https://github.com/rocksdanister/shadertoy-heartfelt 
 
 Other webgl implementation such as [RainEffect - codrops](https://github.com/codrops/RainEffect) also works just fine.
 
