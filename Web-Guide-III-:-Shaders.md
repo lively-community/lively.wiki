@@ -12,5 +12,3 @@ Initial network connection is required to load the webpage, lively will launch t
 Check out included rain shader with interaction example: https://github.com/rocksdanister/shadertoy-heartfelt 
 
 Other webgl implementation such as [RainEffect - codrops](https://github.com/codrops/RainEffect) also works just fine.
-
-_Fullscreen shaders can be taxing on the gpu depending on what its doing, if you have no dedicated gpu beware._
