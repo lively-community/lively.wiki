@@ -17,6 +17,9 @@ Install latest Visual C++ Redistributable: [vc_redist.x86.exe](https://aka.ms/vs
 Change videoplayer from Mediafoundation to Directshow or mpv, install the codec & set hardware decoder to "**None/Software**".
 Follow complete instructions on [Video Guide.](https://github.com/rocksdanister/lively/wiki/Video-Guide)
 
+### AMD GPU?
+Current amd driver's for some gpu (5700?) have issue with hardware acceleration on chromium based browsers;  web based wallpapers might cause system instability/issues, better to stick with video wallpapers.
+
 ### UI is glitchy/laggy?
 The UI lag is something I noticed in certain systems. Its when the gpu downclocks too much playing video thinking there is no load but the lively ui is fully gpu accelerated, resulting in laggy performance. 
 
