@@ -3,7 +3,7 @@ After crash the next time you launch lively you will be prompted with a message 
 
 Share the log file(s) with detailed information on steps you took when the crash happened by either Raising an **Issue** on github (recommended) / sending email / social media.
 
-### Screensaver not working?
+### Screensaver/Display-sleep not working?
 Open windows media player rightclick empty area top - > Tools - > Options and then select Allow screen saver during playback.
 
 or
