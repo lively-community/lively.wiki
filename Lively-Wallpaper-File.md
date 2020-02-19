@@ -7,6 +7,4 @@ Under the hood it is a compressed .zip file with _LivelyInfo.json_ metadata file
 
 Application type wallpaper(unity, app, godot etc) will show a warning before starting.
 
-Library is meant for offline files only, so certan wallpaper type such as _url_ will be unavailable. 
-
 _Build in fully featured wallpaper editing software is planned for future release._
