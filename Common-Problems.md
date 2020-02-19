@@ -3,6 +3,16 @@ After crash the next time you launch lively you will be prompted with a message 
 
 Share the log file(s) with detailed information on steps you took when the crash happened by either Raising an **Issue** on github (recommended) / sending email / social media.
 
+### Screensaver not working?
+Open windows media player rightclick empty area top - > Tools - > Options and then select Allow screen saver during playback.
+
+or
+
+ change videoplayer to Mediakit.
+
+### Web wallpapers not working?
+Install latest Visual C++ Redistributable: [vc_redist.x86.exe](https://aka.ms/vs/16/release/vc_redist.x86.exe)
+
 ### Video is glitchy?
 Change videoplayer from Mediafoundation to Directshow or mpv, install the codec & set hardware decoder to "**None/Software**".
 Follow complete instructions on [Video Guide.](https://github.com/rocksdanister/lively/wiki/Video-Guide)
