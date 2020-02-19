@@ -3,6 +3,9 @@ After crash the next time you launch lively you will be prompted with a message 
 
 Share the log file(s) with detailed information on steps you took when the crash happened by either Raising an **Issue** on github (recommended) / sending email / social media.
 
+### Windows protected your pc (Smart screen warning)?
+Click **More info** => **run anyway**
+
 ### Screensaver/Display-sleep not working?
 Open windows media player rightclick empty area top - > Tools - > Options and then select Allow screen saver during playback.
 
@@ -36,7 +39,4 @@ Some antivirus software's heuristics system will report lively as virus dependin
 **If you still wish to proceed exclude lively folder & exe in the antivirus software settings.**
  
 Lively is fully opensource, meaning the whole [code](https://github.com/rocksdanister/lively) is visible to anyone - you are free to audit/ build the software.
-
-### Windows protected your pc (Smart screen warning)?
-Click **More info** => **run anyway**
 
