@@ -1,7 +1,9 @@
 ### Lively crashed, how do I share my problem?
-After crash the next time you launch lively you will be prompted with a message asking weather to _restore previously running wallpaper_, best to choose **No** if you are unsure what caused the crash. 
+First launch lively again - this will create the necessary error information files for you to share, you will be prompted with a message asking weather to _restore previously running wallpaper_, best to choose **No** if you are unsure what caused the crash. 
 
-For every crash, the error information log file will be found under folder:`Documents/Lively Wallpaper/ErrorLogs`
+For every crash, the error information log file will be found under folder:
+
+`Documents/Lively Wallpaper/ErrorLogs`
 
 Share the log file(s) in Errorlogs folder with detailed information on steps you took when the crash happened by either creating an [Issue](https://github.com/rocksdanister/lively/issues) on github (recommended) / sending email / social media.
 
