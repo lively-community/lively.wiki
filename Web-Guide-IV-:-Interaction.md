@@ -51,6 +51,7 @@ LivelyProperties.json
 * [Slider](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#slider)
 * [Textbox](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#textbox)
 * [Dropdown](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#dropdown)
+* [Folder Dropdown](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#folder-dropdown)
 * [Button](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#button)
 * [Label](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#label)
 * [Color Picker](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#color-picker)
@@ -103,6 +104,23 @@ Event is called each time a key is pressed.
   }
 }
 ```
+#### Folder Dropdown
+> **Returns**:  Relative file location if file exists, null otherwise.
+``` 
+{
+"imgSelect": {
+    "type": "folderDropdown",
+    "value": "forest.jpg",
+    "text": "Image",
+    "filter": "*.jpg|*.png",
+    "folder": "textures"
+  }
+```
+Note: 
+* Require Lively version 0.8.7 or above.
+* Only works for directory within parent html file.
+* Only the given folder is scanned, inner directories are ignored.
+* Wallpaper needs to be reloaded if folder contents change.
 #### Button
 
 > **Returns**: value String.
