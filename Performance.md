@@ -9,6 +9,7 @@ Optionally lively has other options:-
 1. Pause wallpaper based on running application.
 2. Play wallpaper only on desktop. (Wallpaper Playback -> Other Application Focused -> Pause)
 3. Kill wallpaper(coming soon)
+4. Pause wallpaper when running on battery(laptop/ups)
 
 **Just a quick note regarding taskmanager:-** Looking at Taskmanager cpu & gpu usage on the Processes tab can be misleading, because it is a relative measure based on clockspeed of the hardware(which is not shown for gpu, cpu you can check in Performance tab).
 
