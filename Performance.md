@@ -22,5 +22,6 @@ If you are still worried about performance, I recommend the following Wallpaper 
 * Other Application Focused -> Pause
 * Display Pause Rule(multiple screen system) -> All Display(s)
 * Pause Algorithm -> Foreground Process
- Also for Lpatops:
+
+ Also for Laptops:
 * When on Battery power -> Pause or Kill
