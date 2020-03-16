@@ -105,6 +105,7 @@ Event is called each time a key is pressed.
 }
 ```
 #### Folder Dropdown
+Scans the given folder & populate the dropdown list automatically.
 > **Returns**:  Relative file location if file exists, null otherwise.
 ``` 
 {
