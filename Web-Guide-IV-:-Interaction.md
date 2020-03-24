@@ -1,4 +1,4 @@
-**v0.9.5** onwards Lively supports mouse inputs.
+**v0.9.5** onwards Lively supports mouse inputs, just interact with the mouse cursor as you normally do.
 
 **Another way** to interact with web wallpaper is through lively events, to set it up:
 1. Make sure installed version of Lively is **v0.8** or above.
