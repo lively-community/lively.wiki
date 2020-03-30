@@ -23,6 +23,11 @@ Windows by default might use the igpu/weaker gpu instead of the main gpu; althou
 ### Web wallpapers not working?
 Install latest Visual C++ Redistributable: [vc_redist.x86.exe](https://aka.ms/vs/16/release/vc_redist.x86.exe)
 
+### Web Audio Reactive wallpapers not working?
+1. Open sound output properties
+2. Open Advanced tab
+3. In Signal Enhancements, uncheck Enable audio enhancements
+
 ### Video is glitchy?
 Change videoplayer from Mediafoundation to Directshow or mpv, install the codec & set hardware decoder to "**None/Software**".
 Follow complete instructions on [Video Guide.](https://github.com/rocksdanister/lively/wiki/Video-Guide)
