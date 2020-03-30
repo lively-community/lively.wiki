@@ -6,6 +6,8 @@ Lively supports shadertoy.com link loading.
  
 **In Type page select "Website" & enter the link, example: [The Drive Home](https://www.shadertoy.com/view/MdfBRX)**
 
+**(or drag & drop the link to lively window.)**
+
 Initial network connection is required to load the webpage, lively will launch the shadertoy page in fullscreen mode.
 
 ### Offline Shaders
