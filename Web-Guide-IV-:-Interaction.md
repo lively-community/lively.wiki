@@ -9,7 +9,7 @@
 3. Has **Restore Default** option which resets all user modified values to default value the wallpaper came with.
 4. Its super **easy** to setup & most of the work is done for you already.
 
-To set it up:
+#### To set it up:
 1. Make sure installed version of Lively is **v0.8** or above.
 2. Create **LivelyProperties.json** text file in wallpaper location, lively will generate menu's based on this file.
 3. In the webpage write `livelyPropertyListener(name, val)` event function, this will be called everytime user interacts with the menu.
