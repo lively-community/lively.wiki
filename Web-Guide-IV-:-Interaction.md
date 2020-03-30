@@ -1,6 +1,15 @@
-**v0.9.5** onwards Lively supports mouse inputs, just interact using the mouse cursor as you normally do.
+### Mouse interaction
+**v0.9.5** onwards Lively supports mouse inputs (left click & movements only), just interact using the mouse cursor as you normally do in javascript/application events.
 
-**Another way** to interact with web wallpaper is through lively events, to set it up:
+### Lively Properties
+**Another way** to interact with web wallpaper is through lively events by writing a LivelyProperties file.
+#### Why use lively properties?
+1. Saves values on disk, next time you open the wallpaper this settings will be **restored**.
+2. Supports **multiple displays**, each display will have its own properties & will be restored accordingly.
+3. Has **Restore Default** option which resets all user modified values to default value the wallpaper came with.
+4. Its super **easy** to setup & most of the work is done for you already.
+
+To set it up:
 1. Make sure installed version of Lively is **v0.8** or above.
 2. Create **LivelyProperties.json** text file in wallpaper location, lively will generate menu's based on this file.
 3. In the webpage write `livelyPropertyListener(name, val)` event function, this will be called everytime user interacts with the menu.
@@ -44,6 +53,7 @@ You can check out the [Raindrop project](https://github.com/rocksdanister/shader
 
 Note:
 * The class names should start with **lowercase** letter.
+* Lively will make a copy of the LivelyProperties.json file and make modification to the copy only, so inorder to update the copy click on **Restore Default.**
 * **livelyPropertyListener** is called once when page is loaded to initialize webpage based on the **value** field in 
 LivelyProperties.json
 * This is a one way communication, as the user interacts with gui the **value** field in json is updated; restoring the settings next time wallpaper is launched.
