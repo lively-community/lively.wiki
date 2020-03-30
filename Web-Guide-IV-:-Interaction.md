@@ -1,5 +1,5 @@
 ### Mouse interaction
-**v0.9.5** onwards Lively supports mouse inputs (left click, drag & movements only), just interact using the mouse cursor as you normally do in javascript/application events.
+Lively **v0.9.5** onwards supports mouse inputs (left click, drag & movements only), just interact using the mouse cursor as you normally do in javascript/application events.
 
 ### Lively Properties
 **Another way** to interact with web wallpaper is through lively events by writing a LivelyProperties file.
