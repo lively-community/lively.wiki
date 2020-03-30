@@ -26,7 +26,7 @@ Install latest Visual C++ Redistributable: [vc_redist.x86.exe](https://aka.ms/vs
 ### Web Audio Reactive wallpapers not working?
 1. Open sound output properties
 2. Open Advanced tab
-3. In Signal Enhancements, uncheck Enable audio enhancements
+3. In Signal Enhancements, uncheck Enable audio enhancements & apply.
 
 ### Video is glitchy?
 Change videoplayer from Mediafoundation to Directshow or mpv, install the codec & set hardware decoder to "**None/Software**".
