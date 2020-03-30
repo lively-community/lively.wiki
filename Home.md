@@ -7,9 +7,9 @@
 * [Lively Wallpaper File][lively-zip]
 * Web Wallpaper
   * [Cef][web_cef]
+  * [Interaction][web_interaction]
   * [Audio Data][web_audio]
   * [Shader][web_shader]
-  * [Interaction][web_interaction]
 * [Performance][perf]
 * [Common Problems][problems]
 * [Building][build]
