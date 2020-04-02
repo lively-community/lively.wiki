@@ -53,7 +53,7 @@ You can check out the [Raindrop project](https://github.com/rocksdanister/shader
 
 Note:
 * The class names should start with **lowercase** letter.
-* Lively will make a copy of the LivelyProperties.json file and make modification to the copy only, so inorder to update the copy click on **Restore Default.**
+* Lively will make a copy of the LivelyProperties.json file and make modification to the copy only, so inorder to update the copy with the source folder file click on **Restore Default.**
 * **livelyPropertyListener** is called once when page is loaded to initialize webpage based on the **value** field in 
 LivelyProperties.json
 * This is a one way communication, as the user interacts with gui the **value** field in json is updated; restoring the settings next time wallpaper is launched.
