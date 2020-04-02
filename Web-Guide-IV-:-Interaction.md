@@ -133,7 +133,7 @@ Note:
 * Require Lively version 0.8.7 or above.
 * Only works for directory within parent html file.
 * Only the given folder is scanned, inner directories are ignored.
-* Wallpaper needs to be reloaded if folder contents change.
+* (sometimes) Wallpaper needs to be reloaded if folder contents change.
 #### Button
 
 > **Returns**: value String.
