@@ -9,6 +9,7 @@
   * [Cef][web_cef]
   * [Interaction][web_interaction]
   * [Audio Data][web_audio]
+  * [System Data][web_sysinfo]
   * [Shader][web_shader]
 * [Performance][perf]
 * [Common Problems][problems]
@@ -23,6 +24,7 @@
 [gif]: https://github.com/rocksdanister/lively/wiki/GIF-Guide
 [web_cef]: https://github.com/rocksdanister/lively/wiki/Web-Guide-I-:-Cef
 [web_audio]: https://github.com/rocksdanister/lively/wiki/Web-Guide-II-:-System-Audio-Data
+[web_sysinfo]: https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data
 [web_shader]: https://github.com/rocksdanister/lively/wiki/Web-Guide-III-:-Shaders
 [web_interaction]: https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction
 [lively-zip]: https://github.com/rocksdanister/lively/wiki/Lively-Wallpaper-File
