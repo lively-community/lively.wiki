@@ -29,7 +29,7 @@ folder (create if does not exist.)
 etc...
 
 5. Video stream quality can be adjusted in "Settings" tab.
-6. (optional) Can change default videoplayer for all video files to mpv in "Settings"
+6. **(optional)** Can change default videoplayer for all video files to mpv in "Settings"
 ### How to:
 Drag & drop youtube video link into lively window.
 
