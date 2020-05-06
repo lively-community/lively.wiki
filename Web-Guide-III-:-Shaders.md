@@ -11,5 +11,6 @@ Lively supports shadertoy.com link loading.
 Initial network connection is required to load the webpage, lively will launch the shadertoy page in fullscreen mode.
 
 ### Offline Shaders
-Check out included rain shader with interaction example: https://github.com/rocksdanister/shadertoy-heartfelt 
+Check out included rain shader with interaction example:
+https://github.com/rocksdanister/shadertoy-heartfelt 
 
