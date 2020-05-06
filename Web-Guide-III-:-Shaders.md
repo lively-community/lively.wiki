@@ -1,5 +1,5 @@
 ## Shaders
-Shaders are code run on the gpu. Currently lively uses web browser to run glsl shaders, native hlsl shader support is planned for future release.
+Shaders are code run on the gpu. Currently lively uses web browser to run glsl shaders, native shader playback support is planned for future release.
 
 ### Shadertoy link
 Lively supports shadertoy.com link loading.
