@@ -15,6 +15,8 @@
 * [Common Problems][problems]
 * [Building][build]
 * [Contributing Guidelines][pull-request]
+* Tutorials
+  * [Sample Projects][wp_sample]
 
 [home]: https://github.com/rocksdanister/lively/wiki
 [setup]: https://github.com/rocksdanister/lively/wiki/Getting-Started
@@ -31,3 +33,4 @@
 [problems]: https://github.com/rocksdanister/lively/wiki/Common-Problems
 [build]: https://github.com/rocksdanister/lively/wiki/Building
 [pull-request]: https://github.com/rocksdanister/lively/wiki/Contributing-Guidelines
+[wp_sample]: https://github.com/rocksdanister/lively/wiki/Sample-Wallpaper-Projects
