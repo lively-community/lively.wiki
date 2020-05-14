@@ -2,5 +2,5 @@
 #### Shadertoy.com shader port with interaction
 https://github.com/rocksdanister/shadertoy-heartfelt
 
-#### Location Weather
+#### Weather Forecast
 https://github.com/rocksdanister/weather-fetch-wallpaper
