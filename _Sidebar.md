@@ -15,7 +15,7 @@
 * [Common Problems][problems]
 * [Building][build]
 * [Contributing Guidelines][pull-request]
-* Tutorials
+* Wallpaper Tutorials
   * [Sample Projects][wp_sample]
 
 [home]: https://github.com/rocksdanister/lively/wiki
