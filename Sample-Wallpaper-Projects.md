@@ -1,5 +1,5 @@
 ### Web Wallpapers
-#### Shadertoy port with Lively Properties
+#### Shadertoy.com shader port with Lively Properties
 https://github.com/rocksdanister/shadertoy-heartfelt
 
 #### Location Weather
