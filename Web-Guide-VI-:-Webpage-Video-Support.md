@@ -1,4 +1,4 @@
-Starting with **lively v0.9.6.0** supports videos in webpages (web type wallpapers.)
+Starting with **Version 0.9.6.0** Lively supports videos in webpages (web type wallpapers.)
 
 ### Setup
 1. Video files need to be in **.webm** format with **vp9** or higher codec, this is a licensing limitation.
