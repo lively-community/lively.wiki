@@ -11,7 +11,7 @@ Starting with **Version 0.9.6.0** Lively supports videos in webpages (web type w
 style=" object-fit: fill; position: fixed; left: 0; top: 0;" 
 src='video_file_name.webm'/>
 ```
-5. (Optional) use Livelypropertie's [Folder Dropdown](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#folder-dropdown) to change video clip during playback.
+5. (Optional) Use Livelypropertie's [Folder Dropdown](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#folder-dropdown) to change video clip during playback.
 
 ### Converting existing videos to webm
 1. To convert existing video files you can use third party software such as [HandBreak](https://handbrake.fr/)
