@@ -6,6 +6,8 @@ Starting with **lively v0.9.6.0** supports videos in webpages (web type wallpape
 
 ### Converting existing videos to webm
 1. To convert existing video files you can use third party software such as [HandBreak](https://handbrake.fr/)
-2. Handbreak: In Summary under format select WebM and under Video select VP9 as Video Codec.
+2. Open handbreak & in Source selection select the video file.
+3. In **Summary** under **Format** select **WebM** and under **Video select** select **VP9** as Video Codec.
+4. Click on **Start Encode**.
 
 
