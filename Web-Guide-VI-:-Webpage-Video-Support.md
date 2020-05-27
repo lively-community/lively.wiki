@@ -21,7 +21,7 @@ Starting with **Version 0.9.6.0** Lively supports videos in webpages (web type w
   </style>
 </head>
 <body>
-  <video src="vid.webm"  autoplay muted loop></video>
+  <video src="video_file_name.webm"  autoplay muted loop></video>
 </body>
 </html>
 ```
