@@ -4,7 +4,7 @@ Starting with **Version 0.9.6.0** Lively supports videos in webpages (web type w
 1. Make sure installed version of Lively is **v0.9.6** or above.
 2. Video files need to be in **.webm** format with **VP8** or higher codec, this is a licensing limitation.
 3. In order for video to **autoplay** the audio need to be **muted**, this is standard chromium behaviour.
-4. Create a new text file, open in notepad and copy the following code:
+4. Create a new text file, open in notepad and paste the following code:
 ```
 <!DOCTYPE html>
 <head>
