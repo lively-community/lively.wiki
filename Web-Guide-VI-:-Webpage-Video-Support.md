@@ -7,7 +7,7 @@ Starting with **Version 0.9.6.0** Lively supports videos in webpages (web type w
 4. Create a new html file and place the video file in the same folder, use the following code:
 
 ```
-<video class="videofullscreen" width="100%" height="100%" playsinline autoplay muted loop 
+<video class="videofullscreen" width="100%" height="100%" playsinline muted autoplay loop 
 style=" object-fit: fill; position: fixed; left: 0; top: 0;" 
 src='video_file_name.webm'/>
 ```
