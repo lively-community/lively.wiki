@@ -7,3 +7,7 @@ https://github.com/rocksdanister/weather-fetch-wallpaper
 
 #### Webpage Video
 https://github.com/rocksdanister/lively/wiki/Web-Guide-VI-:-Webpage-Video-Support
+
+### Application Wallpapers
+#### Infinite Desktop Mirror
+https://github.com/rocksdanister/infinite-mirror-desktop
