@@ -1,4 +1,4 @@
-Detailed instructions will be provided once code cleanup is done: https://github.com/rocksdanister/lively/issues/33
+Detailed instructions will be provided once v1.0 is done: https://github.com/rocksdanister/lively/issues/33
 ### Lively
 Lively is a native windows WPF application.
 
