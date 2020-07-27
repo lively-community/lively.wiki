@@ -78,6 +78,7 @@ LivelyProperties.json
     "max": 100,
     "min": 0,
     "tick": 25,
+    "step": 0.01,
     "text": "Intensity",
     "type": "slider",
     "value": 43
