@@ -32,16 +32,6 @@ Install latest Visual C++ Redistributable: [vc_redist.x86.exe](https://aka.ms/vs
 Change videoplayer from Mediafoundation to Directshow or mpv, install the codec & set hardware decoder to "**None/Software**".
 Follow complete instructions on [Video Guide.](https://github.com/rocksdanister/lively/wiki/Video-Guide)
 
-### UI is glitchy/laggy?
-The UI lag is something I noticed in certain systems. Its when the gpu downclocks too much playing video thinking there is no load but the lively ui is fully gpu accelerated, resulting in laggy performance. 
-
-You can turn off UI HW Acceleration by closing lively, open: 
-
-> Documents/Lively Wallpaper/SaveData/lively_config.json
-
-Change **UiDisableHW** to **true**, save & reopen lively.
-
-_(alternatively always running gpu in fullperformance mode is also a fix, not recommended.)_
 ### Antivirus warning/ Files missing?
 Some antivirus software's heuristics system will report lively as virus depending on its sensitivity, not a lot I can do here. 
 
