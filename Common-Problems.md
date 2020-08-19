@@ -10,6 +10,9 @@ Share the log file(s) in Errorlogs folder with detailed information on steps you
 ### Windows protected your pc (Smart screen warning)?
 Click **More info** => **run anyway**
 
+### Wallpaper icon appearing on taskbar? 
+In startmenu search for "Multitasking", then Virtual Desktops > On the taskbar, show windows that are open on to Only the desktop I'm using.
+
 ### Screensaver/Display-sleep not working?
 Open windows media player rightclick empty area top - > Tools - > Options and then select Allow screen saver during playback.
 
