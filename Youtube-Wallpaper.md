@@ -1,6 +1,6 @@
 ### If you are using Lively v1.0 or above then just drag and drop the url into lively window.
 
-For older version of lively:
+For Lively version older than v1.0:
 
 Using mpv player & youtube-dl lively can play video streams from youtube & other websites as windows wallpaper.
 
