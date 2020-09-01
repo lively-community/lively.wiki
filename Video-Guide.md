@@ -8,49 +8,28 @@ _(*.wmv; *.3g2; *.3gp; *.3gp2; *.3gpp; *.amv; *.asf;  *.avi; *.bin; *.cue; *.div
 Lively can also stream videoclips from websites: [Streaming Guide](https://github.com/rocksdanister/lively/wiki/Youtube-Wallpaper)
 ## Video Player Setup
 Currently lively supports these videoplayers for wallpaper:
-* Microsoft Media Foundation 
-* Mediakit (Directshow)
-* External videoplayers: mpv
+* Windows Media Foundation (wmf)
+* libMPV
+* libVLC
 
-Under settings videoplayer can be switched realtime during playback, if switching fails try restarting lively.
+In settings videoplayer can be switched realtime during playback.
 
-#### Microsoft Media Foundation
+#### Microsoft Media Foundation (wmf)
 Media Foundation comes installed with Windows unless you are using special version of Windows like Windows N.
 If playback fails install the correct codec from
 https://www.codecguide.com/windows_media_codecs.htm
 
-Media foundation has some resolution limitation & issues in older version of windows, if having issue/want better control then switch to Mediakit.
-#### Mediakit (DirectShow)
-Mediakit can any mediaplayer under Directshow, you can use any external codec pack of your choice ( LAV, ffdshow, K-Lite codec pack...).
+Not recommended due to being outdated.
 
-I recommend LAV, download the latest release from: https://github.com/Nevcairiel/LAVFilters/releases
+#### libMPV
+Uses [mpv player](https://github.com/mpv-player/mpv) engine.
 
-LAV is very powerful, Once installed search for "LAV Video Configuration" in startmenu to access LAV settings.
+libMPV (External) means the player is a separate program being managed by lively.
 
-I recommend changing Hardware Decoder to DXVA2 for gpu video decoding(low cpu usage), if buggy switch back to None to do cpu decoding instead.
+This is the default and recommended videoplayer.
 
-After installing a codec, change video player to "DirectShow" in lively settings.
+#### libVLC
+Uses [vlc player](https://github.com/videolan/libvlcsharp) engine.
 
-If Lively is playing video using LAV while settings are changed, toggle Videoplayer from Mediakit -> Mediafoundation -> Mediakit to restart player with the new settings.
+libVLC (External) means the player is a separate program being managed by lively.
 
-#### Mpv
-Use this if other players have issues on your system.
-
-Download mpv videoplayer from: [mpv player](https://sourceforge.net/projects/mpv-player-windows/files/32bit/mpv-i686-20191215-git-2dbe33c.7z/download)
-
-(its .7z file you will need [7-zip](https://www.7-zip.org/download.html) or [winrar](https://www.rarlab.com/download.htm) to open it)
-
-1. Make sure Lively version is 0.4 or above.
-2. Right click downloaded mpv file, 7-zip -> Extract to...
-3. Open the extracted folder containing **mpv.exe** and copy everything to user's
-  > Documents\Lively Wallpaper\external\mpv\ 
-
-folder (create if does not exist.)
-
-4. Folder structure should look like this:
-
-> Documents\Lively Wallpaper\external\mpv\mpv.exe
-
-etc...
-
-5. In "Settings" under Video Player select "mpv"
