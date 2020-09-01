@@ -4,5 +4,3 @@ Currently the purpose of lively wallpaper file is for easy sharing of wallpaper.
 **Lively can generate thumbnail and preview gif when opening wallpaper, after adding to library you can right click -> Export Lively .zip to generate this file.**
 
 Application type wallpaper(unity, app, godot etc) will show a warning before starting.
-
-_Build in fully featured wallpaper editing software is planned for future release._
