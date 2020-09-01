@@ -14,11 +14,7 @@ Click **More info** => **run anyway**
 In startmenu search for "Multitasking", then Virtual Desktops > On the taskbar, show windows that are open on to Only the desktop I'm using.
 
 ### Screensaver/Display-sleep not working?
-Open windows media player rightclick empty area top - > Tools - > Options and then select Allow screen saver during playback.
-
-or
-
- change videoplayer to Mediakit.
+Make sure selected videoplayer is libmpv (External)
 
 ### Laptops/systems with multiple gpu?
 Windows by default might use the igpu/weaker gpu instead of the main gpu; although not a problem for simple video wallpapers, this can be limiting if you try running some fancy 3d web wallpapers. Make sure to change this settings in windows/driver control panel (both `livelywpf.exe` & `Documents/Lively Wallpaper/external/cef/LivelyCefSharp.exe` needs to be set to use main gpu) or leave it as it is if you are satisfied by the performance.
@@ -30,10 +26,6 @@ Install latest Visual C++ Redistributable: [vc_redist.x86.exe](https://aka.ms/vs
 1. Open sound output properties
 2. Open Advanced tab
 3. In Signal Enhancements, uncheck Enable audio enhancements & apply.
-
-### Video is glitchy?
-Change videoplayer from Mediafoundation to Directshow or mpv, install the codec & set hardware decoder to "**None/Software**".
-Follow complete instructions on [Video Guide.](https://github.com/rocksdanister/lively/wiki/Video-Guide)
 
 ### Antivirus warning/ Files missing?
 Some antivirus software's heuristics system will report lively as virus depending on its sensitivity, not a lot I can do here. 
