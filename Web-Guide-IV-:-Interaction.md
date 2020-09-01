@@ -58,7 +58,6 @@ Note:
 LivelyProperties.json
 * This is a one way communication, as the user interacts with gui the **value** field in json is updated; restoring the settings next time wallpaper is launched.
 * All the fields are **required**, follow the syntax provided below.
-* Error/Debug log is saved as **debug.log** located at **external/cef/** folder.
 ### Supported controls
 * [Slider](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#slider)
 * [Textbox](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#textbox)
