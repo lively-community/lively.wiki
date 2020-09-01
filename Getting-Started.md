@@ -10,12 +10,7 @@ Check the [Performance](https://github.com/rocksdanister/lively/wiki/Performance
 ## Setup
 Default installation of lively does not require administrator rights (recommended). 
 
-While installing you will get option to select components to install, minimal install only takes 40mb.
-
-Plugins & wallpapers are located at user's
-> Documents/Lively Wallpaper
-
-folder.
+Wallpapers and lively settings are stored in Local Appdata `C:\<UserName>\rocks\AppData\Local\Lively Wallpaper`
 
 When uninstalling user will be prompted weather to delete this folder.
 
