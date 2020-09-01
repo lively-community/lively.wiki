@@ -13,7 +13,7 @@ In startmenu search for "Multitasking", then Virtual Desktops > On the taskbar, 
 Make sure selected videoplayer is libMPV (External)
 
 ### Laptops/systems with multiple gpu?
-Windows by default might use the igpu/weaker gpu instead of the main gpu; although not a problem for simple video wallpapers, this can be limiting if you try running some fancy 3d web wallpapers. Make sure to change this settings in windows/driver control panel (both `livelywpf.exe` & `plugs/cef/LivelyCefSharp.exe` needs to be set to use main gpu) or leave it as it is if you are satisfied by the performance.
+Windows by default might use the igpu/weaker gpu instead of the main gpu; although not a problem for simple video wallpapers, this can be limiting if you try running some fancy 3d web wallpapers. Make sure to change this settings in windows/driver control panel (both `livelywpf.exe` & `plugs/cef/LivelyCefSharp.exe` needs to be set to use main gpu.)
 
 ### Web wallpapers not working?
 Install latest Visual C++ Redistributable: [vc_redist.x86.exe](https://aka.ms/vs/16/release/vc_redist.x86.exe)
