@@ -19,7 +19,7 @@ _So high gpu or cpu usage can be due to low clockspeed, better to use utility li
 
 If you are still worried about performance, I recommend the following:
  
-Goto settings -> Performance -> Wallpaper Playback
+Goto Settings -> Performance -> Wallpaper Playback
 * Other Application Fullscreen -> Pause or Kill
 * Other Application Focused -> Pause
 * Display Pause Rule(multiple screen system) -> All Display(s)
