@@ -7,8 +7,9 @@ So to answer the question - it all depends on the wallpaper you choose to run.
 
 Example: You don't look at the resource used by a game launched by Steam client and say steam takes high resources right? 
 
-Every gpu, including Intel HD graphics have dedicated hardware to process video - so video wallpapers should be the least heavy to run.(provided you are playing supported video file by your hardware, if working correctly taskmanager will show it as **Video Decode** in **GPU Engine** section).
-Web wallpapers & application wallpapers it depends on its contents.
+Every gpu, including Intel HD graphics have dedicated hardware to process video - so video wallpapers should be the least heavy to run.(provided you are playing supported video file by your hardware, if working correctly taskmanager will show it as **Video Decode** in **GPU Engine** section). 
+
+A simple website wallpaper that refreshes less often should take even less resources.
 
 **_Regardless of wallpaper type, lively will completetly pause the playback of the wallpaper when fullscreen apps or games run._**
 
