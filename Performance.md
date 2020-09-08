@@ -1,9 +1,11 @@
 ### What kind of system do I need to run lively?
-Lively and wallpapers are two separate things!
+Lively and wallpapers are two separate things.
 
-Lively comes with a videoplayer and web browser and the wallpapers are basically videos and websites.
+Lively comes with a video player and web browser - the wallpapers are basically videos and websites!
 
-So the answer is it depends on the wallpaper, think of lively as more of a launcher for your wallpaper.
+You don't look at the resource used by the game launched by steam client and say steam takes high resources right?
+
+So to answer the question - it all depends on the wallpaper you choose to run.
 
 Every gpu, including Intel HD graphics have dedicated hardware to process video - so video wallpapers should be the least heavy to run.(provided you are playing supported video file by your hardware, if working correctly taskmanager will show it as **Video Decode** in **GPU Engine** section).
 Web wallpapers & application wallpapers it depends on its contents.
