@@ -1,4 +1,4 @@
-### What kind of system do I need to run lively?
+### What kind of system do I need to run lively and is lively resource intensive?
 Lively and wallpapers are two separate things.
 
 Lively comes with a video player and web browser - the wallpapers are basically videos and websites!
