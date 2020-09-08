@@ -1,5 +1,10 @@
 ### What kind of system do I need to run lively?
-It depends on the wallpaper, lively itself is lightweight. 
+Lively and wallpapers are two separate things!
+
+Lively comes with a videoplayer and web browser and the wallpapers are basically videos and websites.
+
+So the answer is it depends on the wallpaper, think of lively as more of a launcher for your wallpaper.
+
 Every gpu, including Intel HD graphics have dedicated hardware to process video - so video wallpapers should be the least heavy to run.(provided you are playing supported video file by your hardware, if working correctly taskmanager will show it as **Video Decode** in **GPU Engine** section).
 Web wallpapers & application wallpapers it depends on its contents.
 
