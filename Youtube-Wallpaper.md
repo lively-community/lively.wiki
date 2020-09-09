@@ -12,9 +12,7 @@ To adjust video quality, Settings -> Wallpaper > Stream -> Video Quality.
 1. youtube-dl requires [Microsoft Visual C++ 2010 ](https://www.microsoft.com/en-US/download/details.aspx?id=5555) to run, install it if its not working.
 2. Try updating youtube-dl
 Download the latest release(youtube-dl.exe) from: [youtube-dl](https://github.com/ytdl-org/youtube-dl/releases)
-
 Make sure to close any running  video wallpaper, navigate to lively install location `plugins/libMPVPlayer/lib` and replace youtube-dl.exe with the newly downloaded one.
 
 3. Still not working?
-
 [mpv](https://github.com/mpv-player) and [youtube-dl](https://github.com/ytdl-org/youtube-dl) are projects I'm not officially affiliated with, if you find issues with the software make a bug report directly.
