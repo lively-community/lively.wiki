@@ -15,7 +15,9 @@ Wallpapers and lively settings are stored in Local Appdata `C:\<UserName>\rocks\
 When uninstalling user will be prompted weather to delete this folder.
 
 ### Windows settings
-Open “This PC”(My Computer)-> Right-click empty area -> Properties -> Advanced System Settings -> Performance -> Settings-> Enable "Animate controls and elements inside windows" & Apply.
+1. Press the Win + R keys to open Run, type SystemPropertiesPerformance.exe into Run, click/tap on OK to open Performance Options.
+2. Enable/Check "Animate controls and elements inside windows" & Apply.
+3. Click "Apply" then press "Ok" to close the window.
 
 ### High Contrast Mode
 High contrast mode in windows disables certain visual features, Lively will not be able to play wallpaper behind desktop icons if this windows feature is enabled.
