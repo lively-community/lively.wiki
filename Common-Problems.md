@@ -10,9 +10,6 @@ If yes then add exception to lively and reduce its detection level to low, else 
 ### Windows protected your pc (Smart screen warning)?
 Click **More info** => **run anyway**
 
-### Wallpaper icon appearing on taskbar? 
-In startmenu search for "Multitasking", then Virtual Desktops > On the taskbar, show windows that are open on to Only the desktop I'm using.
-
 ### Screensaver/Display-sleep not working?
 Make sure selected videoplayer is libMPV (External)
 
