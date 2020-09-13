@@ -12,7 +12,7 @@ Default installation of lively does not require administrator rights (recommende
 
 Wallpapers and lively settings are stored in Local Appdata `C:\<UserName>\rocks\AppData\Local\Lively Wallpaper`
 
-When uninstalling user will be prompted weather to delete this folder.
+When uninstalling user will be prompted whether to delete this folder.
 
 ### Windows settings
 1. Press the Win + R keys to open Run, type SystemPropertiesPerformance.exe into Run, click on "OK" to open Performance Options.
