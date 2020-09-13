@@ -16,7 +16,7 @@ When uninstalling user will be prompted weather to delete this folder.
 
 ### Windows settings
 1. Press the Win + R keys to open Run, type SystemPropertiesPerformance.exe into Run, click on "OK" to open Performance Options.
-2. Enable/Check "Animate controls and elements inside windows" & Apply.
+2. Enable/Check "Animate controls and elements inside windows" (If already checked, then uncheck and check.) & Apply.
 3. Click "Apply" then press "OK" to close the window.
 
 ### High Contrast Mode
