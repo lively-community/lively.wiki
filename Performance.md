@@ -17,7 +17,7 @@ Optionally lively has other options:
 3. Kill wallpaper(coming soon)
 4. Pause wallpaper when running on battery(laptop/ups)
 
-**Just a quick note regarding taskmanager:** Looking at Taskmanager cpu & gpu usage on the Processes tab can be misleading, because it is a relative measure based on clockspeed of the hardware(which is not shown for gpu, cpu you can check in Performance tab).
+**Just a quick note regarding taskmanager:** Looking at Taskmanager cpu & gpu usage on the Processes tab can be misleading, because it is a relative measure based on clockspeed of the hardware.
 
 Every cpu & gpu runs at various clockspeed based on performance demand, for example if the gpu is in low performance mode(usually on desktop, clockspeed 300mhz on my gtx 750) the gpu usage will be very high which is still normal & consumes less power.
 
