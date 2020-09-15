@@ -10,6 +10,9 @@ If yes then add exception to lively and reduce its detection level to low, else 
 ### Windows protected your pc (Smart screen warning)?
 Click **More info** => **run anyway**
 
+### High Desktop Window Manager cpu usage?
+If you have multiple monitors, make sure they are all connected to the same gpu.
+
 ### Screensaver/Display-sleep not working?
 Make sure selected videoplayer is libMPV (External)
 
