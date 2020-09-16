@@ -10,7 +10,9 @@ Gets system hardware information such as cpu, gpu usage, temperature etc.
 
 ### --system-nowplaying
 
-Gets the currently playing audio track from Windows - works with youtube, spotify, foobar, media players... any application that shows its track in Windows media control.
+Gets the currently playing audio track from Windows - works with youtube(chrome), spotify, foobar, media players... 
+
+Any application that shows its track in Windows media control will work.
 ```
 function livelyCurrentTrack(audioData)
 {
