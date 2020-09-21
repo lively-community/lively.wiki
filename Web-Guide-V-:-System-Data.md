@@ -1,6 +1,4 @@
 ### System Data
-
-##### Make sure Lively is v1.1 or above.
 #### Note: This article is under construction.
 
 ### --system-audio 
