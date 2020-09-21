@@ -9,7 +9,7 @@ Lively is built using Visual Studio Community 2019 and require:
 
 The libraries used are from nuget, just restore them within visual studio.
 
-The list of packages for each project can be seen in the .csproj file.
+The list of packages for each project can be seen in the respective .csproj file.
 ```
   <ItemGroup>
     <PackageReference Include="DesktopBridge.Helpers" Version="1.2.2" />
