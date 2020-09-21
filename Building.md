@@ -1,5 +1,5 @@
 **Note: This article is under construction.**
-
+### Requirements
 Lively is built using Visual Studio Community 2019 and require:
 1. .Net Core cross-platform development
 2. .Net Core 3.1 SDK
@@ -28,3 +28,4 @@ The list of packages for each project can be seen in the .csproj file.
     <PackageReference Include="SharpZipLib" Version="1.2.0" />
   </ItemGroup>
 ```
+### Project Structure
