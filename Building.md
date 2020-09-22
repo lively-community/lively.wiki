@@ -2,10 +2,10 @@
 ### Requirements
 Lively is built using Visual Studio Community 2019 and require:
 1. .Net Core cross-platform development
-2. .Net Core 3.1 SDK
-3. Windows 10 1903 SDK
-4. .NET Desktop Development
-5. Universal Windows Platform Development
+2. .NET Desktop Development
+3. Universal Windows Platform Development
+4. .Net Core 3.1 SDK
+5. Windows 10 1903 SDK
 
 The libraries used are from nuget package manager, just restore them within visual studio.
 
