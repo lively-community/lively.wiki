@@ -1,9 +1,5 @@
 ## Video Wallpaper
-Lively can play any video files as system wallpaper, navigate to Type & select Video to set video as wallpaper.
-
-Turn any of these media files into wallpaper:-
-
-_(*.wmv; *.3g2; *.3gp; *.3gp2; *.3gpp; *.amv; *.asf;  *.avi; *.bin; *.cue; *.divx; *.dv; *.flv; *.gxf; *.iso; *.m1v; *.m2v; *.m2t; *.m2ts; *.m4v;*.mkv; *.mov; *.mp2; *.mp2v; *.mp4; *.mp4v; *.mpa; *.mpe; *.mpeg; *.mpeg1; *.mpeg2; *.mpeg4; *.mpg; *.mpv2; *.mts; *.nsv; *.nuv; *.ogg; *.ogm; *.ogv; *.ogx; *.ps; *.rec; *.rm; *.rmvb; *.tod; *.ts; *.tts; *.vob; *.vro; *.webm")_
+Lively can play any video files as system wallpaper.
 
 Lively can also stream videoclips from websites: [Streaming Guide](https://github.com/rocksdanister/lively/wiki/Youtube-Wallpaper)
 ## Video Player Setup
