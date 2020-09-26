@@ -2,7 +2,7 @@
 * [Home][home]
 * [Getting Started][setup]
 * [Video Wallpaper][video]
-* [Online Video Stream Wallpapers][y-tube]
+* [Youtube Wallpaper][y-tube]
 * [GIF Wallpaper][gif]
 * [Lively Wallpaper File][lively-zip]
 * Web Wallpaper
