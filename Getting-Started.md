@@ -10,6 +10,10 @@ Check the [Performance](https://github.com/rocksdanister/lively/wiki/Performance
 ## Setup
 Default installation of lively does not require administrator rights (recommended). 
 
+[.Net Core 3.1 x86 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet-core/thank-you/runtime-desktop-3.1.8-windows-x86-installer) and [Visual C++ Redistributable](https://aka.ms/vs/16/release/vc_redist.x86.exe) are required to be installed 
+
+(Lively setup comes with it, just follow the instructions during installation.)
+
 Wallpapers and lively settings are stored in Local Appdata `C:\<UserName>\rocks\AppData\Local\Lively Wallpaper`
 
 When uninstalling user will be prompted whether to delete this folder.
