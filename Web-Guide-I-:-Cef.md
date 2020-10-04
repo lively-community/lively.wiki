@@ -5,7 +5,7 @@ Everything that works on regular browser will work the same, including some adde
 
 ## Difference between Lively browser and chromium?
 * Video/audio autoplay is allowed, no need to mute audio.
-* Additional Lively API Support: https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data
+* [Lively API](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data) support.
 * Hyperlinks open in the same window.
 * Custom link handling for Shadertoy and error.
 * Right click menu is disabled.
