@@ -22,5 +22,5 @@ Web browsers block local disk file access to webpages for security reasons, inor
 There is a third option, you can make a custom function that scans the subdirectories of the parent html and load only the required files which is what lively is doing with Cefsharp using `RegisterScheme()` function that came with it.
 
 #### Fullcontrol
-Lively has fullcontrol over the browser instance and this allows interesting applications through Lively API:
+Lively has complete control over the browser instance and this allows interesting applications through Lively API:
 https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data
