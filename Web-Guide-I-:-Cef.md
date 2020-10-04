@@ -1,7 +1,14 @@
 ## Chromium Embedded Framework
 Lively bundles lightweight chromium rendering engine CEF. 
 
-Everything that works on regular browser will work the same, including some added features such as retrieving system audio data.
+Everything that works on regular browser will work the same, including some added features such as retrieving system information.
+
+## Difference between Lively browser and chromium?
+* Video/audio autoplay is allowed, no need to mute audio.
+* Additional Lively API Support: https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data
+* Hyperlinks open in the same window.
+* Right click menu is disabled.
+* File downloading is disabled.
 
 ## Why bundle a full web browser, why not use already installed browser on the system?
 Namely two reasons:
@@ -16,5 +23,3 @@ There is a third option, you can make a custom function that scans the subdirect
 #### System audio visualiser
 cscore is used to analyse the sound coming from the system and this data is sent to the webpage using chrimium's ipc,
 Just call `livelyAudioListener(audioArray)` in javascript file; Check out Audio documentation for more details.
-
-_Error/debug information for the loaded webpage will be saved in **debug.log** located at **external/cef/** folder, access the file after closing the wallpaper._
