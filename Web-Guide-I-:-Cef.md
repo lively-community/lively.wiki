@@ -7,7 +7,7 @@ Everything that works on regular browser will work the same, including some adde
 * Video/audio autoplay is allowed, no need to mute audio.
 * [Lively API](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data) support.
 * Hyperlinks open in the same window.
-* Custom link handling for Shadertoy and error.
+* Custom link handling for Shadertoy.
 * Right click menu is disabled.
 * File downloading is disabled.
 
