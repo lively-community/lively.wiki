@@ -10,6 +10,7 @@ Everything that works on regular browser will work the same, including some adde
 * Custom link handling for Shadertoy.
 * Right click menu is disabled.
 * File downloading is disabled.
+* Minimal - no extension support etc.. less RAM usage.
 
 ## Why bundle a full web browser, why not use already installed browser on the system?
 Namely two reasons:
