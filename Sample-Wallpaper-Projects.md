@@ -2,6 +2,9 @@
 #### Shadertoy.com shader port with interaction
 https://github.com/rocksdanister/shadertoy-heartfelt
 
+#### Lively system information API demo
+https://github.com/rocksdanister/system-stats-wallpaper
+
 #### Weather Forecast
 https://github.com/rocksdanister/weather-fetch-wallpaper
 
