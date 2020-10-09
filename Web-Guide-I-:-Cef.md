@@ -3,15 +3,6 @@ Lively bundles lightweight chromium rendering engine CEF.
 
 Everything that works on regular browser will work the same, including some added features such as retrieving system information.
 
-## Difference between Lively browser and chromium?
-* Video/audio autoplay is allowed, no need to mute audio.
-* Lively API support for [System Data](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data) and [Input.](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction)
-* Hyperlinks open in the same window.
-* Custom link handling for Shadertoy.
-* Right click menu is disabled.
-* File downloading is disabled.
-* Minimal - no extension support etc.. less RAM usage.
-
 ## Why bundle a full web browser, why not use already installed browser on the system?
 Namely two reasons:
 * To avoid --allow-file-access-from-files flag or server setup.  
@@ -25,3 +16,13 @@ There is a third option, you can make a custom function that scans the subdirect
 #### Fullcontrol
 Lively has complete control over the browser instance and this allows interesting applications through Lively API:
 https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data
+
+## Difference between Lively browser and chromium?
+* Video/audio autoplay is allowed, no need to mute audio.
+* Lively API support for [System Data](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data) and [Input.](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction)
+* Hyperlinks open in the same window.
+* Custom link handling for Shadertoy.
+* Right click menu is disabled.
+* File downloading is disabled.
+* Uses memory cache, settings and cookie gets removed on exit (disk cache can be configured in lively settings.)
+* Minimal - no extension support etc.. less RAM usage.
