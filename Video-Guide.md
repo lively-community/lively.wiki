@@ -24,7 +24,7 @@ libMPV (External) means the player is a separate program being managed by lively
 
 This is the default and recommended videoplayer.
 
-Custom configuration file can be used by creating the file in:
+Custom configuration file can be used by creating the file in (Lively v1.1.3 or above):
 
 `C:\Users\<UserName>\AppData\Local\Lively Wallpaper\mpv\mpv.conf`
 
