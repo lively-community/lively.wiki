@@ -22,7 +22,7 @@
 [home]: https://github.com/rocksdanister/lively/wiki
 [setup]: https://github.com/rocksdanister/lively/wiki/Getting-Started
 [video]: https://github.com/rocksdanister/lively/wiki/Video-Guide
-[y-tube]: https://github.com/rocksdanister/lively/wiki/Youtube-Wallpaper
+[y-tube]: https://github.com/rocksdanister/lively/wiki/Streaming-Wallpaper
 [gif]: https://github.com/rocksdanister/lively/wiki/GIF-Guide
 [web_cef]: https://github.com/rocksdanister/lively/wiki/Web-Guide-I-:-Cef
 [web_audio]: https://github.com/rocksdanister/lively/wiki/Web-Guide-II-:-System-Audio-Data
