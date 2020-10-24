@@ -1,7 +1,7 @@
 ## Video Wallpaper
 Lively can play any video files as system wallpaper.
 
-Lively can also stream videoclips from websites: [Streaming Guide](https://github.com/rocksdanister/lively/wiki/Youtube-Wallpaper)
+Lively can also stream videoclips from websites: [Streaming Guide](https://github.com/rocksdanister/lively/wiki/Streaming-Wallpaper)
 ## Video Player Setup
 Currently lively supports these videoplayers for wallpaper:
 * Windows Media Foundation (wmf)
