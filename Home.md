@@ -1,7 +1,7 @@
 ### Index
 * [Home][home]
 * [Getting Started][setup]
-* [Video Wallpaper][video]
+* [Streaming Wallpaper][video]
 * [Youtube Wallpaper][y-tube]
 * [GIF Wallpaper][gif]
 * [Lively Wallpaper File][lively-zip]
