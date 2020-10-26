@@ -14,7 +14,7 @@ Media Foundation comes installed with Windows unless you are using special versi
 If playback fails install the correct codec from
 https://www.codecguide.com/windows_media_codecs.htm
 
-Not recommended due to being outdated.
+Not recommended due to being limited in features.
 
 #### libMPV
 Uses [mpv player](https://github.com/mpv-player/mpv) engine.
