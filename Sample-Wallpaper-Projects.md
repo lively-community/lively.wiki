@@ -2,6 +2,9 @@
 #### Shadertoy.com shader port with interaction
 https://github.com/rocksdanister/shadertoy-heartfelt
 
+#### Lively audio visualizer API demo
+https://github.com/NowbodyAnybody/Lively-Audio-Visualizer
+
 #### Lively system information API demo
 https://github.com/rocksdanister/system-stats-wallpaper
 
