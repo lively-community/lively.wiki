@@ -7,7 +7,7 @@ So to answer the question - it all depends on the wallpaper you choose to run.
 
 Every gpu, including Intel HD graphics have dedicated hardware to process video - so video wallpapers should be consistent in terms of resource cost if you use the same quality video (provided you are playing supported video file by your hardware, if working correctly taskmanager will show it as **Video Decode** in **GPU Engine** section.) 
 
-A simple website wallpaper that refreshes less often should take even less resources.
+Website wallpaper can be made less resource intensive depending on its design (refreshing less often, low fps, simple design..)
 
 **_Regardless of wallpaper type, lively will completetly pause the playback of the wallpaper when fullscreen apps or games run._**
 
