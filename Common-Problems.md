@@ -31,9 +31,7 @@ Install latest Visual C++ Redistributable: [vc_redist.x86.exe](https://aka.ms/vs
 3. In Signal Enhancements, uncheck Enable audio enhancements & apply.
 
 ### Can I login to websites?
-Yes its possible, follow the steps:
-
-https://github.com/rocksdanister/lively/issues/10#issuecomment-696098947
+Yes its possible, follow these [steps.](https://github.com/rocksdanister/lively/issues/10#issuecomment-696098947)
 
 ### Antivirus warning/ Files missing?
 Some antivirus software's heuristics system will report lively as virus depending on its sensitivity, not a lot I can do here. 
