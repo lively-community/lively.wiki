@@ -25,3 +25,6 @@ Lively has complete control over the browser instance and its actions.
 * File downloading is disabled.
 * Uses memory cache, settings and cookie gets removed on exit (disk cache can be configured in lively settings.)
 * Minimal - no extension support etc.. less RAM usage.
+
+## How to login to websites
+https://github.com/rocksdanister/lively/issues/10#issuecomment-696098947
