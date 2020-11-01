@@ -13,6 +13,9 @@ Click **More info** => **run anyway**
 ### .Net Core required message?
 Install [.NET Core 3.1 x86 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet-core/thank-you/runtime-desktop-3.1.8-windows-x86-installer)
 
+### Video wallpapers(Example: Eternal Light) not working?
+Windows N/KN users need to install additional codec for video playback: https://www.codecguide.com/windows_media_codecs.htm
+
 ### High Desktop Window Manager cpu usage?
 If you have multiple monitors, make sure they are all connected to the same gpu.
 
