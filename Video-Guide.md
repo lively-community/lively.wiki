@@ -1,6 +1,10 @@
 ## Video Wallpaper
 Lively can play any video files as system wallpaper.
 
+**Note:** Windows N/KN users need to install additional codec for video playback:
+
+https://www.codecguide.com/windows_media_codecs.htm
+
 ## Video Player Setup
 Currently lively supports these videoplayers for wallpaper:
 * Windows Media Foundation (wmf)
@@ -10,19 +14,16 @@ Currently lively supports these videoplayers for wallpaper:
 In settings videoplayer can be switched realtime during playback.
 
 #### Microsoft Media Foundation (wmf)
-Media Foundation comes installed with Windows unless you are using special version of Windows like Windows N.
+Use built in windows video player.
 
-If playback fails install the correct codec from:
-https://www.codecguide.com/windows_media_codecs.htm
-
-Not recommended due to being limited in features.
+Not recommended due to being limited features and not updated.
 
 #### libMPV
 Uses [mpv player](https://github.com/mpv-player/mpv) engine.
 
 libMPV (External) means the player is a separate program being managed by lively.
 
-External player is recommended for stability reasons, if it encounter an error this does not cause lively or remaining wallpapers to crash.
+External player is recommended for stability reasons, if the player encounter an error this does not cause lively or remaining wallpapers to crash.
 
 Custom mpv configuration file can be used by creating the file in (Lively v1.1.3 or above):
 
