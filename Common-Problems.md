@@ -13,7 +13,7 @@ Click **More info** => **run anyway**
 ### .Net Core required message?
 Install [.NET Core 3.1 x86 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet-core/thank-you/runtime-desktop-3.1.8-windows-x86-installer)
 
-### Video wallpapers(Example: Eternal Light) not working?
+### Video wallpapers (Example: Eternal Light) not working?
 If your Windows version is N/KN additional codec installation is required: https://www.codecguide.com/windows_media_codecs.htm
 
 Otherwise create a bug report.
