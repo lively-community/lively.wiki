@@ -6,7 +6,7 @@ Using mpv player and youtube-dl lively can play video streams from video streami
 
 To adjust video quality, Settings -> Wallpaper > Stream -> Video Quality.
 
-(Player will restart to apply new settings if running.)
+(Player will restart to apply new settings if already running.)
 
 #### Problems?
 1. youtube-dl requires [Microsoft Visual C++ 2010 ](https://www.microsoft.com/en-US/download/details.aspx?id=5555) to run, install it if its not working.
