@@ -11,6 +11,7 @@ In settings videoplayer can be switched realtime during playback.
 
 #### Microsoft Media Foundation (wmf)
 Media Foundation comes installed with Windows unless you are using special version of Windows like Windows N.
+
 If playback fails install the correct codec from
 https://www.codecguide.com/windows_media_codecs.htm
 
@@ -21,7 +22,7 @@ Uses [mpv player](https://github.com/mpv-player/mpv) engine.
 
 libMPV (External) means the player is a separate program being managed by lively.
 
-This is the default and recommended videoplayer.
+External player is recommended for stability reasons, if the wallpaper encounter an error it does not cause lively or remaining wallpapers to halt.
 
 Custom mpv configuration file can be used by creating the file in (Lively v1.1.3 or above):
 
