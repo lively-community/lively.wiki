@@ -1,7 +1,7 @@
 ## Video Wallpaper
 Lively can play any video files as system wallpaper.
 
-## Note: Windows N/KN
+## Windows N/KN Requirement
 Windows N/KN users need to install additional codec for video playback:
 
 https://www.codecguide.com/windows_media_codecs.htm
