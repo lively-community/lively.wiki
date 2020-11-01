@@ -33,3 +33,5 @@ Uses [vlc player](https://github.com/videolan/libvlcsharp) engine.
 
 libVLC (External) means the player is a separate program being managed by lively.
 
+Lively dose not include this player by default, separate download is required.
+
