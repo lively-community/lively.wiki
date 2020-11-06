@@ -1,4 +1,4 @@
-Lively can play video streams using the web browser.
+Lively can play video streams using its web browser.
 
 **Simply drag and drop the video website address into lively window to set as wallpaper.**
 
