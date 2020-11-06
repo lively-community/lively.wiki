@@ -1,8 +1,8 @@
 Lively can play video streams using the web browser.
 
-Alternatively Using mpv player and youtube-dl can be used to play video streams.
+Alternatively mpv player and youtube-dl can be used to play video streams.
 
-### Setup
+### mpv player Setup
 Download the latest version of youtube-dl software and close any running video wallpapers, navigate to lively install location `plugins/libMPVPlayer/lib` and copy the youtube-dl.exe file to this location.
 
 **Simply drag and drop the video website address into lively window to set as wallpaper.**
