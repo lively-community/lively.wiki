@@ -21,7 +21,7 @@ Not recommended due to being limited features and not updated.
 #### libMPV
 Uses [mpv player](https://github.com/mpv-player/mpv) engine, this is the default and recommended player.
 
-libMPV (External) means the player is a separate program being managed by lively.
+libMPV (External) means the player is a separate program being controlled by lively.
 
 External player is recommended for stability reasons, if the player encounter an error this does not cause lively or remaining wallpapers to crash.
 
