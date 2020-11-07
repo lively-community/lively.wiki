@@ -19,9 +19,9 @@ Use built in windows video player.
 Not recommended due to being limited features and not updated.
 
 #### libMPV
-Uses [mpv player](https://github.com/mpv-player/mpv) engine, this is the default and recommended player.
+Uses [mpv player](https://github.com/mpv-player/mpv) engine.
 
-libMPV (External) means the player is a separate program being controlled by lively.
+libMPV (External) means the player is a separate program being controlled by lively, this is the default and recommended player.
 
 External player is recommended for stability reasons, if the player encounter an error this does not cause lively or remaining wallpapers to crash.
 
