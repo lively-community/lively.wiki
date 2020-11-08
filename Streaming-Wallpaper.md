@@ -13,6 +13,6 @@ Alternatively mpv player and youtube-dl can be used to play video streams.
 
 #### Problems?
 1. youtube-dl requires [Microsoft Visual C++ 2010 ](https://www.microsoft.com/en-US/download/details.aspx?id=5555) to run, install it if its not working.
-2. Update the youtube-dl file.
+2. Update the youtube-dl.
 3. Still not working?
 mpv player and youtube-dl are projects I'm not officially affiliated with, if you find issues with the software make a bug report directly to its developers.
