@@ -23,7 +23,7 @@ Uses [mpv player](https://github.com/mpv-player/mpv) engine.
 
 libMPV (External) is the default and recommended player; external means it is a separate program controlled by lively.
 
-External player is recommended for stability reasons, if the player encounter an error this does not cause lively or remaining wallpapers to crash.
+External player is recommended for stability reasons, if the player encounter a problem this does not cause lively or remaining wallpapers to crash.
 
 Custom mpv configuration file can be used by creating the file in (Lively v1.1.3 or above):
 
