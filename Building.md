@@ -40,7 +40,7 @@ Both the videoplayer (libVLC and libMPV) and web browser (CefSharp) are separate
 2. Portability- keeping the wallpaper player and main UI separate allows mix and matching frameworks and more.
 3. Efficiency - in the future Lively UI and Core can be made separate programs.
 
-Currently the web browser is hosted in a separate repository and is using .net framework 4.7.2:
+Currently the web browser is hosted in a separate repository:
 
 https://github.com/rocksdanister/lively-cef
 
