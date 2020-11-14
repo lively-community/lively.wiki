@@ -46,10 +46,10 @@ https://github.com/rocksdanister/lively-cef
 
 Lively's own wallpaper plugin programs are coded to close themselves in the event Lively main program shutdown unexpectedly.
 
-For external program .exe (Unity, godot..) wallpapers in the event Lively crashes - livelySubProcess is the watchdog program that terminates them and refreshes desktop; this is not required for Lively to run.
+For external program .exe (Unity, godot..) wallpapers in the event Lively crashes - `livelySubProcess` is the watchdog program that terminates them and refreshes desktop; this is not required for Lively to run.
 
 ### Wallpaper Plugin
-New wallpaper player/plugin can be added by implementing the IWallpaper interface:
+New wallpaper player/plugin can be added by implementing the `IWallpaper` interface:
 
 https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/src/livelywpf/livelywpf/Core/Interface/Wallpaper.cs
 
