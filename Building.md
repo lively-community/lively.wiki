@@ -35,7 +35,10 @@ Further read:
 
 https://docs.microsoft.com/en-us/windows/apps/desktop/modernize/host-custom-control-with-xaml-islands
 
-Both the videoplayer (libVLC and libMPV) and web browser (CefSharp) are separate programs, this is done for stability reasons - if the player program encounter a problem this does not cause lively or remaining wallpapers to crash.
+Both the videoplayer (libVLC and libMPV) and web browser (CefSharp) are separate programs, this is done for two reasons:
+1. Stability - if the player program encounter a problem this does not cause lively or remaining wallpapers to crash.
+2. Portability- by keeping the wallpaper player and main UI separate this allows mix and matching frameworks and more.
+3. Efficiency - in the future Lively UI and Core can be made separate programs.
 
 Currently the web browser is hosted in a separate repository and is using .net framework 4.7.2:
 
@@ -43,7 +46,7 @@ https://github.com/rocksdanister/lively-cef
 
 Lively's own wallpaper plugin programs are coded to close themselves in the event Lively main program shutdown unexpectedly.
 
-For external program .exe (Unity, godot..) wallpapers - livelySubProcess is a watchdog program - in the event Lively crashes it terminates them and refreshes desktop.
+For external program .exe (Unity, godot..) wallpapers in the event Lively crashes - livelySubProcess is the watchdog program that terminates them and refreshes desktop; this is not required for Lively to run.
 
 ### Wallpaper Plugin
 New wallpaper player/plugin can be added by implementing the IWallpaper interface:
