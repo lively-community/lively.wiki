@@ -19,9 +19,35 @@ Alternatively the list of libraries used for each project can be seen in the res
 ```
 Lively is a 32bit application and build is tested for only x86, so set CPU to x86 from Any CPU.
 
+### Introduction
+How is Lively drawing behind desktop icons?
+
+https://www.codeproject.com/Articles/856020/Draw-Behind-Desktop-Icons-in-Windows-plus
+
+https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/src/livelywpf/livelywpf/Core/SetupDesktop.cs
+
 ### Project Structure
 Lively is a WPF(Windows Presentation Foundation) application hosting native UWP(Universal Windows Platform) controls using XAML Island.
 
+The UWP controls are under `UserControls` folder.
+
 Further read:
 https://docs.microsoft.com/en-us/windows/apps/desktop/modernize/host-custom-control-with-xaml-islands
+
+Both the videoplayer (libVLC and libMPV) and web browser (CefSharp) are separate programs, this is done for stability reasons - if the player program encounter a problem this does not cause lively or remaining wallpapers to crash.
+
+Currently the web browser is hosted in a separate repository and is using .net framework 4.7.2:
+
+https://github.com/rocksdanister/lively-cef
+
+### Wallpaper Plugin
+New wallpaper player/plugin can be added by implementing the IWallpaper interface:
+
+https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/src/livelywpf/livelywpf/Core/Interface/Wallpaper.cs
+
+1. Make a new class implementing IWallpaper interface in `Core/Wallpapers` folder.
+2. Add new WallpaperType enum category (if required) in the `Enums.cs` file.
+3. Implement new plugin selection in `SetupDesktop.cs`
+4. (Optional) If the new plugin require user input you need to setup lively to forward it in `RawInputDX.xaml.cs`
+
 
