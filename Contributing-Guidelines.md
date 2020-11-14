@@ -3,3 +3,5 @@ For how to build lively and project structure check [Building Instructions.](htt
 Translation Pull requests goto [Lively-translations repo.](https://github.com/rocksdanister/lively-translations)
 
 Any pull requests with detailed description and comments are welcome :)
+
+If you are attempting some big changes confirm with me before starting.
