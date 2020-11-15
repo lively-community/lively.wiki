@@ -9,11 +9,11 @@ Alternatively mpv player and youtube-dl can be used to play video streams.
 3. Navigate to Lively install location.
 * For non-admin install:
 
-  `C:\Users\<UserName>\AppData\Local\Programs\Lively Wallpaper`
+  `C:\Users\<UserName>\AppData\Local\Programs\Lively Wallpaper\`
 
 * For admin install:
 
-  `C:\Program Files (x86)\Lively Wallpaper`
+  `C:\Program Files (x86)\Lively Wallpaper\`
 
 4. Goto `plugins/libMPVPlayer/lib` and copy the `youtube-dl.exe` file to this location.
 5. Make sure "Detect Streams" is checked in Lively Settings -> Wallpaper > Stream
