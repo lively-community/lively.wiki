@@ -6,10 +6,19 @@ Simply drag and drop the video website address into lively window to set as wall
 Alternatively mpv player and youtube-dl can be used to play video streams.
 1. Download the latest version of youtube-dl software.
 2. Close any running video wallpapers.
-3. Navigate to lively install location `plugins/libMPVPlayer/lib` and copy the `youtube-dl.exe` file to this location.
-4. Make sure "Detect Streams" is checked in Lively Settings -> Wallpaper > Stream
-5. Simply drag and drop the video website address into lively window to set as wallpaper.
-6. To adjust video quality, Lively Settings -> Wallpaper > Stream -> Video Quality.
+3. Navigate to Lively install location.
+* For non-admin install:
+
+  `C:\Users\<UserName>\AppData\Local\Programs\Lively Wallpaper`
+
+* For admin install:
+
+  `C:\Program Files (x86)\Lively Wallpaper`
+
+4. Goto `plugins/libMPVPlayer/lib` and copy the `youtube-dl.exe` file to this location.
+5. Make sure "Detect Streams" is checked in Lively Settings -> Wallpaper > Stream
+6. Simply drag and drop the video website address into lively window to set as wallpaper.
+7. To adjust video quality, Lively Settings -> Wallpaper > Stream -> Video Quality.
 
 #### Problems?
 1. youtube-dl requires [Microsoft Visual C++ 2010 ](https://www.microsoft.com/en-US/download/details.aspx?id=5555) to run, install it if its not working.
