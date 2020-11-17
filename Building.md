@@ -23,8 +23,6 @@ How is Lively drawing behind desktop icons?
 
 https://www.codeproject.com/Articles/856020/Draw-Behind-Desktop-Icons-in-Windows-plus
 
-https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/src/livelywpf/livelywpf/Core/SetupDesktop.cs
-
 ### Project Structure
 Lively is a WPF(Windows Presentation Foundation) application hosting native UWP(Universal Windows Platform) controls using XAML Island.
 
