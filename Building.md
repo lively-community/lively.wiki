@@ -52,7 +52,7 @@ https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/src/livelyw
 
 1. Make a new class implementing IWallpaper interface in `Core/Wallpapers` folder.
 2. Add new WallpaperType enum category (if required) in the `Enums.cs` file.
-3. Implement new plugin selection in `Core/SetupDesktop.cs`
+3. Implement new plugin selection in `Core/SetupDesktop.cs` SetWallpaper() function.
 4. (Optional) If the new plugin require user input you need to setup lively to forward it in `RawInputDX.xaml.cs` or make a hook within the program itself as the desktop does not pass input messages by itself.
-
+5. (Optional) Implement wallpaper preview code in WallpaperPreviewWindow.xaml.cs
 
