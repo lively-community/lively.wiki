@@ -12,5 +12,6 @@ Cons:
 1. Lacks modern UI features such as smooth scroll, animated preview etc.
 2. No preview gif generation during wallpaper import.
 3. No application wallpaper (unity, godot..) support.
-4. Slower updates compared to Github release.
-5. Slightly higher memory usage.
+4. Application theme does not change automatically with Windows.
+5. Slower updates compared to Github release.
+6. Slightly higher memory usage.
