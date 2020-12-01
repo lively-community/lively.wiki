@@ -20,4 +20,4 @@ If Github release is giving you problems/you are unable to install .net runtime 
 6. Slightly higher memory usage.
 
 ## Note
-Wallpaper compatibility is maintained, all the wallpapers work the same regardless of the version of Lively.
+Wallpaper compatibility is maintained, all the supported wallpapers work the same regardless of the version of Lively.
