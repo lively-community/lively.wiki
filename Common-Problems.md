@@ -1,4 +1,4 @@
-### Lively crashed, how do I share my problem?
+### Having a problem, how do I get help?
 Open Lively's AppData folder:
  
 `C:\Users\<UserName>\AppData\Local\Lively Wallpaper\`
