@@ -9,7 +9,7 @@ Require Windows version 1903 or above and installation of .net runtime and other
 If Github release is giving you problems/you are unable to install .net runtime on host system, this is an alternative.
 
 #### Pros:
-1. Simpler and distributed through Windows store updates.
+1. Simpler and updated through Windows store.
 2. Works on older version of Windows.
 3. Fully self contained, dependency installation not required.
 
