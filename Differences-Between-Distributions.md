@@ -3,6 +3,8 @@ Latest and recommended version of Lively with all the features available and fre
 
 Require Windows version 1903 or above and installation of .net runtime and other dependencies.
 
+**Download:** https://github.com/rocksdanister/lively/releases
+
 ## Windows Store
 If Github release is giving you problems/you are unable to install .net runtime on host system, this is an alternative.
 
@@ -18,6 +20,8 @@ If Github release is giving you problems/you are unable to install .net runtime 
 4. Application theme does not change automatically with Windows.
 5. Slower updates compared to Github release.
 6. Slightly higher memory usage.
+
+**Download:** https://www.microsoft.com/store/apps/9NTM2QC6QWS7
 
 ## Note
 Wallpaper compatibility is maintained, all the supported wallpapers work the same regardless of the version of Lively.
