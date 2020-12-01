@@ -3,7 +3,7 @@ Open Lively's AppData folder:
  
 `C:\Users\<UserName>\AppData\Local\Lively Wallpaper\`
  
-(Open Lively settings and press the button to the right-side of Wallpaper Directory to open this folder.)
+(Alternatively open Lively settings and press the button to the right-side of Wallpaper Directory to open this folder.)
 
 Navigate to `logs` folder and share the log file(s) along with more information by filling an [Issue](https://github.com/rocksdanister/lively/issues/new/choose) on github.
 
