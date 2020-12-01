@@ -1,5 +1,5 @@
 ### Lively crashed, how do I share my problem?
-Open Lively's AppData folder:
+Open Lively's AppData folder (Github version):
  
 `C:\Users\<UserName>\AppData\Local\Lively Wallpaper\`
  
