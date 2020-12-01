@@ -12,6 +12,7 @@ If Github release is giving you problems/you are unable to install .net runtime 
 1. Simpler and updated through Windows store.
 2. Works on older version of Windows 10.
 3. Fully self contained, dependency installation such as .net core, visual c++ etc not required.
+4. App system settings and uninstall handled by windows.
 
 #### Cons:
 1. Lacks modern UI features such as smooth scroll, animated preview etc.
