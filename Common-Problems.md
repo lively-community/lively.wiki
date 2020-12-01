@@ -1,6 +1,6 @@
 ### Lively crashed, how do I share my problem?
 Share the crashlog file from Local Appdata folder `C:\Users\<UserName>\AppData\Local\Lively Wallpaper\logs`
-with detailed information on steps you took when the crash happened by either creating an [Issue](https://github.com/rocksdanister/lively/issues) on github (recommended.)
+with detailed information on steps you took when the crash happened by creating an [Issue](https://github.com/rocksdanister/lively/issues) on github (recommended.)
 
 ### Lively keeps crashing on start?
 Do you have any fps overlay software like Rivatuner statistics server(RTSS) from msi afterburner or equivalent on system? 
