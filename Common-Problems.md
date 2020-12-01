@@ -3,7 +3,7 @@ Open the crashlog folder:
  
 `C:\Users\<UserName>\AppData\Local\Lively Wallpaper\logs`
  
-(Navigate to Lively settings and press the button to the right-side of Wallpaper Directory to open the folder.)
+(Navigate to Lively settings and press the button to the right-side of Wallpaper Directory to open the appdata folder.)
 
 and share the log file(s) with detailed information on steps you took when the crash happened by creating an [Issue](https://github.com/rocksdanister/lively/issues) on github.
 
