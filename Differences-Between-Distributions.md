@@ -11,7 +11,7 @@ If Github release is giving you problems/you are unable to install .net runtime 
 #### Pros:
 1. Simpler and updated through Windows store.
 2. Works on older version of Windows.
-3. Fully self contained, dependency installation not required.
+3. Fully self contained, dependency installation such .net core not required.
 
 #### Cons:
 1. Lacks modern UI features such as smooth scroll, animated preview etc.
