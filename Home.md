@@ -13,6 +13,7 @@
   * [System Data][web_sysinfo]
   * [Shader][web_shader]
 * [Performance][perf]
+* [Differences Between Distributions][dist_diff]
 * [Common Problems][problems]
 * [Building][build]
 * [Contributing Guidelines][pull-request]
@@ -36,3 +37,4 @@
 [build]: https://github.com/rocksdanister/lively/wiki/Building
 [pull-request]: https://github.com/rocksdanister/lively/wiki/Contributing-Guidelines
 [wp_sample]: https://github.com/rocksdanister/lively/wiki/Sample-Wallpaper-Projects
+[dist_diff]: https://github.com/rocksdanister/lively/wiki/Differences-Between-Distributions
