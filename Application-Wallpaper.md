@@ -1,4 +1,4 @@
-Lively can set any application that can render its own gui window as wallpaper.
+Lively can set any application that can render a gui window as wallpaper.
 
 Lively can also handle games made in Unity and Godot engine.
 
