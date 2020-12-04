@@ -3,6 +3,7 @@
 * [Getting Started][setup]
 * [Video Wallpaper][video]
 * [Streaming Wallpaper][y-tube]
+* [Application Wallpaper][app-wallpaper]
 * [GIF Wallpaper][gif]
 * [Lively Wallpaper File][lively-zip]
 * Web Wallpaper
@@ -38,3 +39,4 @@
 [pull-request]: https://github.com/rocksdanister/lively/wiki/Contributing-Guidelines
 [wp_sample]: https://github.com/rocksdanister/lively/wiki/Sample-Wallpaper-Projects
 [dist_diff]: https://github.com/rocksdanister/lively/wiki/Differences-Between-Distributions
+[app-wallpaper]: https://github.com/rocksdanister/lively/wiki/Application-Wallpaper
