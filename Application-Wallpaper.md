@@ -1,4 +1,4 @@
-Lively can set any application that can render a gui window as wallpaper.
+Lively can set any application that can render its own gui window as wallpaper.
 
 Lively can also handle games made in Unity and Godot engine.
 
@@ -10,3 +10,4 @@ Lively can also handle games made in Unity and Godot engine.
 * If the application tries to enter fullscreen mode, Lively wallpaper import wizard will fail.
 * Do not try to change application position or size during runtime, Lively will be managing this.
 * If the application require commandline arguments, currently there is no gui way to enter this.
+* Application that open multiple windows is not supported.
