@@ -6,4 +6,4 @@ Lively uses native windows 10 image control for gif playback and performance imp
 Alternatively mpv player can be used to play gifs, which supports **Integer scaling** for sharpness.
 
 ## Note
-Lively also supports regular picture files.
+Lively also supports regular picture files (jpeg, png, webmp ..)
