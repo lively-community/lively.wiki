@@ -25,4 +25,4 @@ If Github release is giving you problems/you are unable to install .net runtime 
 **Download:** https://www.microsoft.com/store/apps/9NTM2QC6QWS7
 
 ## Note
-Wallpaper compatibility is maintained, all the supported wallpapers work the same regardless of the version of Lively you use.
+Wallpaper compatibility is maintained, all the supported wallpapers work the same whichever version you use.
