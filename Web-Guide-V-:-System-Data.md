@@ -17,8 +17,8 @@ Gets system hardware information such as cpu, gpu usage, temperature etc.
 function livelySystemInformation(data)
 {
    var obj = JSON.parse(data);
-   console.log("CPU:" + obj.CPU + " GPU:" + obj.GPU + " RAM:" + obj.RAM + 
-		" NetDown:" + obj.NetDown + " NetUp:" + obj.NetUp);
+   console.log("CPU%:" + obj.CPU + " GPU%:" + obj.GPU + " RAM(Free):" + obj.RAM + 
+		" NetDown(Byte/s):" + obj.NetDown + " NetUp(Byte/s):" + obj.NetUp);
 }
 ```
 
@@ -29,6 +29,7 @@ Any application that shows its track in Windows media control will work.
 ```js
 function livelyCurrentTrack(data)
 {
-
+   var obj = JSON.parse(data);
+   console.log(obj.Title + " " + obj.Artist);
 }
 ```
