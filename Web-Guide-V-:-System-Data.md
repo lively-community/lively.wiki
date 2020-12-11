@@ -4,7 +4,7 @@
 ### --system-audio 
 Lively can return a 128 length decimal number array with system audio data. Just write the function livelyAudioListener(audioArray) in javascript file, lively will call the function whenever audio data is available (typically >=33ms). The values will be between 0-1(not always, be sure to verify).
 
-```
+```js
 function livelyAudioListener(audioArray)
 {
 
@@ -13,10 +13,12 @@ function livelyAudioListener(audioArray)
 
 ### --system-information
 Gets system hardware information such as cpu, gpu usage, temperature etc.
-```
-function livelySystemInformation(systemData)
+```js
+function livelySystemInformation(data)
 {
-
+   var obj = JSON.parse(data);
+   console.log("CPU:" + obj.CPU + " GPU:" + obj.GPU + " RAM:" + obj.RAM + 
+		" NetDown:" + obj.NetDown + " NetUp:" + obj.NetUp);
 }
 ```
 
@@ -24,7 +26,7 @@ function livelySystemInformation(systemData)
 Gets the currently playing audio track from Windows - works with youtube(chrome), spotify, foobar, media players... 
 
 Any application that shows its track in Windows media control will work.
-```
+```js
 function livelyCurrentTrack(audioData)
 {
 
