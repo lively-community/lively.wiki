@@ -16,7 +16,7 @@ Lively **v0.9.5** onwards supports mouse inputs (left click, drag & movements on
 4. Once wallpaper is launched you will get a **Customise Wallpaper** button in Lively window & system-tray to access the menu.
 
 Example:
-```js
+```json
 //LivelyProperties.json in wallpaper path
  {
   "property1Class": {
