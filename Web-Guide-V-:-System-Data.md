@@ -27,7 +27,7 @@ Gets the currently playing audio track from Windows - works with youtube(chrome)
 
 Any application that shows its track in Windows media control will work.
 ```js
-function livelyCurrentTrack(audioData)
+function livelyCurrentTrack(data)
 {
 
 }
