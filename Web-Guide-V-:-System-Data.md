@@ -19,7 +19,7 @@ function livelySystemInformation(data)
     var obj = JSON.parse(data);
     console.log(obj.NameCpu + " " + obj.CurrentCpu);
     console.log(obj.NameGpu + " " + obj.CurrentGpu3D);
-    console.log("RAM Total: " + obj.TotalRam);
+    console.log("RAM(Total): " + obj.TotalRam);
     console.log("RAM(Free): " + obj.CurrentRamAvail);
     console.log("NETDOWN(MB/s): " + obj.CurrentNetDown/(1024*1024));
     console.log("NETUP: " + obj.CurrentNetUp);
