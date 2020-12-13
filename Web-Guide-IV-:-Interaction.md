@@ -70,7 +70,7 @@ LivelyProperties.json
 #### Slider
 
 > **Returns**: Integer.
-```javascript
+```json
 //LivelyProperties.json in wallpaper path
  {
   "rainIntensity": {
@@ -89,7 +89,7 @@ LivelyProperties.json
 > **Returns**: String.
 
 Event is called each time a key is pressed.
-```javascript
+```json
 {
  "apiKey": {
    "text" : "Enter API Key",
@@ -101,7 +101,7 @@ Event is called each time a key is pressed.
 #### Dropdown
 
 > **Returns**: item array index, starting from 0
-```javascript
+```json
 {
   "imgSelect": {
     "type": "dropdown",
@@ -119,7 +119,7 @@ Event is called each time a key is pressed.
 #### Folder Dropdown
 Scans the given folder & populate the dropdown list automatically.
 > **Returns**:  Relative file location if file exists, null otherwise.
-``` 
+```json 
 {
 "imgSelect": {
     "type": "folderDropdown",
@@ -137,7 +137,7 @@ Note:
 #### Button
 
 > **Returns**: value String.
-```javascript
+```json
 {
 "btnOK" : {
  "text" : "Click the OK button",
@@ -149,7 +149,7 @@ Note:
 #### Label
 
 > **Returns**: value String.
-```javascript
+```json
 {
  "label1": {
   "type": "label",
@@ -160,7 +160,7 @@ Note:
 #### Color Picker
 
 > **Returns**: hex color string starting with #
-```javascript
+```json
  {
   "overlayColor": {
     "text": "Overlay Color",
@@ -172,7 +172,7 @@ Note:
 #### Checkbox
 
 > **Returns**: true or false.
-```javascript
+```json
 {
   "postProcessingChk": {
     "type": "checkbox",
