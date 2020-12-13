@@ -1,5 +1,5 @@
 ## System Requirement
-* OS: Windows 10 1903 or above
+* OS: Windows 10 1903 or above (Installer version.)
 * Processor: Intel i3 or equivalent
 * Memory: 2048 MB RAM 
 * Graphics: HD Graphics 3000 or above  
