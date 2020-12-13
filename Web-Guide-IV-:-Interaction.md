@@ -105,7 +105,7 @@ Event is called each time a key is pressed.
 {
   "imgSelect": {
     "type": "dropdown",
-    "value": 1, //mountain
+    "value": 1,
     "text": "Image",
     "items": [
       "City",
