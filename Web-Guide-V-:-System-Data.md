@@ -19,7 +19,8 @@ function livelySystemInformation(data)
     var obj = JSON.parse(data);
     console.log(obj.NameCpu + " " + obj.CurrentCpu);
     console.log(obj.NameGpu + " " + obj.CurrentGpu3D);
-    console.log(obj.NameNetCard + " NETDOWN(MB/s): " + obj.CurrentNetDown/(1024*1024) + " NETUP(Bytes/s): " + obj.CurrentNetUp);
+    console.log(obj.NameNetCard + " NETDOWN(MB/s): " + obj.CurrentNetDown/(1024*1024) + 
+                                  " NETUP(Bytes/s): " + obj.CurrentNetUp);
     console.log("RAM(Total): " + obj.TotalRam + " RAM(Free): " + obj.CurrentRamAvail);
 }
 ```
