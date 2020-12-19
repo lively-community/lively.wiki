@@ -12,7 +12,9 @@ function livelyAudioListener(audioArray)
 ```
 
 ### --system-information
-Gets system hardware information such as cpu, gpu usage, temperature etc.
+Gets system hardware information.
+
+Add `--system-information` argument string to LivelyInfo.json and then restart Lively.
 ```js
 function livelySystemInformation(data)
 {
