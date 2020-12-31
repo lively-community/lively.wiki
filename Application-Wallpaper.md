@@ -2,7 +2,7 @@ Lively can set any application that can render its own gui window as wallpaper.
 
 Lively can also handle games made in Unity and Godot engine.
 
-_It goes without saying, do not run random applications you find on the internet as wallpaper unless you are sure it is from a safe source._
+_It goes without saying, do not run random applications you find on the internet as wallpaper unless you are sure it is from a safe._
 
 ## Note
 * Wallpaper playback pause is currently disabled for application wallpapers due to bugs.
