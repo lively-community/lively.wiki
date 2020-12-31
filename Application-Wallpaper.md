@@ -6,7 +6,6 @@ _It goes without saying, do not run random applications you find on the internet
 
 ## Note
 * Wallpaper playback pause is currently disabled for application wallpapers due to bugs.
-* Volume control is currently not enabled for application wallpapers.
 * Make sure to check [Run in background](https://docs.unity3d.com/Manual/class-PlayerSettingsStandalone.html) before building Unity application.
 * Godot games might require selecting `Application Godot (*exe)` in file selection dialogue.
 * If the application tries to enter fullscreen mode, Lively wallpaper import wizard will fail.
