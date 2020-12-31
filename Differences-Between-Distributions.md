@@ -15,7 +15,7 @@ If Github release is giving you problems/you are unable to install .net runtime 
 4. App system settings and removal handled by store.
 
 #### Cons:
-1. Lacks modern UI features such as smooth scroll, animated preview etc.
+1. Lacks modern UI features such as smooth scroll, animated tile preview etc.
 2. No preview gif generation during wallpaper import.
 3. No application wallpaper (unity, godot..) support.
 4. Application theme does not change automatically with Windows.
