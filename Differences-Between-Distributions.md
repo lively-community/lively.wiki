@@ -1,7 +1,7 @@
 ## Github release
 Latest and **recommended** version of Lively with all the features available and frequent updates.
 
-Require Windows version 1903 or above and installation of .net runtime and other dependencies.
+Require **Windows version 1903** or above and installation of .net runtime and other dependencies.
 
 **Download:** https://github.com/rocksdanister/lively/releases
 
