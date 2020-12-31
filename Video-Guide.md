@@ -32,5 +32,8 @@ Uses [vlc player](https://github.com/videolan/libvlcsharp) engine.
 
 libVLC (External) means the player is a separate program controlled by lively.
 
-Lively dose not include this player plugin by default, separate download is required.
+Lively dose not include this player plugin by default, separate download is required:
+1. Download libVLCPlayer.zip from latest release.
+2. Make new folder libVLCPlayer in `<Lively install location>\plugins` and extract the zip contents.
+3. Switch videoplayer to libVLC or libVLC(External) in Lively settings -> Wallpapers -> Video Player.
 
