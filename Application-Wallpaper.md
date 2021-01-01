@@ -7,7 +7,7 @@ _It goes without saying, do not run random applications you find on the internet
 ## Note
 * Wallpaper playback pause is currently disabled for application wallpapers due to bugs.
 * Make sure to check [Run in background](https://docs.unity3d.com/Manual/class-PlayerSettingsStandalone.html) for Unity application.
-* Make sure to set Fullscreen mode to [Windowed](https://docs.unity3d.com/Manual/class-PlayerSettingsStandalone.html) for Unity application.
+* Make sure to set [Fullscreen Mode](https://docs.unity3d.com/Manual/class-PlayerSettingsStandalone.html) to Windowed for Unity application.
 * Godot games might require selecting `Application Godot (*exe)` in file selection dialogue.
 * If the application tries to enter fullscreen mode, Lively wallpaper import wizard will fail.
 * Do not try to change application position or size during runtime, Lively will be managing this.
