@@ -28,7 +28,7 @@ function livelySystemInformation(data)
 ```
 
 ### --system-nowplaying
-Gets the currently playing audio track from Windows - works with youtube(chrome), spotify, foobar, media players... 
+**(THIS FEATURE IS NOT READY)** Gets the currently playing audio track from Windows - works with youtube(chrome), spotify, foobar, media players... 
 
 Any application that shows its track in Windows media control will work.
 ```js
