@@ -11,12 +11,12 @@ Currently lively supports these videoplayers for wallpaper:
 
 In settings videoplayer can be switched realtime during playback.
 
-#### Microsoft Media Foundation (wmf)
+### Microsoft Media Foundation (wmf)
 Use built in windows video player.
 
 Not recommended due to being limited features and not updated.
 
-#### libMPV
+### libMPV
 Uses [mpv player](https://github.com/mpv-player/mpv) engine.
 
 **libMPV (External)** is the **default** and **recommended player**; external means it is a separate program controlled by lively.
@@ -29,7 +29,7 @@ Custom mpv configuration file can be used by creating the file in (Lively v1.1.3
 
 It is also possible to implement [LivelyProperties](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction) for real-time customisation, documentation will be updated soon.
 
-#### libVLC
+### libVLC
 Uses [vlc player](https://github.com/videolan/libvlcsharp) engine.
 
 libVLC (External) means the player is a separate program controlled by lively.
