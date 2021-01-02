@@ -26,8 +26,8 @@ Lively has complete control over the browser instance and its actions.
 * Uses memory cache, settings and cookie gets removed on exit (disk cache can be configured in lively settings.)
 * Minimal - no extension support etc.. less RAM usage.
 
-## WebView2 (Edge)
-Chromium Edge is currently under development and not ready for regular use, this uses the native browser that comes with Windows 10.
+## WebView2 (Microsoft Edge)
+Chromium Edge is currently under development and not ready for regular use, this uses the native browser that comes with the operating system.
 
 Currently require Edge Canary build to be installed in the host system and setting `Lively settings -> Wallpaper -> Web Browser -> Engine` engine to `MS Edge`
 
