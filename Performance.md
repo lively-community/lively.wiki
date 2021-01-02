@@ -11,7 +11,7 @@ Website wallpaper can be made less resource intensive depending on its design (r
 
 **_Regardless of wallpaper type, lively will completetly pause the playback of the wallpaper when fullscreen apps or games run._**
 
-Optionally lively has other options:
+Optionally lively can:
 1. Pause wallpaper based on running application.
 2. Play wallpaper only on desktop. (Wallpaper Playback -> Other Application Focused -> Pause)
 3. Kill wallpaper(coming soon)
