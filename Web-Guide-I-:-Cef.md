@@ -3,7 +3,7 @@ Lively bundles lightweight chromium rendering engine CEF.
 
 Everything that works on regular browser will work the same, including some added features such as retrieving system information.
 
-## Why bundle a full web browser, why not use already installed browser on the system?
+### Why bundle a full web browser, why not use already installed browser on the system?
 Namely two reasons:
 * To avoid --allow-file-access-from-files flag or server setup.  
 * Fullcontrol
@@ -16,7 +16,7 @@ There is a third option, you can make a custom function that scans the subdirect
 #### Fullcontrol
 Lively has complete control over the browser instance and its actions.
 
-## Difference between Lively browser and chromium?
+### Difference between Lively browser and chromium?
 * Video/audio autoplay is allowed, no need to mute audio.
 * Lively API support for [System Data](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data) and [Input.](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction)
 * Hyperlinks open in the same window.
