@@ -29,6 +29,6 @@ Lively has complete control over the browser instance and its actions.
 ## WebView2 (Microsoft Edge)
 Chromium Edge is currently under development and not ready for regular use, this uses the native operating system browser.
 
-Currently require Edge Canary build to be installed in the host system and setting `Lively settings -> Wallpaper -> Web Browser -> Engine` engine to `MS Edge`
+Currently require Edge Canary build to be installed in the host system and setting `Lively settings -> Wallpaper -> Web Browser -> Engine` to `MS Edge`
 
 https://www.microsoftedgeinsider.com/en-us/download
