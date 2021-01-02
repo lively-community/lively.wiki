@@ -23,7 +23,7 @@ Uses [mpv player](https://github.com/mpv-player/mpv) engine.
 
 External player is recommended for stability reasons, if the player program encounter a problem this does not cause lively or remaining wallpapers to crash.
 
-Custom mpv configuration file can be used by creating the file in (require Lively v1.1.3 or above):
+Custom mpv configuration file can be used by creating the file in:
 
 `C:\Users\<UserName>\AppData\Local\Lively Wallpaper\mpv\mpv.conf`
 
