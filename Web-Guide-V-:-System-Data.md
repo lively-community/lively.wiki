@@ -3,8 +3,7 @@
 ### --system-audio 
 Lively can return a 128 length decimal number array with system audio data. Just write the function livelyAudioListener(audioArray) in javascript file, lively will call the function whenever audio data is available (typically >=33ms). The values will be between 0-1(not always, be sure to verify).
 
-Open as `Website Audio (*.html)` wallpaper in add wallpaper page to enable this feature (my bad, will make this easier in the future.)
-```js
+Open as `Website Audio (*.html)` wallpaper in add wallpaper page to enable this feature.
 function livelyAudioListener(audioArray)
 {
 
@@ -14,7 +13,8 @@ function livelyAudioListener(audioArray)
 ### --system-information
 Gets system hardware information.
 
-Add `--system-information` argument string to LivelyInfo.json and then restart Lively to enable this feature.
+Add `--system-information` argument string to LivelyInfo.json and then restart Lively to enable this feature (will make this easier in the future.)
+```js
 ```js
 function livelySystemInformation(data)
 {
