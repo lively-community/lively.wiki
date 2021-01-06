@@ -56,7 +56,7 @@ Example:
 </script>
 </html>
 ```
-
+[Download sample wallpapers](https://github.com/rocksdanister/system-stats-wallpaper/releases)
 ### --system-nowplaying
 **(THIS FEATURE IS NOT READY)** Gets the currently playing audio track from Windows - works with youtube(chrome), spotify, foobar, media players... 
 
