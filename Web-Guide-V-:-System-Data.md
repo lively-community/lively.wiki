@@ -26,6 +26,36 @@ function livelySystemInformation(data)
     console.log("RAM(Total): " + obj.TotalRam + " RAM(Free): " + obj.CurrentRamAvail);
 }
 ```
+Example:
+```html
+<!DOCTYPE html>
+<head>
+  <style>
+    body{
+      margin: 0;
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body>
+  <h1 id="cpuText">i9 999990k : 10%</h1>
+  <h1 id="gpuText">RTX 9900 : 15%</h1>
+  <h1 id="netText">WIFI 10x : 99%</h1>
+  <h1 id="ramText">Total: 2000 Free: 10000</h1>
+</body>
+<script type="text/javascript">
+  function livelySystemInformation(data)
+  {
+      var obj = JSON.parse(data);
+      document.getElementById("cpuText").innerText = obj.NameCpu + ": " + obj.CurrentCpu.toFixed(2) + "%";
+      document.getElementById("gpuText").innerText = obj.NameGpu + ": " + obj.CurrentGpu3D.toFixed(2) + "%";
+      document.getElementById("netText").innerText = obj.NameNetCard + ": " 
+               + ((obj.CurrentNetDown*8)/(1024*1024)).toFixed(2) + " Mb/s(Down) " + ((obj.CurrentNetUp*8)/(1024*1024)).toFixed(2) + "Mb/s(Up)";
+      document.getElementById("ramText").innerText = "Ram: " + obj.TotalRam + "MB(Total) " + (obj.TotalRam - obj.CurrentRamAvail) + "MB(Used)";
+  }
+</script>
+</html>
+```
 
 ### --system-nowplaying
 **(THIS FEATURE IS NOT READY)** Gets the currently playing audio track from Windows - works with youtube(chrome), spotify, foobar, media players... 
