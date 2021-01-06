@@ -14,6 +14,7 @@ function livelyAudioListener(audioArray)
 Gets system hardware information.
 
 Add `--system-information` argument string to LivelyInfo.json and then restart Lively to enable this feature (will make this easier in the future.)
+
 ```js
 ```js
 function livelySystemInformation(data)
