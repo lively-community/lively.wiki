@@ -13,5 +13,13 @@ Pause all wallpapers.
 
 Set global wallpaper audio volume (0-100.)
 
+### showApp
+```showApp true```
+
+Open Lively from tray.
+
+```showApp false```
+
+Hide Lively to tray.
 
  
