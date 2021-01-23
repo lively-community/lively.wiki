@@ -5,7 +5,7 @@ Lively can be controlled with command line arguments.
 
 This allows you to interact with Lively through scripts or third party applications like Rainmeter.
 
-Make sure Lively is already running and send the message through its executable.
+Make sure Lively is already running and then send the commands through its executable.
 
 Optionally you can download the messenger application and set it as environment variable to globally refer it.
 
