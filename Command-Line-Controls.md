@@ -1,25 +1,25 @@
-### Commands
+## Commands
 **This article is under contruction.**
-#### Play
+### Play
 Control wallpaper playback state.
 
 ```control --play <state>```
 
 state: `true/false` - play/pause wallpapers.
 
-#### Volume
+### Volume
 Set global wallpaper sound level.
 
 ```control --volume <volume-level>```
 
 volume-level: 0-100.
 
-#### Close Wallpaper
+### Close Wallpaper
 Closes the running wallpaper on the given screen, if `screen-id`  is -1 then all wallpapers are closed.
 
 ```control --close <screen-id>```
 
-#### Set Wallpaper
+### Set Wallpaper
 ```setWallpaper --file <file-path> --monitor <screen-id>```
 
 screen-id: (optional) The screen number as seen in Lively control panel.
@@ -34,14 +34,14 @@ Set wallpaper to primary screen.
 
 Set wallpaper to screen 1.
 
-#### Desktop Icon
+### Desktop Icon
 Control desktop icon visibility.
 
 ```--showIcons <state>```
 
 state: true/false - show/hide desktop icons.
 
-#### Open Application
+### Open Application
 Open Lively main application.
 
 ```--showApp <state>```
