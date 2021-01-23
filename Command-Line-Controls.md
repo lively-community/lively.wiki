@@ -48,7 +48,7 @@ file-path: Folder containing LivelyInfo.json project file.
 
 Set wallpaper to primary screen.
 
-```setWallpaper --file "C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\xyz ---monitor 1"```
+```setWallpaper --file "C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\xyz" ---monitor 1```
 
 Set wallpaper to screen 1.
 
