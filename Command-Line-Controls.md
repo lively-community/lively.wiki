@@ -19,10 +19,13 @@ Closes the running wallpaper on the given screen, if `screen-id`  is -1 then all
 
 ```control --close <screen-id>```
 
+screen-id: The screen number as seen in Lively control panel.
+
 ### Set Wallpaper
 ```setWallpaper --file <file-path> --monitor <screen-id>```
 
 screen-id: (optional) The screen number as seen in Lively control panel.
+
 file-path: Folder containing LivelyInfo.json project file.
 
 ###### Example:
