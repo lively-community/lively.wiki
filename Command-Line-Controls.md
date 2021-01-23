@@ -44,11 +44,11 @@ screen-id: (optional) The screen number as seen in Lively control panel.
 file-path: Folder containing LivelyInfo.json project file.
 
 ###### Example:
-```setWallpaper --file "C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\gdkyowfb.3tk"```
+```setWallpaper --file "C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\xyz"```
 
 Set wallpaper to primary screen.
 
-```setWallpaper --file "C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\gdkyowfb.3tk ---monitor 1"```
+```setWallpaper --file "C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\xyz ---monitor 1"```
 
 Set wallpaper to screen 1.
 
