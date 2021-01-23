@@ -34,8 +34,8 @@
 [web_shader]: https://github.com/rocksdanister/lively/wiki/Web-Guide-III-:-Shaders
 [web_interaction]: https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction
 [lively-zip]: https://github.com/rocksdanister/lively/wiki/Lively-Wallpaper-File
-[cmd]: https://github.com/rocksdanister/lively/wiki/Command-Line-Controls
 [perf]: https://github.com/rocksdanister/lively/wiki/Performance
+[cmd]: https://github.com/rocksdanister/lively/wiki/Command-Line-Controls
 [problems]: https://github.com/rocksdanister/lively/wiki/Common-Problems
 [build]: https://github.com/rocksdanister/lively/wiki/Building
 [pull-request]: https://github.com/rocksdanister/lively/wiki/Contributing-Guidelines
