@@ -23,11 +23,11 @@ Show desktop icons.
 Hide desktop icons
 
 ### showApp
-```showApp true```
+```--showApp true```
 
 Open Lively from tray.
 
-```showApp false```
+```--showApp false```
 
 Hide Lively to tray.
 
