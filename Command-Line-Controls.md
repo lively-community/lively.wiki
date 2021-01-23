@@ -17,7 +17,7 @@ Set global wallpaper audio volume (0-100.)
 #### setWallpaper
 tbd
 
-#### showIcons
+#### Desktop Icon
 ```--showIcons true```
 
 Show desktop icons.
@@ -26,7 +26,7 @@ Show desktop icons.
 
 Hide desktop icons
 
-#### showApp
+#### Open Application
 ```--showApp true```
 
 Open Lively from tray.
