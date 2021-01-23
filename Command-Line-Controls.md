@@ -9,7 +9,7 @@ Make sure Lively is already running and send the message through its executable.
 
 Optionally you can download the messenger application and set it as environment variable to globally refer it.
 
-Example, the wallpaper music volume can by controlled by:
+Example, the wallpaper music can by muted by running the following command:
 
 `livelywpf.exe control --volume 0`
 
