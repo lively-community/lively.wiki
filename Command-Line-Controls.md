@@ -7,7 +7,7 @@ This allows you to interact with Lively through scripts or third party applicati
 
 Make sure Lively is already running and then send the commands through its executable.
 
-(Optionally you can download the messenger application which has `--help` documentation and set it as environment variable to globally refer it.)
+(You can download the messenger application which has `--help` documentation and set it as environment variable to globally refer it.)
 
 Example, the wallpaper music can by muted by running the following command:
 
