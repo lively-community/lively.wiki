@@ -9,6 +9,7 @@ state: `true/false` - play/pause wallpapers.
 
 #### Volume
 Set global wallpaper sound level.
+
 ```control --volume <volume-level>```
 
 volume-level: 0-100.
