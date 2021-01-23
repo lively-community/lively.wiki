@@ -14,11 +14,11 @@ Pause all wallpapers.
 Set global wallpaper audio volume (0-100.)
 
 #### showIcons
-```control --showIcons true```
+```--showIcons true```
 
 Show desktop icons.
 
-```control --showIcons false```
+```--showIcons false```
 
 Hide desktop icons
 
