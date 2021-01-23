@@ -14,7 +14,7 @@
   * [System Data][web_sysinfo]
   * [Shader][web_shader]
 * [Performance][perf]
-* [Command Line Control][cmd]
+* [Command Line Controls][cmd]
 * [Differences Between Distributions][dist_diff]
 * [Common Problems][problems]
 * [Building][build]
