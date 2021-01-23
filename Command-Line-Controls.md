@@ -1,5 +1,14 @@
 ## Commands
-**This article is under contruction.**
+**This article is under construction and this feature is not implemented yet.**
+
+Lively can be controlled with command line arguments. This allows you to interact with Lively through scripts or third party applications like Rainmeter.
+
+Make sure Lively is already running and send the message through its executable, optionally you can download the messenger application and set it as environment variable to globally refer it.
+
+Example, the wallpaper audio can be muted:
+
+`livelywpf.exe control --volume 0`
+
 ### Play
 Control wallpaper playback state.
 
@@ -12,7 +21,7 @@ Set global wallpaper sound level.
 
 ```control --volume <volume-level>```
 
-volume-level: 0-100.
+volume-level: Number in the range 0-100.
 
 ### Close Wallpaper
 Closes the running wallpaper on the given screen, if `screen-id`  is -1 then all wallpapers are closed.
