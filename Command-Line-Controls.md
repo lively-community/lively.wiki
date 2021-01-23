@@ -66,4 +66,7 @@ Open Lively main application.
 
 state: true/false - open/minimize Lively tray application.
 
+### Customise Wallpaper
+tbd
+
  
