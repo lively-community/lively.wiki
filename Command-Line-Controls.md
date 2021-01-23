@@ -15,6 +15,9 @@ Pause all wallpapers.
 Set global wallpaper audio volume (0-100.)
 
 #### Set Wallpaper
+tbd 
+
+#### Close Wallpaper
 tbd
 
 #### Desktop Icon
