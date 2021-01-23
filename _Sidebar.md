@@ -14,6 +14,7 @@
   * [Shader][web_shader]
   * [System Data][web_sysinfo]
 * [Performance][perf]
+* [Command Line Controls][cmd]
 * [Differences Between Distributions][dist_diff]
 * [Common Problems][problems]
 * [Building][build]
@@ -34,6 +35,7 @@
 [web_interaction]: https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction
 [lively-zip]: https://github.com/rocksdanister/lively/wiki/Lively-Wallpaper-File
 [perf]: https://github.com/rocksdanister/lively/wiki/Performance
+[cmd]: https://github.com/rocksdanister/lively/wiki/Command-Line-Controls
 [problems]: https://github.com/rocksdanister/lively/wiki/Common-Problems
 [build]: https://github.com/rocksdanister/lively/wiki/Building
 [pull-request]: https://github.com/rocksdanister/lively/wiki/Contributing-Guidelines
