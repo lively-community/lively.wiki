@@ -7,14 +7,20 @@ state: `true/false` - play/pause wallpapers.
 
 Control wallpaper playback state.
 
-```control --play false``` 
+###### Example:
 
-Pause all wallpapers.
+```control --play false```
 
 #### Volume
-```control --volume 75```
+```control --volume <volume-level>```
 
-Set global wallpaper audio volume (0-100.)
+volume-level: 0-100.
+
+Set global wallpaper audio volume.
+
+###### Example:
+
+```control --volume 0```
 
 #### Set Wallpaper
 tbd 
