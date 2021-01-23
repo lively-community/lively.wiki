@@ -1,9 +1,11 @@
 ### Commands
 **This article is under contruction.**
 #### Play
-```control --play true```
+```control --play <state>```
 
-Play all wallpapers.
+state: `true/false` - play/pause wallpapers.
+
+Control wallpaper playback state.
 
 ```control --play false``` 
 
@@ -18,7 +20,11 @@ Set global wallpaper audio volume (0-100.)
 tbd 
 
 #### Close Wallpaper
-tbd
+```control --close <screen-id>```
+
+screen-id: The screen number as seen in Lively control panel.
+
+Closes the running wallpaper on the given screen, if `screen-id`  is -1 then all wallpapers are closed.
 
 #### Desktop Icon
 ```--showIcons true```
