@@ -7,10 +7,6 @@ state: `true/false` - play/pause wallpapers.
 
 Control wallpaper playback state.
 
-###### Example:
-
-```control --play false```
-
 #### Volume
 ```control --volume <volume-level>```
 
@@ -18,12 +14,9 @@ volume-level: 0-100.
 
 Set global wallpaper audio volume.
 
-###### Example:
-
-```control --volume 0```
-
 #### Set Wallpaper
-tbd 
+```setWallpaper --file <file-path> --monitor <monitor-id>```
+
 
 #### Close Wallpaper
 ```control --close <screen-id>```
@@ -33,21 +26,13 @@ screen-id: The screen number as seen in Lively control panel.
 Closes the running wallpaper on the given screen, if `screen-id`  is -1 then all wallpapers are closed.
 
 #### Desktop Icon
-```--showIcons true```
+```--showIcons <state>```
 
-Show desktop icons.
-
-```--showIcons false```
-
-Hide desktop icons
+state: true/false - show/hide desktop icons.
 
 #### Open Application
-```--showApp true```
+```--showApp <state>```
 
-Open Lively from tray.
-
-```--showApp false```
-
-Hide Lively to tray.
+state: true/false - open/minimize Lively tray application.
 
  
