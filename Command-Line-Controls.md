@@ -76,6 +76,18 @@ screen-id: The screen number as seen in Lively control panel.
 arg: LivelyProperty.json argument, format `"keyValue=value"`. 
 
 ###### Example:
+
+To change the color control:
+```json
+   "backgroundColor": {
+    "text": "Overlay Color",
+    "type": "color",
+    "value": "#C0C0C0"
+  }
+```
+
+`customiseWallpaper --monitor 1 --property "backgroundColor=#ff0000"`
+
 To change the file in folderDropdown control: 
 ```json
    "imgSelect": {
@@ -88,4 +100,8 @@ To change the file in folderDropdown control:
 ```
 
 `customiseWallpaper --monitor 1 --property "imgSelect=image1.jpg"`
+
+###### Special cases:
+Reset properties: `"lively_default_settings_reload=true"`
+Button press: `"button_name=true"`
  
