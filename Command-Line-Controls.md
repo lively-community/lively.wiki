@@ -32,23 +32,23 @@ volume-level: Number in the range 0-100.
 ### Close Wallpaper
 Closes the running wallpaper on the given screen, if `screen-id`  is -1 then all wallpapers are closed.
 
-```control --close <screen-id>```
+```control --closewp <screen-id>```
 
 screen-id: The screen number as seen in Lively control panel.
 
 ### Set Wallpaper
-```setWallpaper --file <file-path> --monitor <screen-id>```
+```setwp --file <file-path> --monitor <screen-id>```
 
 screen-id: (optional) The screen number as seen in Lively control panel.
 
 file-path: Folder containing LivelyInfo.json project file.
 
 ###### Example:
-```setWallpaper --file "C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\xyz"```
+```setwp --file "C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\xyz"```
 
 Set wallpaper to primary screen.
 
-```setWallpaper --file "C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\xyz" ---monitor 1```
+```setwp --file "C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\xyz" ---monitor 1```
 
 Set wallpaper to screen 1.
 
@@ -67,9 +67,9 @@ Open Lively main application.
 state: true/false - open/minimize Lively tray application.
 
 ### Customise Wallpaper
-Customise wallpaper property.
+Customise wallpaper properties.
 
-```customiseWallpaper --monitor <screen-id> --property <arg>```
+```cuswp --monitor <screen-id> --property <arg>```
 
 screen-id: The screen number as seen in Lively control panel.
 
@@ -86,7 +86,7 @@ To change the color control:
   }
 ```
 
-`customiseWallpaper --monitor 1 --property "backgroundColor=#ff0000"`
+`cuswp --monitor 1 --property "backgroundColor=#ff0000"`
 
 To change the file in folderDropdown control: 
 ```json
@@ -99,7 +99,7 @@ To change the file in folderDropdown control:
   }
 ```
 
-`customiseWallpaper --monitor 1 --property "imgSelect=image1.jpg"`
+`cuswp --monitor 1 --property "imgSelect=image1.jpg"`
 
 ###### Special cases:
 Reset properties: `"lively_default_settings_reload=true"`
