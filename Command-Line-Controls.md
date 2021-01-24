@@ -67,6 +67,11 @@ Open Lively main application.
 state: true/false - open/minimize Lively tray application.
 
 ### Customise Wallpaper
-tbd
+Customise wallpaper property.
 
+```customiseWallpaper --monitor <screen-id> --property <arg>```
+
+
+##### Example:
+`customiseWallpaper --monitor 1 --property "imgSelect=image.jpg"`
  
