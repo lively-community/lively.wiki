@@ -66,10 +66,10 @@ Open Lively main application.
 
 state: true/false - open/minimize Lively tray application.
 
-### Customise Wallpaper
-Customise wallpaper properties.
+### Customize Wallpaper
+Customize Lively Properties of the wallpaper.
 
-```cuswp --monitor <screen-id> --property <arg>```
+```cuzwp --monitor <screen-id> --property <arg>```
 
 screen-id: The screen number as seen in Lively control panel.
 
@@ -86,7 +86,7 @@ To change the color control:
   }
 ```
 
-`cuswp --monitor 1 --property "backgroundColor=#ff0000"`
+`cuzwp --monitor 1 --property "backgroundColor=#ff0000"`
 
 To change the file in folderDropdown control: 
 ```json
@@ -99,10 +99,10 @@ To change the file in folderDropdown control:
   }
 ```
 
-`cuswp --monitor 1 --property "imgSelect=image1.jpg"`
+`cuzwp --monitor 1 --property "imgSelect=image1.jpg"`
 
 ###### Special cases:
-Reset properties: `"lively_default_settings_reload=true"`
+Reset properties: `"cuzwp --monitor 1 --property lively_default_settings_reload=true"`
 
-Button press: `"button_name=true"`
+Button press: `"cuzwp --monitor 1 --property button_name=true"`
  
