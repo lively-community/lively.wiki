@@ -1,5 +1,5 @@
 ## Instruction
-**This article is under construction, subject to change and this feature is not implemented yet.**
+**Require Lively v1.1.9 or above.**
 
 Lively can be controlled with command line arguments. 
 
