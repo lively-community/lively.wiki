@@ -20,35 +20,35 @@ Control wallpaper playback state.
 
 ```control --play <state>```
 
-state: `true/false` - play/pause wallpapers.
+**state:** `true/false` - play/pause wallpapers.
 
 ### Volume
 Set global wallpaper sound level.
 
 ```control --volume <volume-level>```
 
-volume-level: Number in the range 0-100.
+**volume-level:** Number in the range 0-100.
 
 ### Desktop Icon
 Control desktop icon visibility.
 
 ```--showIcons <state>```
 
-state: true/false - show/hide desktop icons.
+**state:** true/false - show/hide desktop icons.
 
 ### Open Application
 Open Lively main application.
 
 ```--showApp <state>```
 
-state: true/false - open/minimize Lively tray application.
+**state:** true/false - open/minimize Lively tray application.
 
 ### Set Wallpaper
 ```setwp --file <file-path> --monitor <screen-id>```
 
-screen-id: (optional) The screen number as seen in Lively control panel.
+**screen-id:** (optional) The screen number as seen in Lively control panel.
 
-file-path: Folder containing LivelyInfo.json project file.
+**file-path:** Folder containing LivelyInfo.json project file.
 
 ###### Example:
 ```setwp --file "C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\xyz"```
@@ -64,14 +64,14 @@ Closes the running wallpaper on the given screen, if `screen-id`  is -1 then all
 
 ```control --closewp <screen-id>```
 
-screen-id: The screen number as seen in Lively control panel.
+**screen-id:** The screen number as seen in Lively control panel.
 
 ### Customize Wallpaper
 Customize Lively Properties of the wallpaper.
 
 ```cuzwp --monitor <screen-id> --property <arg>```
 
-screen-id: The screen number as seen in Lively control panel.
+**screen-id:** The screen number as seen in Lively control panel.
 
 arg: LivelyProperty.json argument, syntax `"keyValue=value"`. 
 
