@@ -1,5 +1,5 @@
 ## Instruction
-**This article is under construction and this feature is not implemented yet.**
+**This article is under construction, subject to change and this feature is not implemented yet.**
 
 Lively can be controlled with command line arguments. 
 
@@ -71,7 +71,21 @@ Customise wallpaper property.
 
 ```customiseWallpaper --monitor <screen-id> --property <arg>```
 
+screen-id: The screen number as seen in Lively control panel.
 
-##### Example:
-`customiseWallpaper --monitor 1 --property "imgSelect=image.jpg"`
+arg: LivelyProperty.json argument, format `"keyValue=value"`. 
+
+###### Example:
+To change the file in folderDropdown control: 
+```json
+   "imgSelect": {
+    "type": "folderDropdown",
+    "value": "image3.jpg",
+    "text": "Image",
+    "filter": "*.jpg|*.png",
+    "folder": "wallpapers"
+  }
+```
+
+`customiseWallpaper --monitor 1 --property "imgSelect=image1.jpg"`
  
