@@ -73,7 +73,7 @@ Customise wallpaper properties.
 
 screen-id: The screen number as seen in Lively control panel.
 
-arg: LivelyProperty.json argument, format `"keyValue=value"`. 
+arg: LivelyProperty.json argument, syntax `"keyValue=value"`. 
 
 ###### Example:
 
