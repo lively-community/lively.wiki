@@ -59,7 +59,7 @@ Set wallpaper to primary screen.
 
 Set wallpaper to screen 1.
 
-### Close Wallpaper
+### Close Wallpaper(s)
 Closes the running wallpaper on the given screen, if `screen-id`  is -1 then all wallpapers are closed.
 
 ```control --closewp <screen-id>```
