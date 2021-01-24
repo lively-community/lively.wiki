@@ -29,12 +29,19 @@ Set global wallpaper sound level.
 
 volume-level: Number in the range 0-100.
 
-### Close Wallpaper
-Closes the running wallpaper on the given screen, if `screen-id`  is -1 then all wallpapers are closed.
+### Desktop Icon
+Control desktop icon visibility.
 
-```control --closewp <screen-id>```
+```--showIcons <state>```
 
-screen-id: The screen number as seen in Lively control panel.
+state: true/false - show/hide desktop icons.
+
+### Open Application
+Open Lively main application.
+
+```--showApp <state>```
+
+state: true/false - open/minimize Lively tray application.
 
 ### Set Wallpaper
 ```setwp --file <file-path> --monitor <screen-id>```
@@ -52,19 +59,12 @@ Set wallpaper to primary screen.
 
 Set wallpaper to screen 1.
 
-### Desktop Icon
-Control desktop icon visibility.
+### Close Wallpaper
+Closes the running wallpaper on the given screen, if `screen-id`  is -1 then all wallpapers are closed.
 
-```--showIcons <state>```
+```control --closewp <screen-id>```
 
-state: true/false - show/hide desktop icons.
-
-### Open Application
-Open Lively main application.
-
-```--showApp <state>```
-
-state: true/false - open/minimize Lively tray application.
+screen-id: The screen number as seen in Lively control panel.
 
 ### Customize Wallpaper
 Customize Lively Properties of the wallpaper.
