@@ -102,7 +102,7 @@ To change the file in folderDropdown control:
 `cuzwp --monitor 1 --property "imgSelect=image1.jpg"`
 
 ###### Special cases:
-Reset properties: `"cuzwp --monitor 1 --property lively_default_settings_reload=true"`
+Reset properties: `cuzwp --monitor 1 --property "lively_default_settings_reload=true"`
 
-Button press: `"cuzwp --monitor 1 --property button_name=true"`
+Button press: `cuzwp --monitor 1 --property "button_name=true"`
  
