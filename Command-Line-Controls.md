@@ -103,5 +103,6 @@ To change the file in folderDropdown control:
 
 ###### Special cases:
 Reset properties: `"lively_default_settings_reload=true"`
+
 Button press: `"button_name=true"`
  
