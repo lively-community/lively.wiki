@@ -18,28 +18,28 @@ Example, the wallpaper music can by muted by running the following command:
 ### Play
 Control wallpaper playback state.
 
-```control --play <state>```
+```app --play <state>```
 
 **state:** `true/false` - play/pause wallpapers.
 
 ### Volume
 Set global wallpaper sound level.
 
-```control --volume <volume-level>```
+```app --volume <volume-level>```
 
 **volume-level:** Number in the range 0-100.
 
 ### Desktop Icon
 Control desktop icon visibility.
 
-```--showIcons <state>```
+```app --showIcons <state>```
 
 **state:** true/false - show/hide desktop icons.
 
 ### Open Application
 Open Lively main application.
 
-```--showApp <state>```
+```app --showApp <state>```
 
 **state:** true/false - open/minimize Lively tray application.
 
@@ -62,14 +62,14 @@ Set wallpaper to screen 1.
 ### Close Wallpaper(s)
 Closes the running wallpaper on the given screen, if `screen-id`  is -1 then all wallpapers are closed.
 
-```control --closewp <screen-id>```
+```closewp <screen-id>```
 
 **screen-id:** The screen number as seen in Lively control panel.
 
 ### Customize Wallpaper
 Customize Lively Properties of the wallpaper.
 
-```cuzwp --monitor <screen-id> --property <arg>```
+```setprop --monitor <screen-id> --property <arg>```
 
 **screen-id:** The screen number as seen in Lively control panel.
 
@@ -86,7 +86,7 @@ To change the color control:
   }
 ```
 
-`cuzwp --monitor 1 --property "backgroundColor=#ff0000"`
+`setprop --monitor 1 --property "backgroundColor=#ff0000"`
 
 To change the file in folderDropdown control: 
 ```json
@@ -99,10 +99,10 @@ To change the file in folderDropdown control:
   }
 ```
 
-`cuzwp --monitor 1 --property "imgSelect=image1.jpg"`
+`setprop --monitor 1 --property "imgSelect=image1.jpg"`
 
 ###### Special cases:
-Reset properties: `cuzwp --monitor 1 --property "lively_default_settings_reload=true"`
+Reset properties: `setprop --monitor 1 --property "lively_default_settings_reload=true"`
 
-Button press: `cuzwp --monitor 1 --property "button_name=true"`
+Button press: `setprop --monitor 1 --property "button_name=true"`
  
