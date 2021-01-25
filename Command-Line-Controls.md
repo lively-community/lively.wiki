@@ -1,5 +1,5 @@
 ## Instruction
-**Require Lively v1.1.9 or above.**
+**Require Lively v1.1.9 or above, still under development and subject to change.**
 
 Lively can be controlled with command line arguments from terminal.
 
