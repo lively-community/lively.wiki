@@ -48,7 +48,7 @@ Open Lively main application.
 
 **screen-id:** (optional) The screen number as seen in Lively control panel.
 
-**file-path:** Folder containing LivelyInfo.json project file.
+**file-path:** Folder path containing LivelyInfo.json project file/File path of the wallpaper in library.
 
 ###### Example:
 ```setwp --file "C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\xyz"```
