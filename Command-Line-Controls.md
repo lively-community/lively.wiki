@@ -11,7 +11,7 @@ Make sure Lively is already running and then send the commands through its execu
 
 Example, the wallpaper music can by muted by running the following command:
 
-`livelywpf.exe control --volume 0`
+`livelywpf.exe app --volume 0`
 
 ## Commands
 
