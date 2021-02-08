@@ -14,9 +14,12 @@ In settings videoplayer can be switched realtime during playback.
 
 ### Mpv
 This is the **default** and **recommended** player; uses the official mpv player build.
-To create custom mpv configuration, create file 
+
+Custom configuration file can be used, create file 
 
 `<Lively install location>\plugins\mpv\portable_config\mpv.conf`
+
+and follow the [manual](https://mpv.io/manual/master/)
 
 It is also possible to implement [LivelyProperties](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction) for real-time customisation, documentation will be updated with more information.
 
