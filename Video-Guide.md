@@ -19,7 +19,7 @@ Custom configuration file can be used, create file
 
 `<Lively install location>\plugins\mpv\portable_config\mpv.conf`
 
-and follow the [manual](https://mpv.io/manual/master/)
+and follow the [manual](https://mpv.io/manual/master/) for mpv commands.
 
 It is also possible to implement [LivelyProperties](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction) for real-time customisation, documentation will be updated with more information.
 
