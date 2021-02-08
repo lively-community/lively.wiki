@@ -5,17 +5,22 @@ Lively can play any video files as system wallpaper.
 
 ## Video Player Setup
 Currently lively supports these videoplayers for wallpaper:
-* Windows Media Foundation (wmf)
+* Mpv
 * libMPV
 * libVLC
-* Mpv
+* Windows Media Foundation (wmf)
 
 In settings videoplayer can be switched realtime during playback.
 
-### Microsoft Media Foundation (wmf)
-Use built in windows video player.
+### Mpv
+This is the **default** and **recommended**; uses the official mpv player builds.
+To create custom mpv configuration, create file 
 
-Not recommended due to being limited features and not updated.
+`<Lively install location>\plugins\mpv\portable_config\mpv.conf`
+
+It is also possible to implement [LivelyProperties](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction) for real-time customisation, documentation will be updated with more information.
+
+[Default](https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/src/livelywpf/libMPVPlayer/api/LivelyProperties.json) LivelyProperty is used if no user defined one is present.
 
 ### libMPV
 Uses [mpv player](https://github.com/mpv-player/mpv) engine.
@@ -38,8 +43,7 @@ Lively dose not include this player plugin by default, separate download is requ
 2. Make new folder `<Lively install location>\plugins\libVLCPlayer` and extract the zip contents.
 3. Switch videoplayer to libVLC or libVLC(External) in Lively settings -> Wallpapers -> Video Player.
 
-### Mpv
-This is the **default** and **recommended**; uses the official mpv player builds.
-To create custom mpv configuration, create file `<Lively Install>\plugins\mpv\portable_config\mpv.conf`
+### Microsoft Media Foundation (wmf)
+Use built in windows video player.
 
-It is also possible to implement [LivelyProperties](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction) for real-time customisation, documentation will be updated with more information.
+Not recommended due to being limited features and not updated.
