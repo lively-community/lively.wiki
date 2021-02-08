@@ -13,7 +13,7 @@ Currently lively supports these videoplayers for wallpaper:
 In settings videoplayer can be switched realtime during playback.
 
 ### Mpv
-This is the **default** and **recommended**; uses the official mpv player builds.
+This is the **default** and **recommended** player; uses the official mpv player build.
 To create custom mpv configuration, create file 
 
 `<Lively install location>\plugins\mpv\portable_config\mpv.conf`
