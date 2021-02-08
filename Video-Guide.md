@@ -41,4 +41,4 @@ Lively dose not include this player plugin by default, separate download is requ
 3. Switch videoplayer to libVLC or libVLC(External) in Lively settings -> Wallpapers -> Video Player.
 
 ### Mpv
-This is the **default** and **recommended player**; uses the official mpv player build.
+This is the **default** and **recommended**; uses the official mpv player builds.
