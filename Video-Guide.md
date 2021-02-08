@@ -20,8 +20,6 @@ Not recommended due to being limited features and not updated.
 ### libMPV
 Uses [mpv player](https://github.com/mpv-player/mpv) engine.
 
-External player is recommended for stability reasons, if the player program encounter a problem this does not cause lively or remaining wallpapers to crash.
-
 Custom mpv configuration file can be used by creating the file in:
 
 `C:\Users\<UserName>\AppData\Local\Lively Wallpaper\mpv\mpv.conf`
@@ -42,3 +40,6 @@ Lively dose not include this player plugin by default, separate download is requ
 
 ### Mpv
 This is the **default** and **recommended**; uses the official mpv player builds.
+To create custom mpv configuration, create file `<Lively Install>\plugins\mpv\portable_config\mpv.conf`
+
+It is also possible to implement [LivelyProperties](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction) for real-time customisation, documentation will be updated with more information.
