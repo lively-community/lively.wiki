@@ -15,7 +15,7 @@ Alternatively mpv player and youtube-dl can be used to play video streams.
 
   `C:\Program Files (x86)\Lively Wallpaper\`
 
-4. Goto `\plugins\mpv` folder and copy the `youtube-dl.exe` file to this location.
+4. Goto `\plugins\mpv\` folder and copy the `youtube-dl.exe` file to this location.
 5. Make sure "Detect Streams" is checked in Lively Settings -> Wallpaper > Stream
 6. Simply drag and drop the video website address into lively window to set as wallpaper.
 7. To adjust video quality, Lively Settings -> Wallpaper > Stream -> Video Quality.
