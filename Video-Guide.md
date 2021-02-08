@@ -8,6 +8,7 @@ Currently lively supports these videoplayers for wallpaper:
 * Windows Media Foundation (wmf)
 * libMPV
 * libVLC
+* Mpv
 
 In settings videoplayer can be switched realtime during playback.
 
@@ -18,8 +19,6 @@ Not recommended due to being limited features and not updated.
 
 ### libMPV
 Uses [mpv player](https://github.com/mpv-player/mpv) engine.
-
-**libMPV (External)** is the **default** and **recommended player**; external means it is a separate program controlled by lively.
 
 External player is recommended for stability reasons, if the player program encounter a problem this does not cause lively or remaining wallpapers to crash.
 
@@ -41,3 +40,5 @@ Lively dose not include this player plugin by default, separate download is requ
 2. Make new folder `<Lively install location>\plugins\libVLCPlayer` and extract the zip contents.
 3. Switch videoplayer to libVLC or libVLC(External) in Lively settings -> Wallpapers -> Video Player.
 
+### Mpv
+This is the **default** and **recommended player**; uses the official mpv player build.
