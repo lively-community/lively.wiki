@@ -69,7 +69,7 @@ Closes the running wallpaper on the given screen, if `screen-id`  is -1 then all
 **screen-id:** The screen number as seen in Lively control panel.
 
 ### Customize Wallpaper
-Customize Lively Properties of the wallpaper.
+Customize [Lively Properties](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction) of the wallpaper.
 
 ```setprop --monitor <screen-id> --property <arg>```
 
@@ -107,4 +107,6 @@ To change the file in folderDropdown control:
 Reset properties: `setprop --monitor 1 --property "lively_default_settings_reload=true"`
 
 Button press: `setprop --monitor 1 --property "button_name=true"`
+
+The default Lively property of media files can be [referred](https://github.com/rocksdanister/lively/wiki/Video-Guide) here.
  
