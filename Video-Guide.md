@@ -23,7 +23,7 @@ and follow the [manual](https://mpv.io/manual/master/) for mpv commands.
 
 It is also possible to implement [LivelyProperties](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction) for real-time customisation, documentation will be updated with more information.
 
-Default LivelyProperty is used if no user defined one is present:
+Default Lively Property is used if no user defined one is present:
 
 ```json
 {
