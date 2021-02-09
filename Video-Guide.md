@@ -92,9 +92,7 @@ Custom mpv configuration file can be used by creating the file in:
 
 `C:\Users\<UserName>\AppData\Local\Lively Wallpaper\mpv\mpv.conf`
 
-It is also possible to implement [LivelyProperties](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction) for real-time customisation, documentation will be updated with more information.
-
-[Default](https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/src/livelywpf/libMPVPlayer/api/LivelyProperties.json) LivelyProperty is used if no user defined one is present.
+Supports Lively Properties similar to mpv player.
 
 ### libVLC
 Uses [vlc player](https://github.com/videolan/libvlcsharp) engine.
