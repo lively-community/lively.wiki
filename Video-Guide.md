@@ -23,7 +23,67 @@ and follow the [manual](https://mpv.io/manual/master/) for mpv commands.
 
 It is also possible to implement [LivelyProperties](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction) for real-time customisation, documentation will be updated with more information.
 
-[Default](https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/src/livelywpf/libMPVPlayer/api/LivelyProperties.json) LivelyProperty is used if no user defined one is present.
+Default LivelyProperty is used if no user defined one is present:
+
+```json
+{
+  "saturation": {
+    "max": 100,
+    "min": -100,
+    "tick": 200,
+    "text": "Saturation",
+    "type": "slider",
+    "value": 0
+  },
+   "hue": {
+    "max": 100,
+    "min": -100,
+    "tick": 200,
+    "text": "Hue",
+    "type": "slider",
+    "value": 0
+  },
+  "brightness": {
+    "max": 100,
+    "min": -100,
+    "tick": 200,
+    "text": "Brightness",
+    "type": "slider",
+    "value": 0
+  },
+   "contrast": {
+    "max": 100,
+    "min": -100,
+    "tick": 200,
+    "text": "Contrast",
+    "type": "slider",
+    "value": 0
+  },
+  "gamma": {
+    "max": 100,
+    "min": -100,
+    "tick": 200,
+    "text": "Gamma",
+    "type": "slider",
+    "value": 0
+  },
+   "speed": {
+    "max": 5,
+    "min": 0.25,
+    "tick": 10,
+    "step": 0.01,
+    "text": "Speed",
+    "type": "slider",
+    "value": 1
+  },
+   "mute": {
+    "type": "checkbox",
+    "value": false,
+    "text": "Mute"
+  }
+}
+```
+
 
 ### libMPV
 Uses [mpv player](https://github.com/mpv-player/mpv) engine.
