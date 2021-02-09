@@ -1,6 +1,4 @@
 ## Instruction
-**Require Lively v1.1.9/beta or above, still under development and subject to change.**
-
 Lively can be controlled with command line arguments from terminal.
 
 This allows you to interact with Lively through scripts or third party applications like Rainmeter.
