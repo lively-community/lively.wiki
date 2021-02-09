@@ -21,7 +21,7 @@ Custom configuration file can be used, create file
 
 and follow the [manual](https://mpv.io/manual/master/) for mpv commands.
 
-It is also possible to implement [LivelyProperties](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction) for real-time customisation, documentation will be updated with more information.
+It is also possible to implement [Lively Properties](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction) for real-time customisation, documentation will be updated with more information.
 
 Default Lively Property is used if no user defined one is present:
 
