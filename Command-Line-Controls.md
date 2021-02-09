@@ -25,7 +25,7 @@ Control wallpaper playback state.
 **state:** `true/false` - play/pause wallpapers.
 
 ### Volume
-Set global wallpaper sound level.
+Set global sound level of all wallpapers.
 
 ```app --volume <volume-level>```
 
