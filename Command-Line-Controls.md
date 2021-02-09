@@ -12,7 +12,7 @@ Example, the wallpaper music can by muted by running the following command:
 `livelywpf.exe app --volume 0`
 
 **Note:** 
-There will be a 1sec delay if you directly send message to Lively executable instead of the [command line utility.](https://github.com/rocksdanister/lively/releases)
+There will be a 1sec delay for script execution if you directly send message to Lively executable instead of the [command line utility.](https://github.com/rocksdanister/lively/releases)
 
 ## Commands
 
