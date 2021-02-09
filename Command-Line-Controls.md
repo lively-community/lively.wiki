@@ -7,7 +7,7 @@ Make sure Lively is already running and then send the commands through its main 
 
 (Alternatively download the [command utility](https://github.com/rocksdanister/lively/releases) which includes `--help` documentation and also if required set it as environment/PATH variable to call it from any terminal.)
 
-Example, the wallpaper music can by muted by running the following command:
+Example, the wallpaper audio can by muted by running the following command:
 
 `livelywpf.exe app --volume 0`
 
