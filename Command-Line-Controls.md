@@ -5,7 +5,7 @@ This allows you to interact with Lively through scripts or third party applicati
 
 Make sure Lively is already running and then send the commands through its executable.
 
-(Alternatively download the [command line utility](https://github.com/rocksdanister/lively/releases) which includes `--help` documentation and set it as environment variable to globally refer it.)
+(Alternatively download the [command utility](https://github.com/rocksdanister/lively/releases) which includes `--help` documentation and set it as environment variable to globally refer it.)
 
 Example, the wallpaper music can by muted by running the following command:
 
@@ -13,7 +13,7 @@ Example, the wallpaper music can by muted by running the following command:
 
 **Note:** 
 
-There will be a 1sec delay for script execution if you directly send message to Lively executable instead of the [command line utility.](https://github.com/rocksdanister/lively/releases)
+There will be a 1sec delay for script execution if you directly send message to Lively executable instead of the [command utility.](https://github.com/rocksdanister/lively/releases)
 
 ## Commands
 
