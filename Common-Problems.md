@@ -1,4 +1,4 @@
-### Having a problem, how do I get help?
+### Having a problem, how do I get help/How to retrieve log files?
 Open Lively's AppData folder:
  
 `C:\Users\<UserName>\AppData\Local\Lively Wallpaper\`
