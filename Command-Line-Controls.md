@@ -73,7 +73,7 @@ Set the [Lively Properties](https://github.com/rocksdanister/lively/wiki/Web-Gui
 
 ```setprop --monitor <screen-id> --property <arg>```
 
-**screen-id:** The screen number as seen in Lively control panel.
+**screen-id:** The screen number as seen in Lively control panel, if not given primary screen is default.
 
 **arg:** LivelyProperty.json argument, syntax `"keyValue=value"`. 
 
