@@ -48,7 +48,7 @@ Open Lively main application.
 ### Set Wallpaper
 ```setwp --file <file-path> --monitor <screen-id>```
 
-**screen-id:** (optional) The screen number as seen in Lively control panel.
+**screen-id:** (optional) The screen number as seen in Lively control panel, if not given primary screen is default.
 
 **file-path:** Folder path containing LivelyInfo.json project file/File path of the wallpaper in library.
 
@@ -73,7 +73,7 @@ Set the [Lively Properties](https://github.com/rocksdanister/lively/wiki/Web-Gui
 
 ```setprop --monitor <screen-id> --property <arg>```
 
-**screen-id:** The screen number as seen in Lively control panel, if not given primary screen is default.
+**screen-id:** (optional) The screen number as seen in Lively control panel, if not given primary screen is default.
 
 **arg:** LivelyProperty.json argument, syntax `"keyValue=value"`. 
 
