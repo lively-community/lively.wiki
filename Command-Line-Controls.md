@@ -77,6 +77,8 @@ Set the [Lively Properties](https://github.com/rocksdanister/lively/wiki/Web-Gui
 
 **arg:** LivelyProperty.json argument, syntax `"keyValue=value"`. 
 
+Make sure to enclose the arg inside double quotes so that spaces in text are correctly parsed.
+
 ###### Example:
 
 To change the color control:
