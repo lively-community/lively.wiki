@@ -168,7 +168,7 @@ else
 ```
 
 ### Random hue (video/gif/pictures only)
-Sets a random hue value of the running wallpaper
+Sets a random hue value for the running wallpaper
 
 ```
 ; hotkeys - winkey-z
