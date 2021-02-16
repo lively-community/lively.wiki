@@ -88,6 +88,8 @@ Default Lively Property is used if no user defined one is present in the media f
 ### libMPV
 Uses [mpv player](https://github.com/mpv-player/mpv) engine.
 
+libMPV (External) means the player is a separate program controlled by lively.
+
 Custom mpv configuration file can be used by creating the file in:
 
 `C:\Users\<UserName>\AppData\Local\Lively Wallpaper\mpv\mpv.conf`
