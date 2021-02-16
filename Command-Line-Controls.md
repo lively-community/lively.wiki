@@ -1,3 +1,8 @@
+## Contents
+* [Instruction](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#instruction)
+* [Commands](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#commands)
+* [AutoHotKey](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#autohotkey)
+
 ## Instruction
 Lively can be controlled with command line arguments from terminal.
 
