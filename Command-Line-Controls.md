@@ -167,4 +167,20 @@ else
 }
 ```
 
+### Random hue (video/gif/pictures only)
+Sets a random hue value of the running wallpaper
+
+```
+; hotkeys - winkey-z
+#z::
+command := "livelycu.exe setprop --property hue=" . random(-100,100)
+Run cmd.exe /c %command%,,hide
+
+random( x, y )
+{
+   Random, var, %x%, %y%
+   return var
+}
+```
+
  
