@@ -120,6 +120,8 @@ The default Lively property of media files can be [referred](https://github.com/
 ## AutoHotKey
 The following [AutoHotkey](https://www.autohotkey.com/) script execute when `Win + Z` key is pressed.
 
+Requires adding Lively command utility to system PATH variable.
+
 ### Audio toggle
 Toggle wallpaper volume between 0 and 75
 
