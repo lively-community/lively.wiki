@@ -128,4 +128,22 @@ random( x, y )
 }
 ```
 
+Toggle wallpaper volume between 0 and 75:
+```
+; hotkeys - winkey-z
+#z::
+toggle := !toggle
+If toggle
+{
+  Run cmd.exe /c livelycu.exe app --volume 0,,hide 
+  toggle = 1
+}
+else
+{
+  Run cmd.exe /c livelycu.exe app --volume 75,,hide 
+  toggle = 0
+}
+return
+```
+
  
