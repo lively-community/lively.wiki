@@ -113,7 +113,7 @@ Button press: `setprop --monitor 1 --property "button_name=true"`
 The default Lively property of media files can be [referred](https://github.com/rocksdanister/lively/wiki/Video-Guide) here.
 
 ## AutoHotKey
-The following [AutoHotkey](https://www.autohotkey.com/) command switches wallpapers randomly from the Array list using `Win + Z` key.
+The following [AutoHotkey](https://www.autohotkey.com/) script switches wallpapers randomly from the Array list using `Win + Z` key.
 ```
 Array := Array("C:\Users\rocks\Documents\GIFS\Car.gif", "C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\aiqzbihh.0ho")
 ; hotkey: winkey-z
