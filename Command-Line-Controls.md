@@ -1,3 +1,8 @@
+## Contents
+* [Instruction](#instruction)
+* [Commands](#commands)
+* [AutoHotKey](#autoHotKey)
+
 ## Instruction
 Lively can be controlled with command line arguments from terminal.
 
