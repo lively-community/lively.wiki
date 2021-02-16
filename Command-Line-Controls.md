@@ -120,6 +120,24 @@ The default Lively property of media files can be [referred](https://github.com/
 ## AutoHotKey
 The following [AutoHotkey](https://www.autohotkey.com/) script execute when `Win + Z` key is pressed.
 
+### Audio mute toggle
+Toggle wallpaper volume between 0 and 75
+
+```
+toggle:= false
+; hotkeys - winkey-z
+#z::
+toggle := !toggle
+If toggle
+{
+  Run cmd.exe /c livelycu.exe app --volume 0,,hide 
+}
+else
+{
+  Run cmd.exe /c livelycu.exe app --volume 75,,hide 
+}
+```
+
 ### Wallpaper shuffle
 Sets random wallpapers from wallpapers.txt file
 
@@ -148,23 +166,6 @@ random( x, y )
 ```
 C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\aiqzbihh.0ho
 C:\Users\rocks\Documents\GIFS\Car.gif
-```
-
-### Audio mute toggle
-Toggle wallpaper volume between 0 and 75
-```
-toggle:= false
-; hotkeys - winkey-z
-#z::
-toggle := !toggle
-If toggle
-{
-  Run cmd.exe /c livelycu.exe app --volume 0,,hide 
-}
-else
-{
-  Run cmd.exe /c livelycu.exe app --volume 75,,hide 
-}
 ```
 
 ### Random hue (video/gif/pictures only)
