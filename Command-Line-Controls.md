@@ -128,7 +128,7 @@ random( x, y )
 }
 ```
 
-Toggle wallpaper volume between 0 and 75:
+Toggle wallpaper volume between 0 and 75
 ```
 toggle:= false
 ; hotkeys - winkey-z
