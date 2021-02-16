@@ -113,9 +113,21 @@ Button press: `setprop --monitor 1 --property "button_name=true"`
 The default Lively property of media files can be [referred](https://github.com/rocksdanister/lively/wiki/Video-Guide) here.
 
 ## AutoHotKey
-The following [AutoHotkey](https://www.autohotkey.com/) script switches wallpapers randomly from the Array list using `Win + Z` key.
+The following [AutoHotkey](https://www.autohotkey.com/) script execute command line commands when `Win + Z` key is pressed.
+
+### Wallpaper shuffle
+Sets random wallpapers from wallpapers.txt file
+
 ```
-Array := Array("C:\Users\rocks\Documents\GIFS\Car.gif", "C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\aiqzbihh.0ho")
+; Create the array, initially empty:
+Array := Array()
+
+; Write to the array:
+Loop, Read, wallpapers.txt ; This loop retrieves each line from the file, one at a time.
+{
+    Array.Push(A_LoopReadLine) ; Append this line to the array.
+}
+
 ; hotkey: winkey-z
 #z::
 command := "livelycu.exe setwp --file " . """"Array[random(Array.MinIndex(), Array.MaxIndex())]""""
@@ -127,7 +139,13 @@ random( x, y )
    return var
 }
 ```
+###### wallpapers.txt
+```
+C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\aiqzbihh.0ho
+C:\Users\rocks\Documents\GIFS\Car.gif
+```
 
+### Toggle audio mute/unmute
 Toggle wallpaper volume between 0 and 75
 ```
 toggle:= false
