@@ -145,7 +145,7 @@ C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\aiqzbihh.0ho
 C:\Users\rocks\Documents\GIFS\Car.gif
 ```
 
-### Toggle audio mute/unmute
+### Audio mute toggle
 Toggle wallpaper volume between 0 and 75
 ```
 toggle:= false
