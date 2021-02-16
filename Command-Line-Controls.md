@@ -113,7 +113,7 @@ Button press: `setprop --monitor 1 --property "button_name=true"`
 The default Lively property of media files can be [referred](https://github.com/rocksdanister/lively/wiki/Video-Guide) here.
 
 ## AutoHotKey
-The following [AutoHotkey](https://www.autohotkey.com/) script execute command line commands when `Win + Z` key is pressed.
+The following [AutoHotkey](https://www.autohotkey.com/) script execute when `Win + Z` key is pressed.
 
 ### Wallpaper shuffle
 Sets random wallpapers from wallpapers.txt file
