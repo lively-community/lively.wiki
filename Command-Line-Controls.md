@@ -111,4 +111,21 @@ Reset properties: `setprop --monitor 1 --property "lively_default_settings_reloa
 Button press: `setprop --monitor 1 --property "button_name=true"`
 
 The default Lively property of media files can be [referred](https://github.com/rocksdanister/lively/wiki/Video-Guide) here.
+
+## AutoHotKey Example
+The following [AutoHotkey](https://www.autohotkey.com/) command switches wallpapers randomly from the Array list using `Win + Z` key.
+```
+Array := Array("C:\Users\rocks\Documents\GIFS\Car.gif", "C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\aiqzbihh.0ho")
+; hotkey: winkey-z
+#z::
+command := "livelycu.exe setwp --file " . """"Array[random(Array.MinIndex(), Array.MaxIndex())]""""
+Run cmd.exe /c %command%,,hide
+
+random( x, y )
+{
+   Random, var, %x%, %y%
+   return var
+}
+```
+
  
