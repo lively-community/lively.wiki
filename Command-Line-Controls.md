@@ -125,7 +125,7 @@ Requires adding Lively command utility to system PATH variable.
 ### Audio toggle
 Toggle wallpaper volume between 0 and 75
 
-```
+```ahk
 toggle:= false
 ; hotkeys - winkey-z
 #z::
@@ -143,7 +143,7 @@ else
 ### Wallpaper shuffle
 Sets random wallpapers from wallpapers.txt file
 
-```
+```ahk
 ; Create the array, initially empty:
 Array := Array()
 
@@ -173,7 +173,7 @@ C:\Users\rocks\Documents\GIFS\Car.gif
 ### Random hue (video/gif/pictures only)
 Sets a random hue value for the running wallpaper
 
-```
+```ahk
 ; hotkeys - winkey-z
 #z::
 command := "livelycu.exe setprop --property hue=" . random(-100,100)
