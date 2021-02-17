@@ -1,7 +1,7 @@
 ## Contents
 * [Instruction](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#instruction)
 * [Commands](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#commands)
-* [AutoHotKey](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#autohotkey)
+* [AutoHotkey](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#autohotkey)
 
 ## Instruction
 Lively can be controlled with command line arguments from terminal.
@@ -117,7 +117,7 @@ Button press: `setprop --monitor 1 --property "button_name=true"`
 
 The default Lively property of media files can be [referred](https://github.com/rocksdanister/lively/wiki/Video-Guide) here.
 
-## AutoHotKey
+## AutoHotkey
 The following [AutoHotkey](https://www.autohotkey.com/) script execute when `Win + Z` key is pressed.
 
 Requires adding Lively command utility to system PATH variable.
