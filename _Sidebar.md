@@ -13,6 +13,7 @@
   * [Web Video][web_video]
   * [Shader][web_shader]
   * [System Data][web_sysinfo]
+* [Screen Saver][screen_saver]
 * [Performance][perf]
 * [Command Line Controls][cmd]
 * [Differences Between Distributions][dist_diff]
@@ -34,6 +35,7 @@
 [web_shader]: https://github.com/rocksdanister/lively/wiki/Web-Guide-III-:-Shaders
 [web_interaction]: https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction
 [lively-zip]: https://github.com/rocksdanister/lively/wiki/Lively-Wallpaper-File
+[screen_saver]: https://github.com/rocksdanister/lively/wiki/Screen-Saver
 [perf]: https://github.com/rocksdanister/lively/wiki/Performance
 [cmd]: https://github.com/rocksdanister/lively/wiki/Command-Line-Controls
 [problems]: https://github.com/rocksdanister/lively/wiki/Common-Problems
