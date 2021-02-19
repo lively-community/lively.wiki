@@ -14,11 +14,11 @@ Make sure Lively is already running and then send the commands through its main 
 
 For example the wallpaper audio can by muted by running the following commands 
 
-Without PATH variable
+Without PATH variable:
 
 `<install_location>\livelywpf.exe app --volume 0`
 
-With PATH variable
+With PATH variable:
 
 `livelycu app --volume 0`
 
