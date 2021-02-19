@@ -12,9 +12,15 @@ Make sure Lively is already running and then send the commands through its main 
 
 (Alternatively download the [command utility](https://github.com/rocksdanister/lively/releases) which includes `--help` documentation and also if required set it as environment/PATH variable to call it globally.)
 
-For example the wallpaper audio can by muted by running the following command:
+For example the wallpaper audio can by muted by running the following commands 
+
+Without PATH
 
 `<install_location>\livelywpf.exe app --volume 0`
+
+With PATH variable
+
+`livelycu app --volume 0`
 
 **Note:** 
 
