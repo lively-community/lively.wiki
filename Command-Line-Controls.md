@@ -58,6 +58,13 @@ Open Lively main application.
 
 **state:** true/false - open/minimize Lively tray application.
 
+### Screen Saver
+Show currently running wallpaper as screen saver.
+
+```screensaver --show <state>```
+
+**state:** true/false - show/hide screen saver.
+
 ### Set Wallpaper
 ```setwp --file <file-path> --monitor <screen-id>```
 
