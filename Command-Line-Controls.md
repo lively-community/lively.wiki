@@ -30,14 +30,21 @@ The utility requires [.NET Core 3.1 x86 Desktop Runtime](https://dotnet.microsof
 
 ## Commands
 
-### Play
+### Open Application
+Open Lively main application.
+
+```app --showApp <state>```
+
+**state:** true/false - open/minimize Lively tray application.
+
+### Wallpaper Playback
 Control wallpaper playback state.
 
 ```app --play <state>```
 
 **state:** `true/false` - play/pause wallpapers.
 
-### Volume
+### Wallpaper Volume
 Set global sound level of all wallpapers.
 
 ```app --volume <volume-level>```
@@ -50,13 +57,6 @@ Control desktop icon visibility.
 ```app --showIcons <state>```
 
 **state:** true/false - show/hide desktop icons.
-
-### Open Application
-Open Lively main application.
-
-```app --showApp <state>```
-
-**state:** true/false - open/minimize Lively tray application.
 
 ### Screen Saver
 Show currently running wallpaper as screen saver.
