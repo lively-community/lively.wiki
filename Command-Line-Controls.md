@@ -133,7 +133,7 @@ Button press: `setprop --monitor 1 --property "button_name=true"`
 The default Lively property of media files can be [referred](https://github.com/rocksdanister/lively/wiki/Video-Guide) here.
 
 ## AutoHotkey
-The following [AutoHotkey](https://www.autohotkey.com/) script execute when `Win + Z` key is pressed.
+The following [AutoHotkey](https://www.autohotkey.com/) scripts execute when `Win + Z` key is pressed.
 
 Requires adding Lively command utility to system PATH variable.
 
