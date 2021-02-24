@@ -18,7 +18,7 @@ without PATH variable:
 
 `<install_location>\livelywpf.exe app --volume 0`
 
-with PATH variable:
+with PATH variable and command utility:
 
 `livelycu app --volume 0`
 
