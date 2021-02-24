@@ -201,4 +201,12 @@ random( x, y )
 }
 ```
 
+### Screen saver
+Show currently running wallpapers as fullscreen screen savers.
+
+```ahk
+; hotkeys - winkey-z
+#z::
+Run cmd.exe /c livelycu.exe screensaver --show true,,hide 
+```
  
