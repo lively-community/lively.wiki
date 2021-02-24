@@ -13,7 +13,7 @@ Think of Lively as a powerful screen saver manager with modern features like mul
 ### Windows Screensaver
 1. Download the screensaver `.scr` file from latest [release.](https://github.com/rocksdanister/lively/releases)
 2. Rightclick the file -> Install.
-3. Configure it in Windows screensaver settings.
+3. Select `Lively` [Windows screen saver page.](https://www.windowscentral.com/how-enable-screen-savers-windows-10)
 
 ### Command line
 You can also start the screensaver using command line control/autohotkey shortcut.
