@@ -6,7 +6,7 @@
 ## Instruction
 Lively can be controlled with command line arguments from terminal.
 
-This allows you to interact with Lively through scripts or third party applications like Rainmeter.
+This allows you to interact with Lively through scripts or third party applications.
 
 Make sure Lively is already running and then send the commands through its main executable.
 
