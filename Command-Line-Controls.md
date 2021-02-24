@@ -200,7 +200,7 @@ random( x, y )
 ```
 
 ### Screen saver
-Set currently running wallpaper(s) as fullscreen screen saver(s.)
+Set currently running wallpaper(s) as fullscreen screen saver(s)
 
 ```ahk
 #z::
