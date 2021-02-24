@@ -168,7 +168,6 @@ Loop, Read, wallpapers.txt ; This loop retrieves each line from the file, one at
     Array.Push(A_LoopReadLine) ; Append this line to the array.
 }
 
-; hotkey: winkey-z
 #z::
 command := "livelycu.exe setwp --file " . """"Array[random(Array.MinIndex(), Array.MaxIndex())]""""
 Run cmd.exe /c %command%,,hide
@@ -189,7 +188,6 @@ C:\Users\rocks\Documents\GIFS\Car.gif
 Sets a random hue value on the running wallpaper
 
 ```ahk
-; hotkeys - winkey-z
 #z::
 command := "livelycu.exe setprop --property hue=" . random(-100,100)
 Run cmd.exe /c %command%,,hide
@@ -205,7 +203,6 @@ random( x, y )
 Show currently running wallpapers as fullscreen screen savers.
 
 ```ahk
-; hotkeys - winkey-z
 #z::
 Run cmd.exe /c livelycu.exe screensaver --show true,,hide 
 ```
