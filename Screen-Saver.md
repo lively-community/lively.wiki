@@ -11,7 +11,7 @@ Think of Lively as a powerful screen saver manager with modern features like mul
 ## Setup
 
 ### Windows Screensaver
-1. Download the screensaver file from release.
+1. Download the screensaver `.scr` file from release.
 2. Rightclick the file -> Install.
 3. Configure it in Windows screensaver settings.
 
