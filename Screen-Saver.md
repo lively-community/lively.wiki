@@ -20,7 +20,7 @@ Think of Lively as a powerful screen saver manager with modern features like mul
 
 The screensaver utility requires [.NET Core 3.1 x86 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-3.1.12-windows-x86-installer) to be installed.
 
-### Command line
+### Command Line / Shortcut
 You can also start the screensaver using command line control/autohotkey shortcut.
 
 **Instructions:**
