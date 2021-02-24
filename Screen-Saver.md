@@ -21,6 +21,6 @@ Think of Lively as a powerful screen saver manager with modern features like mul
 ### Command line
 You can also start the screensaver using command line control/autohotkey shortcut.
 
-Instructions:
+**Instructions:**
 
 https://github.com/rocksdanister/lively/wiki/Command-Line-Controls
