@@ -24,7 +24,7 @@ Lively has complete control over the browser instance and its actions.
 * Right click menu is disabled.
 * File downloading is disabled.
 * Uses memory cache, settings and cookie gets removed on exit (disk cache can be configured in lively settings.)
-* Minimal - no extension support, less RAM usage etc...
+* Minimal - no extension support, less RAM usage...
 
 ## WebView2 (Microsoft Edge)
 Uses the native operating system Chromium Edge browser, currently **under development** and not ready for regular use
