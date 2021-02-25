@@ -16,7 +16,7 @@ There is a third option, you can make a custom function that scans the subdirect
 #### Fullcontrol
 Lively has complete control over the browser instance and its actions.
 
-### Some difference between Lively browser from regular browser behaviour
+### Some difference between Lively browser from regular browser behavior
 * Video/audio autoplay is allowed, no need to mute audio.
 * Lively API support for [System Data](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data) and [Input.](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction)
 * Hyperlinks open in the same window.
