@@ -208,4 +208,4 @@ Set currently running wallpaper(s) as fullscreen screen saver(s)
 #z::
 Run cmd.exe /c livelycu.exe screensaver --show true,,hide 
 ```
- 
+**Require** Lively v1.2 or above.
