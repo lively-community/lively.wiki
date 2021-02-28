@@ -8,14 +8,6 @@ Lively is built using Visual Studio Community 2019 and require:
 
 The libraries used are from nuget package manager, just restore them within visual studio.
 
-Alternatively the list of libraries used for each project can be seen in the respective .csproj file.
-```
-  <ItemGroup>
-    <PackageReference Include="DesktopBridge.Helpers" Version="1.2.2" />
-    <PackageReference Include="LibVLCSharp.WPF" Version="3.4.7" />
-    ...
-  </ItemGroup>
-```
 Lively is a 32bit application and build is tested for only x86, so set CPU to x86 from Any CPU.
 
 ### Introduction
