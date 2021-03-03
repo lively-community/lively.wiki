@@ -1,12 +1,11 @@
 ## Introduction
-
-**Require** Lively v1.2 or above.
-
 Lively can set running wallpapers as fullscreen [screensaver.](https://en.wikipedia.org/wiki/Screensaver)
 
 Works with all wallpaper types Lively supports - video, stream, gif, webpage, games..
 
 Think of Lively as a powerful screen saver manager with modern features like multiple monitor support.
+
+**Require** Lively v1.2 or above.
 
 ## Setup
 
