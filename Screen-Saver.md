@@ -25,3 +25,6 @@ You can also start the screensaver using command line control/autohotkey shortcu
 **Instructions:**
 
 https://github.com/rocksdanister/lively/wiki/Command-Line-Controls
+
+### 3. Main App
+Coming soon.
