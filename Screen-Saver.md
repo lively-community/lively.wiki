@@ -10,7 +10,7 @@ Think of Lively as a powerful screen saver manager with modern features like mul
 
 ## Setup
 
-### Windows Screensaver
+### 1. Windows Screensaver
 1. Download the screensaver setup file from latest [release.](https://github.com/rocksdanister/lively/releases)
 2. Rightclick the `.scr` file -> Install.
 3. Select `Lively` screensaver in [Windows settings.](https://www.windowscentral.com/how-enable-screen-savers-windows-10)
@@ -20,7 +20,7 @@ Think of Lively as a powerful screen saver manager with modern features like mul
 
 The screensaver utility requires [.NET Core 3.1 x86 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-3.1.12-windows-x86-installer) to be installed.
 
-### Command Line / Shortcut
+### 2. Command Line / Shortcut
 You can also start the screensaver using command line control/autohotkey shortcut.
 
 **Instructions:**
