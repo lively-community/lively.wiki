@@ -11,7 +11,7 @@ Think of Lively as a powerful screen saver manager with modern features like mul
 
 ### 1. Windows Screensaver
 1. Download the screensaver file from latest [release.](https://github.com/rocksdanister/lively/releases)
-2. Rightclick the `.scr` file -> Install.
+2. Extract the zip, rightclick the `.scr` file -> Install.
 3. Select `Lively` screensaver in [Windows settings.](https://www.windowscentral.com/how-enable-screen-savers-windows-10)
 4. Configure it - set the time out and enjoy!
 
