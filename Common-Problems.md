@@ -1,4 +1,4 @@
-#### Having a problem, how do I get help/How to share log files?
+#### Having a problem, how do I get help / How to share log files?
 Open Lively's AppData folder:
  
 `C:\Users\<UserName>\AppData\Local\Lively Wallpaper\`
