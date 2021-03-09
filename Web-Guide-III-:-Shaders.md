@@ -4,7 +4,7 @@ Shaders are code run on the gpu. Currently lively uses web browser to run glsl s
 ### Shadertoy link
 Lively supports shadertoy.com link loading.
  
-**In Type page select "Website" & enter the link, example: [The Drive Home](https://www.shadertoy.com/view/MdfBRX)**
+**In '+' page select "Website" & enter the link, example: [The Drive Home](https://www.shadertoy.com/view/MdfBRX)**
 
 **(or drag & drop the link to lively window.)**
 
