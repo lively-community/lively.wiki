@@ -217,7 +217,7 @@ In this example color of wallpaper is changed based on time of day.
 
 ```lua
 [Rainmeter]
-Update=10000
+Update=1000
 AccurateText=1
 
 [Metadata]
