@@ -157,7 +157,7 @@ else
 ```
 
 ### Wallpaper shuffle
-Sets a random wallpaper from wallpapers.txt file
+Sets a random wallpaper from `wallpapers.txt` file
 
 ```ahk
 ; Create the array, initially empty:
