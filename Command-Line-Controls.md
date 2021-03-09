@@ -2,6 +2,7 @@
 * [Instruction](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#instruction)
 * [Commands](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#commands)
 * [AutoHotkey](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#autohotkey)
+* [Rainmeter](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#rainmeter)
 
 ## Instruction
 Lively can be controlled with command line arguments from terminal.
@@ -206,3 +207,5 @@ Set currently running wallpaper(s) as fullscreen screen saver(s)
 #z::
 Run cmd.exe /c livelycu.exe screensaver --show true,,hide 
 ```
+
+## Rainmeter
