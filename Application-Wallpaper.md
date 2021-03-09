@@ -4,6 +4,8 @@ Lively can also handle games made in Unity and Godot engine.
 
 **_It goes without saying, do not run random applications you find on the internet as wallpaper unless you are sure it is safe._**
 
+This feature is not available in Windows store version of Lively.
+
 ## Note
 * Wallpaper playback pause is currently disabled for application wallpapers due to bugs.
 * Make sure to check [Run in background](https://docs.unity3d.com/Manual/class-PlayerSettingsStandalone.html) for Unity application.
