@@ -65,8 +65,6 @@ Show currently running wallpaper as screen saver.
 
 **state:** true/false - show/hide screen saver.
 
-**Require** Lively v1.2 or above.
-
 ### Set Wallpaper
 ```setwp --file <file-path> --monitor <screen-id>```
 
@@ -208,4 +206,3 @@ Set currently running wallpaper(s) as fullscreen screen saver(s)
 #z::
 Run cmd.exe /c livelycu.exe screensaver --show true,,hide 
 ```
-**Require** Lively v1.2 or above.
