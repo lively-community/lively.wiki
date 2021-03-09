@@ -209,3 +209,47 @@ Run cmd.exe /c livelycu.exe screensaver --show true,,hide
 ```
 
 ## Rainmeter
+
+The following [Rainmeter](https://www.rainmeter.net/) meters require adding Lively command utility to system PATH variable.
+
+### Time based hue (video/gif/pictures only)
+Shifts the wallpaper hue, following examples shifts the color to orange and blue for the included `Eternal Light` wallpaper (-40 and 70.)
+
+```lua
+[Rainmeter]
+Update=10000
+AccurateText=1
+
+[Metadata]
+Name=Lively Hue
+Author=rocksdanister
+Information=Cycles different video hue property based on time.
+Version=1.0
+License=Creative Commons Attribution - Non - Commercial - Share Alike 3.0
+
+[Variables]
+
+[MeterDummy]
+Meter=String
+
+[MeasureRunDay]
+Measure=Plugin
+Plugin=RunCommand
+Program=livelycu.exe
+Parameter=setprop --property hue=-40
+State=Hide
+
+[MeasureRunNight]
+Measure=Plugin
+Plugin=RunCommand
+Program=livelycu.exe
+Parameter=setprop --property hue=70
+State=Hide
+
+[MeasureHour]
+Measure=Time
+Format=%H
+IfCondition=((MeasureHour >= 6) && (MeasureHour < 18))
+IfTrueAction=[!CommandMeasure "MeasureRunDay" "Run"]
+IfFalseAction=[!CommandMeasure "MeasureRunNight" "Run"]
+```
