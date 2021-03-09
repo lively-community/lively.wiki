@@ -12,6 +12,6 @@ This feature is not available in Windows store version of Lively.
 * Make sure to set [Fullscreen Mode](https://docs.unity3d.com/Manual/class-PlayerSettingsStandalone.html) to Windowed for Unity application.
 * Godot games might require selecting `Application Godot (*exe)` in file selection dialogue.
 * If the application tries to enter fullscreen mode, Lively wallpaper import wizard will fail.
-* Do not try to change application position or size during runtime, Lively will be managing this.
-* If the application require commandline arguments, currently there is no gui way to enter this.
-* Application that open multiple windows is not supported.
+* Do not try to change application position or size during runtime, Lively should be managing this.
+* If the application require commandline arguments, currently there is no gui way to enter this at the moment.
+* Application that open multiple window is not supported.
