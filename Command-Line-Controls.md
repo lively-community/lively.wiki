@@ -64,7 +64,7 @@ Show currently running wallpaper as screen saver.
 
 ```screensaver --show <state>```
 
-**state:** true/false - show/hide screen saver.
+**state:** true/false - start/stop screen saver.
 
 ### Set Wallpaper
 ```setwp --file <file-path> --monitor <screen-id>```
