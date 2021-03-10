@@ -34,11 +34,6 @@ Windows by default might use the igpu/weaker gpu instead of the main gpu; althou
 #### Web wallpapers not working?
 Install latest Visual C++ Redistributable: [vc_redist.x86.exe](https://aka.ms/vs/16/release/vc_redist.x86.exe)
 
-#### Fluid v2/Web Audio Reactive wallpapers not working?
-1. Open sound output properties
-2. Open Advanced tab
-3. In Signal Enhancements, uncheck Enable audio enhancements & apply.
-
 #### Can I login to websites?
 Yes its possible, follow these [steps.](https://github.com/rocksdanister/lively/issues/10#issuecomment-696098947)
 
