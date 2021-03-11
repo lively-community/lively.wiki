@@ -1,5 +1,5 @@
 ## Contents
-* [Mouse](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#mouse-interaction)
+* [Mouse & Keyboard](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#mouse-interaction)
 * [Lively Properties](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#lively-properties)
 * [Controls](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#controls)
   * [Slider](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#slider)
@@ -11,7 +11,7 @@
   * [Color Picker](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#color-picker)
   * [Checkbox](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#checkbox)
 
-## Mouse interaction
+## Mouse & Keyboard
 Lively **v0.9.5** onwards supports mouse inputs (left click, drag & movements only), just interact using the mouse cursor as you normally do in javascript/application events.
 
 ## Lively Properties
