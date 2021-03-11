@@ -18,7 +18,6 @@ Lively screensavers can be setup in several ways, follow any one of the followin
 4. Configure it - set the time out and enjoy!
 
 **Note:** 
-
 The screensaver utility requires [.NET Core 3.1 x86 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-3.1.12-windows-x86-installer) to be installed.
 
 ### 2. Command Line / Shortcut
