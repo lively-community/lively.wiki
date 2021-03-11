@@ -12,7 +12,7 @@
   * [Checkbox](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#checkbox)
 
 ## Mouse & Keyboard
-Lively **v0.9.5** onwards supports mouse inputs (left click, drag & movements only), just interact using the mouse cursor as you normally do in javascript/application events.
+Desktop by default does not forward mouse and keyboard input to wallpapers, so Lively is doing this instead.
 
 Lively **v1.1.9** onwards supports keyboard input, by default this is disabled and can be enabled by:
 
