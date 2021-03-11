@@ -1,5 +1,5 @@
 ## Contents
-* [Mouse & Keyboard](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#mouse-interaction)
+* [Mouse & Keyboard](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#mouse--keyboard)
 * [Lively Properties](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#lively-properties)
 * [Controls](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#controls)
   * [Slider](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#slider)
@@ -13,6 +13,12 @@
 
 ## Mouse & Keyboard
 Lively **v0.9.5** onwards supports mouse inputs (left click, drag & movements only), just interact using the mouse cursor as you normally do in javascript/application events.
+
+Lively **v1.1.9** onwards supports keyboard input, by default this is disabled and can be enabled by:
+
+`Lively settings -> Wallpaper ->Interaction -> Wallpaper Input -> Keyboard`
+
+when `Keyboard` is selected, mouse input is also enabled.
 
 ## Lively Properties
 **Another way** to interact with web wallpaper is through lively events by writing a LivelyProperties file.
