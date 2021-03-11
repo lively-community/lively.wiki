@@ -12,13 +12,16 @@
   * [Checkbox](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#checkbox)
 
 ## Mouse & Keyboard
-Desktop by default does not forward mouse and keyboard input to wallpapers, so Lively is doing this instead.
+Desktop does not forward mouse and keyboard input to wallpapers, so Lively is doing it instead.
 
 Lively **v1.1.9** onwards supports keyboard input, by default this is disabled and can be enabled by:
 
 `Lively settings -> Wallpaper ->Interaction -> Wallpaper Input -> Keyboard`
 
 when `Keyboard` is selected, mouse input is also enabled.
+
+**Note:**
+[Application](https://github.com/rocksdanister/lively/wiki/Application-Wallpaper) wallpapers can create their on input hooks, so the Lively input settings may not apply to this category.
 
 ## Lively Properties
 **Another way** to interact with web wallpaper is through lively events by writing a LivelyProperties file.
