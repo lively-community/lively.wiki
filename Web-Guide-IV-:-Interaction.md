@@ -14,7 +14,7 @@
 ## Mouse & Keyboard
 Desktop does not forward mouse and keyboard input to wallpapers, so Lively is doing it instead.
 
-Lively **v1.1.9** onwards supports keyboard input, by default only mouse input is enabled and keyboard can be enabled by:
+Lively **v1.1.9** onwards supports keyboard input, by default only mouse is enabled and keyboard can be enabled by:
 
 `Lively settings -> Wallpaper ->Interaction -> Wallpaper Input -> Keyboard`
 
