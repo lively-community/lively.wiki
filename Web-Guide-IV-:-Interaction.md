@@ -1,7 +1,20 @@
-### Mouse interaction
+## Contents
+* [Mouse](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#mouse-interaction)
+* [Lively Properties](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#lively-properties)
+* [Controls](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#controls)
+  * [Slider](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#slider)
+  * [Textbox](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#textbox)
+  * [Dropdown](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#dropdown)
+  * [Folder Dropdown](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#folder-dropdown)
+  * [Button](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#button)
+  * [Label](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#label)
+  * [Color Picker](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#color-picker)
+  * [Checkbox](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#checkbox)
+
+## Mouse interaction
 Lively **v0.9.5** onwards supports mouse inputs (left click, drag & movements only), just interact using the mouse cursor as you normally do in javascript/application events.
 
-### Lively Properties
+## Lively Properties
 **Another way** to interact with web wallpaper is through lively events by writing a LivelyProperties file.
 #### Why use lively properties?
 1. Saves values on disk, next time you open the wallpaper this settings will be **restored**.
@@ -58,15 +71,9 @@ Note:
 LivelyProperties.json
 * This is a one way communication, as the user interacts with gui the **value** field in json is updated; restoring the settings next time wallpaper is launched.
 * All the fields are **required**, follow the syntax provided below.
-### Supported controls
-* [Slider](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#slider)
-* [Textbox](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#textbox)
-* [Dropdown](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#dropdown)
-* [Folder Dropdown](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#folder-dropdown)
-* [Button](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#button)
-* [Label](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#label)
-* [Color Picker](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#color-picker)
-* [Checkbox](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#checkbox)
+
+## Controls
+
 #### Slider
 
 > **Returns**: Integer.
