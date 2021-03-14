@@ -1,7 +1,7 @@
 #### Having a problem, how do I get help / How to retrieve log files?
 Goto Lively settings (Gear icon) -> Misc. -> Log File
 
-or alternatively open Lively's data folder:
+or alternatively open logs folder in Lively's data folder:
  
 `C:\Users\<UserName>\AppData\Local\Lively Wallpaper\logs`
  
