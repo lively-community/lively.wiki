@@ -1,4 +1,6 @@
 ## Video Wallpaper
+<img src="https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/resources/wallpaper_video.gif" width="450" height="250"/>
+
 Lively can play any video files as system wallpaper.
 
 **Windows N/KN** systems require installation of [additional codecs](https://www.codecguide.com/windows_media_codecs.htm) for video playback.
