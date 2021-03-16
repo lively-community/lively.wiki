@@ -1,4 +1,4 @@
-<img src="https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/resources/wallpaper_yt.gif" width="600" height="338"/>
+<img src="https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/resources/wallpaper_yt.gif" width="450" height="250"/>
 
 Lively can play video streams as wallpaper.
 
