@@ -5,6 +5,8 @@
 * [Rainmeter](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#rainmeter)
 
 ## Instruction
+<img src="https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/resources/cmd_rm.gif" width="450" height="250"/>
+
 Lively can be controlled with command line arguments from terminal.
 
 This allows you to interact with Lively through scripts or third party applications.
