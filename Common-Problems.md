@@ -5,7 +5,7 @@ or alternatively open logs folder in Lively's data folder:
  
 `C:\Users\<UserName>\AppData\Local\Lively Wallpaper\logs`
  
-Share the file(s) along with more information by filling a [new Issue](https://github.com/rocksdanister/lively/issues) if its a problem or [discussion](https://github.com/rocksdanister/lively/discussions) if its a question.
+Share the file(s) along with more information by creating a [new Issue](https://github.com/rocksdanister/lively/issues) if its a problem or [discussion](https://github.com/rocksdanister/lively/discussions) if its a question.
 
 #### Lively keeps crashing on start?
 Do you have any fps overlay software like Rivatuner statistics server(RTSS) from msi afterburner or equivalent on system? 
