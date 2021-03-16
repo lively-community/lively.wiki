@@ -1,6 +1,6 @@
-Lively can play video streams using its web browser.
+<img src="https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/resources/wallpaper_yt.gif" width="600" height="338"/>
 
-Simply drag and drop the video website address into lively window to set as wallpaper.
+Lively can play video streams as wallpaper.
 
 ### Updating youtube-dl
 Alternatively mpv player and youtube-dl can be used to play video streams.
