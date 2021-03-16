@@ -20,7 +20,7 @@
 * [Common Problems][problems]
 * [Building][build]
 * [Contributing Guidelines][pull-request]
-* Wallpaper Tutorials
+* [Wallpaper Tutorials][wp_tut]
   * [Sample Projects][wp_sample]
 
 [home]: https://github.com/rocksdanister/lively/wiki
@@ -44,3 +44,4 @@
 [wp_sample]: https://github.com/rocksdanister/lively/wiki/Sample-Wallpaper-Projects
 [dist_diff]: https://github.com/rocksdanister/lively/wiki/Differences-Between-Distributions
 [app-wallpaper]: https://github.com/rocksdanister/lively/wiki/Application-Wallpaper
+[wp_tut]: https://github.com/rocksdanister/lively/wiki/Wallpaper-Tutorials
