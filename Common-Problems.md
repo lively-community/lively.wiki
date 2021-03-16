@@ -16,7 +16,7 @@ If yes then add exception to lively and reduce its detection level to low, else 
 Click **More info** => **run anyway**
 
 #### .Net Core required message?
-Install [.NET Core 3.1 x86 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-3.1.12-windows-x86-installer)
+Install [.NET Core 3.1 x86 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-3.1.13-windows-x86-installer)
 
 #### Video wallpapers (Example: Eternal Light) not working?
 If your Windows version is N/KN additional codec installation is required: https://www.codecguide.com/windows_media_codecs.htm
