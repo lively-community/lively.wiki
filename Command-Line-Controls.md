@@ -187,7 +187,7 @@ C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\aiqzbihh.0ho
 C:\Users\rocks\Documents\GIFS\Car.gif
 ```
 
-### Random hue (video/gif/pictures only)
+### Random hue (video only)
 Sets a random hue value for the running wallpaper
 
 ```ahk
@@ -214,7 +214,7 @@ Run cmd.exe /c livelycu.exe screensaver --show true,,hide
 
 The following [Rainmeter](https://www.rainmeter.net/) meters require adding Lively command utility to system PATH variable.
 
-### Day/Night Hue (video/gif/pictures only)
+### Day/Night Hue (video only)
 In this example color of wallpaper is changed based on time of day.
 
 ```lua
