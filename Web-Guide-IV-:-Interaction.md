@@ -18,10 +18,10 @@ Lively **v1.1.9** onwards supports keyboard input, by default only mouse is enab
 
 `Lively settings -> Wallpaper ->Interaction -> Wallpaper Input -> Keyboard`
 
-when `Keyboard` is selected, mouse input is also enabled, these settings may not apply to them.
+when `Keyboard` is selected, mouse input is also enabled.
 
 **Note:**
-[Application](https://github.com/rocksdanister/lively/wiki/Application-Wallpaper) wallpapers can create their input hooks.
+[Application](https://github.com/rocksdanister/lively/wiki/Application-Wallpaper) wallpapers can create their input hooks, so these settings may not apply to them.
 
 ## Lively Properties
 **Another way** to interact with web wallpaper is through lively events by writing a LivelyProperties file.
