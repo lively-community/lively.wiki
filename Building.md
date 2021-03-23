@@ -1,5 +1,5 @@
 ### Requirements
-Lively is built using Visual Studio Community 2019 and require:
+Lively is developed using Visual Studio Community 2019 and require:
 1. .Net Core cross-platform development
 2. .NET Desktop Development
 3. Universal Windows Platform Development
