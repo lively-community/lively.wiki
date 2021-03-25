@@ -97,7 +97,7 @@ Sets wallpaper playback position.
 
 **screen-id:** (optional) The screen number as seen in Lively control panel, if not given primary screen is default.
 
-**percent:** Seek percentage value (0-100), decimal value.
+**percent:** Seek percentage (0-100), decimal value.
 
 ###### Special cases:
 Works completely with media wallpapers only.
