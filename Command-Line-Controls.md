@@ -101,9 +101,9 @@ Sets wallpaper playback position.
 **absolute-percent:** Seek percentage (0-100), decimal value.
 
 ###### Special cases:
-Works completely with media wallpapers only.
+Full support for media files only.
 
-For webpage only value of 0 have effect which reloads the page.
+For webpages only value of 0 have effect which reloads the page.
 
 Require Lively v1.2.6 or above.
 
