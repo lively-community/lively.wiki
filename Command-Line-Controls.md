@@ -9,7 +9,7 @@
   * [Set Wallpaper](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#set-wallpaper)
   * [Close Wallpaper](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#close-wallpapers)
   * [Seek Wallpaper](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#seek-wallpaper)
-  * [Customize](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#customize-wallpaper)
+  * [Customize Wallpaper](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#customize-wallpaper)
 * [AutoHotkey](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#autohotkey)
 * [Rainmeter](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#rainmeter)
 
