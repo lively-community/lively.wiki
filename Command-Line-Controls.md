@@ -1,6 +1,16 @@
 ## Contents
 * [Instruction](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#instruction)
 * [Commands](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#commands)
+  * [Open Application](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#open-application)
+  * [Wallpaper Playback](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#wallpaper-playback)
+  * [Wallpaper Volume](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#wallpaper-volume)
+  * [Desktop Icon](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#desktop-icon)
+  * [Screen Saver](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#screen-saver)
+  * [Set Wallpaper](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#set-wallpaper)
+  * [Close Wallpaper](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#close-wallpapers)
+  * [Seek Wallpaper](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#seek-wallpaper)
+  * [Customize Wallpaper](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#customize-wallpaper)
+  * [Set Wallpaper](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#set-wallpaper)
 * [AutoHotkey](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#autohotkey)
 * [Rainmeter](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#rainmeter)
 
