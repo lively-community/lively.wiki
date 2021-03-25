@@ -12,6 +12,7 @@
   * [Customize Wallpaper](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#customize-wallpaper)
 * [AutoHotkey](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#autohotkey)
 * [Rainmeter](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#rainmeter)
+* [Arduino](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#arduino)
 
 ## Instruction
 <img src="https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/resources/cmd_rm.gif" width="450" height="250"/>
@@ -280,3 +281,6 @@ IfCondition=((MeasureHour >= 6) && (MeasureHour < 18))
 IfTrueAction=[!CommandMeasure "MeasureRunDay" "Run"]
 IfFalseAction=[!CommandMeasure "MeasureRunNight" "Run"]
 ```
+
+## Arduino
+Todo
