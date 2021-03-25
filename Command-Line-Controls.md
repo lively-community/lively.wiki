@@ -91,6 +91,21 @@ Closes the running wallpaper on the given screen, if `screen-id`  is -1 then all
 
 **screen-id:** The screen number as seen in Lively control panel.
 
+### Seek Wallpaper
+Sets wallpaper playback position.
+```seekwp --monitor <screen-id> --percent 50.5```
+
+**screen-id:** (optional) The screen number as seen in Lively control panel, if not given primary screen is default.
+
+**percent:** Seek percentage value (0-100), decimal value.
+
+###### Special cases:
+Works completely with media wallpapers only.
+
+For webpage only value of 0 have effect which reloads the page.
+
+Require Lively v1.2.6 or above.
+
 ### Customize Wallpaper
 Set the [Lively Properties](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction) of the wallpaper.
 
