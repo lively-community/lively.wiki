@@ -1,7 +1,7 @@
 ## Contents
 * [Instruction](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#instruction)
 * [Commands](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#commands)
-  * [Open Application](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#open-application)
+  * [Open App](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#open-application)
   * [Playback](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#wallpaper-playback)
   * [Volume](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#wallpaper-volume)
   * [Desktop Icon](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#desktop-icon)
