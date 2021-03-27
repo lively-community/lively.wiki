@@ -306,6 +306,7 @@ class Program
     if (int.TryParse(msg, out int val))
     {
       hue = val == 1 ? (hue+10) : (hue-10);
+      //or execute livelycu commandline commands..
       livelywpf.Helpers.PipeClient.SendMessage(
         "LIVELY:DESKTOPWALLPAPERSYSTEM", 
         new string[] { "setprop", "--property", "hue=" + Clamp(hue, -100, 100)});
