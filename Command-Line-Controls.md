@@ -283,7 +283,10 @@ IfFalseAction=[!CommandMeasure "MeasureRunNight" "Run"]
 ```
 
 ## Arduino
+### Rotary hue changer (video only)
+In this example color of wallpaper is changed using rotary hardware.
 
+C# Message receiving program:
 ```csharp
 class Program
 {
@@ -320,7 +323,7 @@ class Program
   }
 }
 ```
-
+Arduino code:
 ```c
 #include <Sharer.h>
 #include <RotaryEncoder.h>
