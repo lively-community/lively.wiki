@@ -352,8 +352,8 @@ int readRotatory(){
   int newPos = encoder.getPosition();
   
   if (pos != newPos){
-      pos = newPos;
-      int dir =(int)(encoder.getDirection());
+    pos = newPos;
+    int dir =(int)(encoder.getDirection());
     if ( dir == -1) 
       return 1;
     else if(dir == 1) 
