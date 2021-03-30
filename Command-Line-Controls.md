@@ -243,6 +243,17 @@ Set currently running wallpaper(s) as fullscreen screen saver(s)
 Run cmd.exe /c livelycu.exe screensaver --show true,,hide 
 ```
 
+### Seek Step (video only)
+Skips forward/backward wallpaper position depending on the seekStep value
+
+```ahk
+seekStep:= 10
+; hotkeys - winkey-z
+#z::
+command := "livelycu.exe seekwp --value +" . seekStep
+Run cmd.exe /c %command%,,hide 
+```
+
 ## Rainmeter
 
 The following [Rainmeter](https://www.rainmeter.net/) meters require adding Lively command utility to system PATH variable.
