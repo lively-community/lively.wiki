@@ -109,11 +109,11 @@ Sets wallpaper playback position.
 **screen-id:** (optional) The screen number as seen in Lively control panel, if not given primary screen is default.
 
 **seek_value:** Playback position value, several possible combinations given below.
-* Absolute: Percentage(0-100) value, seeks to the given percent position.
+* Absolute: Percentage(0 to 100) value, seeks to the given percent position.
 
   Example: ` seekwp --value +10.5`
 
-* Relative: Percentage(0-100) value starting with +, seeks from the current media position.
+* Relative: Value(-100 to 100) starting with + or -, seeks from the current media position.
 
   Example: `seekwp --value +10`
 
@@ -239,10 +239,9 @@ random( x, y )
 Skips forward/backward wallpaper playback position depending on the seekStep value
 
 ```ahk
-seekStep:= 10
 ; hotkeys - winkey-z
 #z::
-command := "livelycu.exe seekwp --value +" . seekStep
+command := "livelycu.exe seekwp --value +10"
 Run cmd.exe /c %command%,,hide 
 ```
 
