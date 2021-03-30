@@ -113,7 +113,7 @@ Sets wallpaper playback position.
 
   Example: ` seekwp --value 10.5`
 
-* Relative: Percentage(-100 to 100) starting with + or -, seeks from the current media position.
+* Relative: Percentage(-100 to 100) value starting with + or -, seeks from the current media position.
 
   Example: `seekwp --value +10`
 
