@@ -236,7 +236,7 @@ random( x, y )
 ```
 
 ### Seek Step (video only)
-Skips forward/backward wallpaper playback position by 10 percentage.
+Skips forward/backward wallpaper playback position by 10 percentage
 
 ```ahk
 ; hotkeys - winkey-z
