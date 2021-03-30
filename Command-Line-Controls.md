@@ -39,7 +39,7 @@ with PATH variable and command utility:
 
 There will be a 1sec delay for script execution if you directly send message to Lively executable instead of the [command utility.](https://github.com/rocksdanister/lively/releases)
 
-The utility requires [.NET Core 3.1 x86 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-3.1.12-windows-x86-installer) to be installed.
+The utility requires [.NET Core 3.1 x86 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-3.1.12-windows-x86-installer) to be installed (comes bundled with installer version of Lively.)
 
 ## Commands
 
