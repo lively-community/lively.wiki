@@ -104,11 +104,17 @@ Closes the running wallpaper on the given screen, if `screen-id`  is -1 then all
 ### Seek Wallpaper
 Sets wallpaper playback position.
 
-```seekwp --monitor <screen-id> --percent <absolute-percent>```
+```seekwp --monitor <screen-id> --value <seek_value>```
 
 **screen-id:** (optional) The screen number as seen in Lively control panel, if not given primary screen is default.
 
-**absolute-percent:** Seek percentage (0-100), decimal value.
+**seek_value:** Playback position value, several possible combinations give below.
+* absolute value: Decimal percentage(0-100), seeks to absolute position.
+
+Example: `--value +10.5`
+* increment value: Decimal percentage starting with +, seeks from the current position.
+
+Example: `--value +10`
 
 ###### Special cases:
 Full support for media files only.
