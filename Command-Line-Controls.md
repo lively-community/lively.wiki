@@ -109,11 +109,11 @@ Sets wallpaper playback position.
 **screen-id:** (optional) The screen number as seen in Lively control panel, if not given primary screen is default.
 
 **seek_value:** Playback position value, several possible combinations given below.
-* absolute percentage: Percentage(0-100) value, seeks to the given percent position.
+* Absolute: Percentage(0-100) value, seeks to the given percent position.
 
   Example: ` seekwp --value +10.5`
 
-* relative percentage: Percentage(0-100) value starting with +, seeks from the current media position.
+* Relative: Percentage(0-100) value starting with +, seeks from the current media position.
 
   Example: `seekwp --value +10`
 
