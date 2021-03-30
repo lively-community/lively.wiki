@@ -113,7 +113,7 @@ Sets wallpaper playback position.
 
   Example: ` seekwp --value 10.5`
 
-* Relative: Value(-100 to 100) starting with + or -, seeks from the current media position.
+* Relative: Percentage(-100 to 100) starting with + or -, seeks from the current media position.
 
   Example: `seekwp --value +10`
 
@@ -236,7 +236,7 @@ random( x, y )
 ```
 
 ### Seek Step (video only)
-Skips forward/backward wallpaper playback position depending on the seekStep value
+Skips forward/backward wallpaper playback position by 10 percentage.
 
 ```ahk
 ; hotkeys - winkey-z
