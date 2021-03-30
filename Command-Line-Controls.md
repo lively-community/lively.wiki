@@ -235,16 +235,8 @@ random( x, y )
 }
 ```
 
-### Screen saver
-Set currently running wallpaper(s) as fullscreen screen saver(s)
-
-```ahk
-#z::
-Run cmd.exe /c livelycu.exe screensaver --show true,,hide 
-```
-
 ### Seek Step (video only)
-Skips forward/backward wallpaper position depending on the seekStep value
+Skips forward/backward wallpaper playback position depending on the seekStep value
 
 ```ahk
 seekStep:= 10
@@ -252,6 +244,14 @@ seekStep:= 10
 #z::
 command := "livelycu.exe seekwp --value +" . seekStep
 Run cmd.exe /c %command%,,hide 
+```
+
+### Screen saver
+Set currently running wallpaper(s) as fullscreen screen saver(s)
+
+```ahk
+#z::
+Run cmd.exe /c livelycu.exe screensaver --show true,,hide 
 ```
 
 ## Rainmeter
