@@ -111,7 +111,7 @@ Sets wallpaper playback position.
 **seek_value:** Playback position value, several possible combinations given below.
 * Absolute: Percentage(0 to 100) value, seeks to the given percent position.
 
-  Example: ` seekwp --value +10.5`
+  Example: ` seekwp --value 10.5`
 
 * Relative: Value(-100 to 100) starting with + or -, seeks from the current media position.
 
