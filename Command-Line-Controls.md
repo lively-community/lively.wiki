@@ -174,7 +174,7 @@ The following [AutoHotkey](https://www.autohotkey.com/) scripts execute when `Wi
 Requires adding Lively command utility to system PATH variable.
 
 ### Audio toggle
-Toggle wallpaper volume between 0 and 75
+Toggle wallpaper volume between 0 and 75.
 
 ```ahk
 toggle:= false
@@ -192,7 +192,7 @@ else
 ```
 
 ### Wallpaper shuffle
-Sets a random wallpaper from `wallpapers.txt` file
+Sets a random wallpaper from `wallpapers.txt` file.
 
 ```ahk
 ; Create the array, initially empty:
@@ -221,7 +221,7 @@ C:\Users\rocks\Documents\GIFS\Car.gif
 ```
 
 ### Random hue (video only)
-Sets a random hue value for the running wallpaper
+Sets a random hue value for the running wallpaper.
 
 ```ahk
 #z::
@@ -236,7 +236,7 @@ random( x, y )
 ```
 
 ### Seek Step (video only)
-Skips forward/backward wallpaper playback position by 10 percentage
+Skips forward/backward wallpaper playback position by 10 percentage.
 
 ```ahk
 ; hotkeys - winkey-z
@@ -246,7 +246,7 @@ Run cmd.exe /c %command%,,hide
 ```
 
 ### Screen saver
-Set currently running wallpaper(s) as fullscreen screen saver(s)
+Set currently running wallpaper(s) as fullscreen screen saver(s.)
 
 ```ahk
 #z::
