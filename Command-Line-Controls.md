@@ -133,7 +133,10 @@ Set the [Lively Properties](https://github.com/rocksdanister/lively/wiki/Web-Gui
 
 **arg:** LivelyProperty.json argument, syntax `"keyValue=value"`. 
 
-Make sure to enclose the arg inside double quotes so that spaces in text are correctly parsed.
+* **keyValue:** JSON key name.
+* **value:** Value or Increment/decrement from current value if starts with ++/-- respectively.
+
+Make sure to enclose the **arg** inside double quotes so that spaces in text are correctly parsed.
 
 ###### Example:
 
@@ -147,6 +150,20 @@ To change the color control:
 ```
 
 `setprop --monitor 1 --property "backgroundColor=#ff0000"`
+
+To increment/decrement current value from 25 to 30:
+```json
+  "saturation": {
+    "max": 100,
+    "min": -100,
+    "tick": 200,
+    "text": "Saturation",
+    "type": "slider",
+    "value": 25
+  }
+```
+
+`setprop --property "saturation=++5"`
 
 To change the file in folderDropdown control: 
 ```json
