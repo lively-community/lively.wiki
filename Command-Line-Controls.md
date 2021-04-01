@@ -138,7 +138,7 @@ Set the [Lively Properties](https://github.com/rocksdanister/lively/wiki/Web-Gui
 
 Make sure to enclose the **arg** inside double quotes so that spaces in text are correctly parsed.
 
-###### Example:
+###### Examples:
 
 To change the color control:
 ```json
