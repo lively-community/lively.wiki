@@ -151,7 +151,7 @@ To change the color control:
 
 `setprop --monitor 1 --property "backgroundColor=#ff0000"`
 
-To increment/decrement current value from 25 to 30:
+To increment current value from 25 to 30:
 ```json
   "saturation": {
     "max": 100,
