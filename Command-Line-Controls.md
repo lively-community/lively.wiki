@@ -134,7 +134,7 @@ Set the [Lively Properties](https://github.com/rocksdanister/lively/wiki/Web-Gui
 **arg:** LivelyProperty.json argument, syntax `"keyValue=value"`. 
 
 * **keyValue:** JSON key name.
-* **value:** Value or Increment/decrement from current value when starting with ++/-- respectively.
+* **value:** Absolute value or Increment/decrement from current value when starting with ++/-- respectively.
 
 Make sure to enclose the **arg** inside double quotes so that spaces in text are correctly parsed.
 
