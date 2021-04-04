@@ -8,6 +8,7 @@ Lively can play any video files as system wallpaper.
 ## Video Player Setup
 Currently lively supports these videoplayers for wallpaper:
 * Mpv
+* Vlc
 * libMPV
 * libVLC
 * Windows Media Foundation (wmf)
@@ -86,6 +87,10 @@ Default Lively Property is used if no user defined one is present in the media f
 }
 ```
 
+### Vlc
+Uses official vlc player build.
+
+Still under development.
 
 ### libMPV
 Uses [mpv player](https://github.com/mpv-player/mpv) engine.
