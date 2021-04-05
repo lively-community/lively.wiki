@@ -3,8 +3,8 @@
 Lively can play video streams as wallpaper.
 
 ### Updating youtube-dl
-mpv player and [youtube-dl](https://github.com/ytdl-org/youtube-dl/releases) are used to play video streams.
-1. Download the latest version of youtube-dl software.
+mpv player and youtube-dl are used to play video streams.
+1. Download the latest version of [youtube-dl](https://github.com/ytdl-org/youtube-dl/releases) software.
 2. Close any running video wallpapers.
 3. Navigate to Lively install location.
 * For non-admin install:
