@@ -28,9 +28,9 @@ Create LivelyInfo.json
   "IsAbsolutePath": false
 }
 ```
-2. Create zip file of the folder, making sure LivelyInfo.json is in root folder.
-3. Drag'n'drop the created Lively .zip file into library.
-4. If application supports commandline arguments then see if there is an argument for disabling fullscreen mode and add that to the "Arguments".
+2. If application supports commandline arguments then see if there is an argument for disabling fullscreen mode and add that to the "Arguments".
+3. Create zip file of the folder, making sure LivelyInfo.json is in root folder.
+4. Drag'n'drop the created Lively .zip file into library.
 
 ## Note
 * Wallpaper playback pause is currently disabled for application wallpapers due to bugs.
