@@ -15,7 +15,7 @@ Create LivelyInfo.json
 ```json
 {
   "AppVersion": "1.3.0.1",
-  "Title": "W3Clock",
+  "Title": "App1",
   "Thumbnail": "lively_t.jpg",
   "Preview": "lively_p.gif",
   "Desc": null,
@@ -23,7 +23,7 @@ Create LivelyInfo.json
   "License": null,
   "Contact": null,
   "Type": 0,
-  "FileName": "eDEX-UI.exe",
+  "FileName": "App1.exe",
   "Arguments": null,
   "IsAbsolutePath": false
 }
