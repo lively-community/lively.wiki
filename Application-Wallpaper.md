@@ -6,7 +6,7 @@ Lively can also handle games made in Unity and Godot engine.
 
 This feature is not available in Windows store version of Lively.
 
-## Problem Importing?
+### Problem Importing?
 Lively resizes application into small window and embeds it into Lively's own window and screen captures that region for creating preview gif during importing wallpaper. This can cause issue with application that have their own code for sizing and position and try to enter fullscreen mode..
 
 In that case you will have to manually create Lively .zip file and import it that way to skip the import wizard:
@@ -32,7 +32,7 @@ Create LivelyInfo.json
 3. Create zip file of the folder, making sure LivelyInfo.json is in root folder.
 4. Drag'n'drop the created Lively .zip file into library.
 
-## Note
+## Notes
 * Wallpaper playback pause is currently disabled for application wallpapers due to bugs.
 * Make sure to check [Run in background](https://docs.unity3d.com/Manual/class-PlayerSettingsStandalone.html) for Unity application.
 * Make sure to set [Fullscreen Mode](https://docs.unity3d.com/Manual/class-PlayerSettingsStandalone.html) to Windowed for Unity application.
