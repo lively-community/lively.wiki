@@ -14,7 +14,7 @@ In that case you will have to manually create Lively .zip file and import it tha
 Create LivelyInfo.json
 ```json
 {
-  "AppVersion": "1.3.0.1",
+  "AppVersion": "1.3.0.0",
   "Title": "App1",
   "Thumbnail": null,
   "Preview": null,
