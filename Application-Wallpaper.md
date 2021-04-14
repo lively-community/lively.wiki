@@ -16,8 +16,8 @@ Create LivelyInfo.json
 {
   "AppVersion": "1.3.0.1",
   "Title": "App1",
-  "Thumbnail": "lively_t.jpg",
-  "Preview": "lively_p.gif",
+  "Thumbnail": null,
+  "Preview": null,
   "Desc": null,
   "Author": null,
   "License": null,
