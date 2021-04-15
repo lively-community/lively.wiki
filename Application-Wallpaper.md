@@ -10,8 +10,7 @@ This feature is not available in Windows store version of Lively.
 Lively resizes application into small window and embeds it into Lively's own window and screen captures that region for creating preview gif during importing wallpaper. This can cause issue with application that have their own code for sizing and position and try to enter fullscreen mode..
 
 In that case you will have to manually create Lively .zip file and import it that way to skip the import wizard:
-1. Create new folder, copy application files into it.
-Create LivelyInfo.json
+1. Create new folder, copy application files into it and create `LivelyInfo.json` file
 ```json
 {
   "AppVersion": "1.3.0.0",
