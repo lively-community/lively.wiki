@@ -24,12 +24,15 @@ when `Keyboard` is selected, mouse input is also enabled.
 [Application](https://github.com/rocksdanister/lively/wiki/Application-Wallpaper) wallpapers can create their input hooks, so these settings may not apply to them.
 
 ## Lively Properties
-**Another way** to interact with web wallpaper is through lively events by writing a LivelyProperties file.
+<img src="https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/resources/main_preview.gif" width="450" height="250"/>
+
+Recommended and persistent way to interact with webpage wallpapers is via LivelyProperty API.
 #### Why use lively properties?
 1. Saves values on disk, next time you open the wallpaper this settings will be **restored**.
 2. Supports **multiple displays**, each display will have its own properties & will be restored accordingly.
 3. Has **Restore Default** option which resets all user modified values to default value the wallpaper came with.
 4. Its super **easy** to setup & most of the work is done for you already.
+5. Works across different wallpaper layouts - span, duplicate and perscreen with each layout having its own property file.
 
 #### To set it up:
 1. Make sure installed version of Lively is **v0.8** or above.
