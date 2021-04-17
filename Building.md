@@ -24,7 +24,7 @@ Further read:
 
 https://docs.microsoft.com/en-us/windows/apps/desktop/modernize/host-custom-control-with-xaml-islands
 
-Both the videoplayer (libVLC, libMPV or mpv player) and web browser (CefSharp) are separate programs, this is done for several reasons:
+Both the videoplayer (mpv player) and web browser (CefSharp) are separate programs, this is done for several reasons:
 1. Stability - if the player program encounter a problem this does not cause lively or remaining wallpapers to crash.
 2. Portability- keeping the wallpaper player and main UI separate removes lively UI and Wallpaper framework dependency.
 3. Efficiency - in the future Lively UI and Core can be made separate programs.
