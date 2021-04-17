@@ -44,6 +44,6 @@ https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/src/livelyw
 
 1. Make a new class implementing IWallpaper interface in [Wallpapers](https://github.com/rocksdanister/lively/tree/dev-v1.0-fluent-netcore/src/livelywpf/livelywpf/Core/Wallpapers) folder.
 2. Add new WallpaperType enum category (if required) in the [Enums.cs](https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/src/livelywpf/livelywpf/Enums.cs) file.
-3. Implement new plugin selection in [SetpDesktop.cs](https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/src/livelywpf/livelywpf/Core/SetupDesktop.cs) function.
+3. Implement new plugin selection in [SetpDesktop.cs](https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/src/livelywpf/livelywpf/Core/SetupDesktop.cs) - SetWallpaper() function.
 4. (Optional) Implement wallpaper preview code in [WallpaperPreviewWindow.xaml.cs](https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/src/livelywpf/livelywpf/Views/Dialogues/WallpaperPreviewWindow.xaml.cs) (if its a new wallpaper category.)
 5. (Optional) If the new plugin require user input you need to setup lively to forward it in [RawInputDX.xaml.cs](https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/src/livelywpf/livelywpf/Core/InputForwarding/RawInputDX.xaml.cs)
