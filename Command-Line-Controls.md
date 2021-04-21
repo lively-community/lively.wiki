@@ -83,7 +83,9 @@ Show currently running wallpaper as screen saver.
 
 **screen-id:** (optional) The screen number as seen in Lively control panel, if not given primary screen is default.
 
-**file-path:** Folder path containing LivelyInfo.json project file/File path of the wallpaper in library.
+**file-path:** Folder path containing LivelyInfo.json project file/File path of the wallpaper file.
+
+If the file is not found in Lively's library then it is automatically imported (media files only.)
 
 ###### Example:
 ```setwp --file "C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\xyz"```
