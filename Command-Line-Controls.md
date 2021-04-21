@@ -97,7 +97,7 @@ Set wallpaper to screen 1.
 ### Close Wallpaper(s)
 Closes the running wallpaper on the given screen, if `screen-id`  is -1 then all wallpapers are closed.
 
-```closewp <screen-id>```
+```closewp --monitor <screen-id>```
 
 **screen-id:** The screen number as seen in Lively control panel.
 
