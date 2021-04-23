@@ -20,7 +20,7 @@ Lively has complete control over the browser instance and its actions.
 * Video/audio autoplay is allowed, no need to mute audio.
 * Lively API support for [System Data](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data) and [Input.](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction)
 * Hyperlinks open in the same window.
-* Custom link handling for Shadertoy.
+* Custom link handling for Shadertoy and Youtube.
 * Right click menu is disabled.
 * File downloading is disabled.
 * Uses memory cache, settings and cookie gets removed on exit (disk cache can be configured in lively settings.)
