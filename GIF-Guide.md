@@ -1,4 +1,6 @@
 ## GIF Wallpaper
+<img src="https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/resources/wallpaper_gif.gif" width="450" height="250"/>
+
 Lively can play any animated gifs as system wallpaper.
 
 Lively uses native windows 10 image control for gif playback and performance impact is very minimal.
