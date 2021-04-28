@@ -1,3 +1,5 @@
+<img src="https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/resources/wallpaper_emulator.gif" width="450" height="250"/>
+
 Lively can set any application that can render its own gui window as wallpaper.
 
 Lively can also handle games made in Unity and Godot engine.
