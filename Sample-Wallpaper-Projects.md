@@ -3,6 +3,8 @@
 https://github.com/rocksdanister/shadertoy-heartfelt
 
 #### Lively audio visualizer API demo
+https://github.com/elias123tre/lively-audio-visualizer
+
 https://github.com/NowbodyAnybody/Lively-Audio-Visualizer
 
 https://github.com/rocksdanister/WebGL-Fluid-Simulation
