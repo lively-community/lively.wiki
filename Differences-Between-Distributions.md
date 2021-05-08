@@ -21,6 +21,7 @@ If Github release is giving you problems/you are unable to install .net runtime 
 4. No application wallpaper (unity, godot..) support.
 5. Slower updates compared to Github release.
 6. Slightly higher memory usage.
+7. Wallpaper directory cannot be changed.
 
 **Download:** https://www.microsoft.com/store/apps/9NTM2QC6QWS7
 
