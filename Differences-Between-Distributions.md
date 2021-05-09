@@ -19,9 +19,9 @@ If Github release is giving you problems/you are unable to install .net runtime 
 2. No native image viewer for picture/gif wallpaper, can't handle higher resolution files.
 3. No preview gif generation during wallpaper import.
 4. No application wallpaper (unity, godot..) support.
-5. Slower updates compared to Github release.
-6. Slightly higher memory usage.
-7. Wallpaper save directory cannot be changed.
+5. Wallpaper save directory cannot be changed.
+6. Slower updates compared to Github release.
+7. Slightly higher memory usage.
 
 **Download:** https://www.microsoft.com/store/apps/9NTM2QC6QWS7
 
