@@ -9,3 +9,6 @@ The following styles are supported:
 * **Wallpaper Fluent:** Same as Wallpaper but with acrylic blur (video/gif only.)
 
 The taskbar theme can be configured by navigating to `Settings -> System` tab.
+
+#### Note
+Some themes require turning on `Transparency effects` in Windows color settings.
