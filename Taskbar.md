@@ -10,5 +10,6 @@ The following styles are supported:
 
 The taskbar theme can be configured by navigating to `Settings -> System` tab.
 
-#### Note
-Some themes require turning on `Transparency effects` in Windows color settings.
+## Notes
+* Some themes require turning on `Transparency effects` in Windows color settings.
+* Theming is not compatible with third party taskbar modification software(s.)
