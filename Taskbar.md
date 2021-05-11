@@ -1,4 +1,4 @@
-# Taskbar Theme
+# Themes
 Starting from **v1.5** onwards Lively supports system taskbar appearance customization.
 
 The following themes are supported:
