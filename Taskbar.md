@@ -1,7 +1,7 @@
 # Themes
 Starting from **v1.5** onwards Lively supports system taskbar appearance customization.
 
-The following themes are supported:
+The following styles are supported:
 * **Clear:** Transparent taskbar.
 * **Blur:** Blurred taskbar.
 * **Fluent:** Windows acrylic blur taskbar.
