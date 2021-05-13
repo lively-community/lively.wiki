@@ -7,11 +7,12 @@ The following styles are supported:
 * **Clear:** Transparent taskbar.
 * **Blur:** Blurred taskbar.
 * **Fluent:** Windows acrylic blur taskbar.
-* **Wallpaper:** Calculates average color of live wallpaper by extracting initial frame (video/gif only.)
-* **Wallpaper Fluent:** Same as Wallpaper but with acrylic blur (video/gif only.)
+* **Wallpaper:** Calculates average color of live wallpaper by extracting initial frame.
+* **Wallpaper Fluent:** Same as Wallpaper but with acrylic blur.
 
 The taskbar theme can be configured by navigating to `Settings -> System` tab.
 
 ## Notes
 * Some themes require turning on `Transparency effects` in Windows color settings.
 * Theming is not compatible with third party taskbar modification software(s.)
+* Current Wallpaper and Wallpaper Fluent mode only works for video/gif wallpaper using mpv player/win10img control.
