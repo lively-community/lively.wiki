@@ -13,7 +13,7 @@ The following styles are supported:
 The taskbar theme can be configured by navigating to `Settings -> System` tab.
 
 ## Notes
-* _Wallpaper_ and _Wallpaper Fluent_ mode only works for video/gif files and require wallpaper restart to take effect.
+* Currently _Wallpaper_ and _Wallpaper Fluent_ mode only works for video/gif files and require wallpaper restart to take effect.
 * The average color of live wallpaper is calculated based on initial frame of the clip and will not update afterwards.
 * Some themes require turning on `Transparency effects` in Windows color settings.
 * Theming is not compatible with third party taskbar modification software(s.)
