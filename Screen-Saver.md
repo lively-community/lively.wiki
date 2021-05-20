@@ -31,3 +31,7 @@ https://github.com/rocksdanister/lively/wiki/Command-Line-Controls
 
 ### 3. Main App
 Coming soon.
+
+Early beta builds currently supports this by navigating to `Lively Settings -> System`:
+
+https://github.com/rocksdanister/lively-beta/releases
