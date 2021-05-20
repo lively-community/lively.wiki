@@ -32,7 +32,7 @@ https://github.com/rocksdanister/lively/wiki/Command-Line-Controls
 ### 3. Lively App
 **Coming soon..**
 
-Early beta test builds currently supports this:
+Early beta test builds already supports this:
 
 https://github.com/rocksdanister/lively-beta/releases
 
