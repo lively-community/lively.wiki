@@ -30,8 +30,10 @@ You can also start the screensaver using command line control/autohotkey shortcu
 https://github.com/rocksdanister/lively/wiki/Command-Line-Controls
 
 ### 3. Main App
-Coming soon.
+**Coming soon.**
 
-Early beta builds currently supports this by navigating to `Lively Settings -> System`:
+Early beta test builds currently supports this:
 
 https://github.com/rocksdanister/lively-beta/releases
+
+by navigating to `Lively Settings -> System menu.`
