@@ -29,7 +29,7 @@ You can also start the screensaver using command line control/autohotkey shortcu
 
 https://github.com/rocksdanister/lively/wiki/Command-Line-Controls
 
-### 3. Main App
+### 3. Lively App
 **Coming soon.**
 
 Early beta test builds currently supports this:
