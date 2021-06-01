@@ -18,7 +18,7 @@ From v1.6 onwards screensaver can be enabled directly from Lively settings.
 
 Get started by navigating to `Lively Settings -> System` menu.
 
-### 2. Windows Screensaver (.Scr)
+### 2. Windows Screensaver file (.scr)
 1. Download the screensaver file from latest [release.](https://github.com/rocksdanister/lively/releases)
 2. Extract the zip, rightclick the `.scr` file -> Install.
 3. Select `Lively` screensaver in [Windows settings.](https://www.windowscentral.com/how-enable-screen-savers-windows-10)
