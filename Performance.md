@@ -37,5 +37,8 @@ Navigate to Settings -> Performance -> Wallpaper Playback
 ### Laptops/systems with multiple gpu?
 Windows by default might use the igpu/weaker gpu instead of the main gpu; although not a problem for simple video wallpapers, this can be limiting if you try running some fancy 3d web wallpapers. Make sure to change this settings in windows/driver control panel (both livelywpf.exe & plugins/cef/LivelyCefSharp.exe needs to be set to use main gpu.)
 
+### Pause algorithms
+todo
+
 ### Note
 Currently [Application type](https://github.com/rocksdanister/lively/wiki/Application-Wallpaper) wallpaper pausing is not implemented.
