@@ -1,6 +1,1 @@
-**todo**
-
-* Foreground
-* All Process
-* Game Mode
-* Game Mode+
+https://github.com/rocksdanister/lively/wiki/Performance
