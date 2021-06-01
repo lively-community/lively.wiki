@@ -13,10 +13,12 @@ Think of Lively as a powerful screen saver manager with modern features like mul
 
 Lively screensavers can be setup in several ways, follow any one of the following methods.
 
-### 1. Lively Settings (Recommended)
+### 1. Lively Settings
 From v1.6 onwards screensaver can be enabled directly from Lively settings.
 
 Get started by navigating to `Lively Settings -> System` menu.
+
+**This is the currently recommended method.**
 
 ### 2. Windows Screensaver file (.scr)
 1. Download the screensaver file from latest [release.](https://github.com/rocksdanister/lively/releases)
