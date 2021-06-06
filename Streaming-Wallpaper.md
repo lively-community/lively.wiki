@@ -29,6 +29,7 @@ mpv player and youtube-dl are used to play video streams.
 
 ## Note
 Currently video is streamed, its mainly intended for live streams. 
+
 If you have data cap/don't prefer streaming continuously then download the video via third party tools.
 
 Stream download functionality is planned for the future.
