@@ -6,7 +6,7 @@ Video quality can be configured in settings.
 
 mpv player and youtube-dl are used to play video streams.
 
-## Problems?
+## Not working?
 1. Update the youtube-dl binary.
 2. youtube-dl requires [Microsoft Visual C++ 2010 ](https://www.microsoft.com/en-US/download/details.aspx?id=5555) to run, try installing it.
 
@@ -27,7 +27,7 @@ mpv player and youtube-dl are used to play video streams.
 6. Simply drag and drop the video website address into lively window to set as wallpaper.
 7. To adjust video quality, Lively Settings -> Wallpaper > Stream -> Video Quality.
 
-### Note
+## Note
 Currently video is streamed, its mainly intended for live streams; if you have data cap/don't prefer streaming continuously then download the video directly and set the video file as wallpaper.
 
 Stream download functionality is planned for the future.
