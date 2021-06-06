@@ -2,7 +2,7 @@
 
 Lively can play video streams as wallpaper, simply drag'n'drop the link into the library.
 
-mpv player and youtube-dl are used to play video streams.
+mpv player and youtube-dl are used to play video streams; video quality can be configured in settings.
 
 ### Problems?
 1. Update the youtube-dl binary.
