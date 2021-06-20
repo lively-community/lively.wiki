@@ -29,6 +29,6 @@ Lively has complete control over the browser instance and its actions.
 ## WebView2 (Microsoft Edge)
 Uses the native operating system Chromium Edge browser, currently **under development.**
 
-Requires installation of WebView runtime on system if missing:
+Requires installation of WebView2 runtime on system if missing:
 
 https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section
