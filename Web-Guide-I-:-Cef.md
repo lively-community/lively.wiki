@@ -27,8 +27,8 @@ Lively has complete control over the browser instance and its actions.
 * Minimal - no extension support, less RAM usage...
 
 ## WebView2 (Microsoft Edge)
-Uses the native operating system Chromium Edge browser, currently **under development** and not ready for regular use
+Uses the native operating system Chromium Edge browser, currently **under development.**
 
-Currently require Edge Canary build to be installed in the host system and setting `Lively settings -> Wallpaper -> Web Browser -> Engine` to `MS Edge`
+Requires installation of WebView runtime on system if missing:
 
-https://www.microsoftedgeinsider.com/en-us/download
+https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section
