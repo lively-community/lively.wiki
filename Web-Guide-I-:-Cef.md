@@ -32,3 +32,5 @@ Uses the native operating system Chromium Edge browser, currently **under develo
 If not working, install WebView2 runtime on host system:
 
 https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section
+
+Other application that require WebView2 will also make use of this.
