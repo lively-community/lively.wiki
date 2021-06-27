@@ -29,7 +29,7 @@ Lively has complete control over the browser instance and its actions.
 ## WebView2 (Microsoft Edge)
 Uses the native operating system Chromium Edge browser, currently **under development.**
 
-To enable:
+Can be turned on by:
 
 `Lively settings -> Wallpaper -> Web Browser -> Engine -> MS Edge`
 
