@@ -90,11 +90,11 @@ If the file is not found in Lively's library then it is automatically imported (
 ###### Example:
 ```setwp --file "C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\xyz"```
 
-Set wallpaper to primary screen.
+Set wallpaper project to primary screen.
 
 ```setwp --file "D:\media\video.mp4" ---monitor 1```
 
-Set wallpaper to screen 1.
+Set/import file(media only) as wallpaper to screen 1.
 
 ### Close Wallpaper(s)
 Closes the running wallpaper on the given screen, if `screen-id`  is -1 then all wallpapers are closed.
