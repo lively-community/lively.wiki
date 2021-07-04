@@ -92,7 +92,7 @@ If the file is not found in Lively's library then it is automatically imported (
 
 Set wallpaper to primary screen.
 
-```setwp --file "C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\xyz" ---monitor 1```
+```setwp --file "C:\Media\video.mp4" ---monitor 1```
 
 Set wallpaper to screen 1.
 
