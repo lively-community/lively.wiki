@@ -28,7 +28,7 @@ This is the currently recommended method.
 The screensaver utility requires [.NET Core 3.1 x86 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-3.1.12-windows-x86-installer) to be installed.
 
 #### 3. Command Line / Shortcut
-You can also start/stop the screensaver using command line control/autohotkey shortcut.
+You can also start the screensaver using command line control/autohotkey shortcut.
 
 **Instructions:**
 
