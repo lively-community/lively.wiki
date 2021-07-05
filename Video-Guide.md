@@ -26,7 +26,7 @@ and follow the [manual](https://mpv.io/manual/master/) for mpv commands.
 
 It is also possible to implement [Lively Properties](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction) for real-time customisation, documentation will be updated with more information.
 
-Default Lively Property is used if no user defined one is present in the media folder:
+**Default LivelyProperty** is used if no user defined one is present in the media folder:
 
 ```json
 {
