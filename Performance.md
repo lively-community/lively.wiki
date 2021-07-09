@@ -35,7 +35,7 @@ Navigate to Settings -> Performance -> Wallpaper Playback
 * When on Battery power -> Pause or Kill
 
 ### Laptops/systems with multiple gpu?
-Windows by default might use the igpu/weaker gpu instead of the main gpu; this may not be an issue for simple video wallpapers.
+Windows by default might use the igpu/weaker gpu instead of the main gpu.
 
 Make sure to change this settings in windows/driver control panel (both livelywpf.exe & plugins/cef/LivelyCefSharp.exe)
 
