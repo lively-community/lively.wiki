@@ -22,14 +22,20 @@ Install [.NET Core 3.1 x86 Desktop Runtime](https://dotnet.microsoft.com/downloa
 If your Windows version is N/KN additional codec installation is required: https://www.codecguide.com/windows_media_codecs.htm
 
 Otherwise create a bug report.
-#### High Desktop Window Manager cpu usage?
-If you have multiple monitors, make sure they are all connected to the same gpu.
 
 #### Screensaver/Display-sleep not working?
 Make sure selected videoplayer is mpv.
 
 #### Laptops/systems with multiple gpu?
-Windows by default might use the igpu/weaker gpu instead of the main gpu; although not a problem for simple video wallpapers, this can be limiting if you try running some fancy 3d web wallpapers. Make sure to change this settings in windows/driver control panel (both `livelywpf.exe` and `plugins/cef/LivelyCefSharp.exe` needs to be set to use main gpu.)
+Windows by default may use the igpu/weaker gpu instead of the main gpu.
+
+If performance is too slow make sure to change the gpu in windows/driver control panel for the following programs:
+* `<install_location>/livelywpf.exe`
+* `<install_location>/plugins/cef/LivelyCefSharp.exe`
+* `<install_location>/plugins/mpv/mpv.exe`
+
+#### High Desktop Window Manager(DWM) Cpu usage?
+If you have multiple monitors, make sure they are all connected and using the same gpu.
 
 #### Web wallpapers not working?
 Install latest Visual C++ Redistributable: [vc_redist.x86.exe](https://aka.ms/vs/16/release/vc_redist.x86.exe)
