@@ -42,6 +42,9 @@ If performance is too slow make sure to change the gpu in windows/driver control
 * `<install_location>/plugins/cef/LivelyCefSharp.exe`
 * `<install_location>/plugins/mpv/mpv.exe`
 
+### High Desktop Window Manager(DWM) Cpu usage?
+If you have multiple monitors, make sure they are all connected and using the same gpu.
+
 ### Pause algorithms
 ##### Foreground Process
 Checks foreground program to determine wallpaper playback behaviour.
