@@ -47,7 +47,8 @@ Checks foreground program to determine wallpaper playback behaviour.
 Checks all running programs to determine wallpaper playback behaviour.
 
 ##### Direct3D
-Checks if a full-screen (exclusive mode) Direct3D application is running.
+Checks if a full-screen (exclusive mode) Direct3D application is running,
+none of the additional performance settings will work in this mode.
 
 ###### Note 
 The data collected is stored in memory and never sent online.
