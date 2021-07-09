@@ -35,9 +35,12 @@ Navigate to Settings -> Performance -> Wallpaper Playback
 * When on Battery power -> Pause or Kill
 
 ### Laptops/systems with multiple gpu?
-Windows by default might use the igpu/weaker gpu instead of the main gpu.
+Windows by default may use the igpu/weaker gpu instead of the main gpu.
 
-Make sure to change this settings in windows/driver control panel (both livelywpf.exe & plugins/cef/LivelyCefSharp.exe)
+Make sure to change this settings in windows/driver control panel to main gpu:
+* livelywpf.exe
+* plugins/cef/LivelyCefSharp.exe
+* plugins/mpv/mpv.exe
 
 ### Pause algorithms
 ##### Foreground Process
@@ -47,8 +50,7 @@ Checks foreground program to determine wallpaper playback behaviour.
 Checks all running programs to determine wallpaper playback behaviour.
 
 ##### Direct3D
-Checks if a full-screen (exclusive mode) Direct3D application is running,
-none of the additional performance settings will work in this mode.
+Checks if a full-screen (exclusive mode) Direct3D application is running; none of the additional performance settings will work in this mode.
 
 ###### Note 
 The data collected is stored in memory and never sent online.
