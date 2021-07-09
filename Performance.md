@@ -39,10 +39,10 @@ Windows by default might use the igpu/weaker gpu instead of the main gpu; althou
 
 ### Pause algorithms
 ##### Foreground Process
-Checks foreground application to determine wallpaper playback behaviour.
+Checks foreground program to determine wallpaper playback behaviour.
 
 ##### All Process
-Checks all running process to determine wallpaper playback behaviour.
+Checks all running programs to determine wallpaper playback behaviour.
 
 ##### Direct3D
 Checks if a full-screen (exclusive mode) Direct3D application is running.
