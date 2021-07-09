@@ -38,9 +38,9 @@ Navigate to Settings -> Performance -> Wallpaper Playback
 Windows by default may use the igpu/weaker gpu instead of the main gpu.
 
 Make sure to change this settings in windows/driver control panel to main gpu:
-* livelywpf.exe
-* plugins/cef/LivelyCefSharp.exe
-* plugins/mpv/mpv.exe
+* <install_location>/livelywpf.exe
+* <install_location>/plugins/cef/LivelyCefSharp.exe
+* <install_location>/plugins/mpv/mpv.exe
 
 ### Pause algorithms
 ##### Foreground Process
