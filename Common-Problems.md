@@ -13,7 +13,7 @@ Do you have any fps overlay software like Rivatuner statistics server(RTSS) from
 If yes then add exception to lively and reduce its detection level to low, else create a new bug report.
 
 #### Windows protected your pc (Smart screen warning)?
-Click **More info** => **run anyway**
+Click **More info** -> **run anyway**
 
 #### .Net Core required message?
 Install [.NET Core 3.1 x86 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/thank-you/runtime-desktop-3.1.16-windows-x86-installer)
