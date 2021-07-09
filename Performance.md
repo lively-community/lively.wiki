@@ -48,7 +48,7 @@ Checks all running process to determine wallpaper playback behaviour.
 Checks if a full-screen (exclusive mode) Direct3D application is running.
 
 ###### Note 
-The process data collected is never sent online or stored locally.
+The process data collected is never sent online or stored on disk.
 
 ### Disclaimer
 Currently [Application](https://github.com/rocksdanister/lively/wiki/Application-Wallpaper) type wallpaper pausing is not implemented due to bugs.
