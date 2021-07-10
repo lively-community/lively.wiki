@@ -1,7 +1,7 @@
 ### What kind of system do I need to run lively?
 Lively application and wallpapers are two separate things.
 
-Lively comes with a video player and web browser - the wallpapers are basically videos and websites!
+Lively comes with a video player and web browser - the wallpapers are basically videos and websites.
 
 So to answer the question - it all depends on the wallpaper you choose to run.
 
