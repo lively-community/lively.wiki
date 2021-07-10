@@ -59,4 +59,4 @@ Checks if a full-screen (exclusive mode) Direct3D application is running; none o
 The data collected is stored only in memory and never sent online.
 
 ### Disclaimer
-Currently [Application](https://github.com/rocksdanister/lively/wiki/Application-Wallpaper) type wallpaper pausing is not implemented due to bugs.
+Currently [Application](https://github.com/rocksdanister/lively/wiki/Application-Wallpaper) type wallpaper pausing is not implemented due to pending issues.
