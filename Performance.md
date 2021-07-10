@@ -43,7 +43,7 @@ If performance is too slow make sure to change the gpu in windows/driver control
 * `<install_location>/plugins/mpv/mpv.exe`
 
 ### Desktop Window Manager(DWM) high cpu usage?
-If you have multiple monitors, make sure they are all connected and using the same gpu.
+If you have multiple monitors, make sure they are all connected to the same gpu.
 
 ### Pause algorithms
 ##### Foreground Process
