@@ -9,3 +9,5 @@ Alternatively mpv player can be used to play gifs, which automatically uses **In
 
 ## Note
 Lively also supports regular picture files (jpeg, png ...) so that you can manage all your wallpapers in one place!
+
+The Gif Player settings also affects picture files.
