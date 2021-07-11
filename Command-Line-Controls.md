@@ -136,6 +136,8 @@ Set the [Lively Properties](https://github.com/rocksdanister/lively/wiki/Web-Gui
 
 Make sure to enclose the **arg** inside double quotes so that spaces in text are correctly parsed.
 
+To get the `keyValue` navigate to the wallpaper project folder and check `LivelyProperties.json` file.
+
 ###### Examples:
 
 To change the color control:
@@ -181,7 +183,7 @@ Reset properties: `setprop --monitor 1 --property "lively_default_settings_reloa
 
 Button press: `setprop --monitor 1 --property "button_name=true"`
 
-The default Lively property of media files can be [referred](https://github.com/rocksdanister/lively/wiki/Video-Guide) here.
+The default Livelyproperty of media files can be [referred](https://github.com/rocksdanister/lively/wiki/Video-Guide) here.
 
 ## AutoHotkey
 The following [AutoHotkey](https://www.autohotkey.com/) scripts execute when `Win + Z` key is pressed.
