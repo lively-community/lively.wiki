@@ -35,10 +35,10 @@ Navigate to Settings -> Performance -> Wallpaper Playback
 * When on Battery power -> Pause or Kill
 
 ### Pause algorithms
-Lively implements several logic for pausing wallpaper, current default is Foreground Process.
+Lively implements several logic for pausing wallpaper:
 
 ##### Foreground Process
-Checks foreground program to determine wallpaper playback behaviour.
+Current default, checks foreground program to determine wallpaper playback behaviour. 
 
 ##### All Process
 Checks all running programs to determine wallpaper playback behaviour.
