@@ -35,7 +35,7 @@ Navigate to Settings -> Performance -> Wallpaper Playback
 * When on Battery power -> Pause or Kill
 
 ### Pause algorithms
-Lively implements several logic for pausing wallpaper, can be changed by
+Lively implements several logic for pausing wallpaper, can be changed by:
 
 `Settings -> Performance -> Wallpaper Playback -> Pause Algorithm`
 
