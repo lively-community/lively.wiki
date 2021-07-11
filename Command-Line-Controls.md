@@ -88,13 +88,13 @@ Show currently running wallpaper as screen saver.
 If the file is not found in Lively's library then it is automatically imported (media files only.)
 
 ###### Example:
-```setwp --file "C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\xyz"```
-
 Set wallpaper project to primary screen.
 
-```setwp --file "D:\media\video.mp4" ---monitor 1```
+```setwp --file "C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\xyz"```
 
-Set/import file as wallpaper to screen 1.
+Import and set file as wallpaper to screen 1.
+
+```setwp --file "D:\media\video.mp4" ---monitor 1```
 
 ### Close Wallpaper(s)
 Closes the running wallpaper on the given screen, if `screen-id`  is -1 then all wallpapers are closed.
