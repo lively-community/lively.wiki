@@ -101,7 +101,7 @@ Closes the running wallpaper on the given screen.
 
 ```closewp --monitor <screen-id>```
 
-**screen-id:** The screen number as seen in Lively control panel, if -1 all wallpapers are closed.
+**screen-id:** The screen number as seen in Lively control panel, if -1 then all wallpapers are closed.
 
 ### Seek Wallpaper
 Sets wallpaper playback position.
