@@ -97,11 +97,11 @@ Import and set file as wallpaper to screen 1.
 ```setwp --file "D:\media\video.mp4" ---monitor 1```
 
 ### Close Wallpaper(s)
-Closes the running wallpaper on the given screen, if `screen-id`  is -1 then all wallpapers are closed.
+Closes the running wallpaper on the given screen.
 
 ```closewp --monitor <screen-id>```
 
-**screen-id:** The screen number as seen in Lively control panel.
+**screen-id:** The screen number as seen in Lively control panel, if -1 all wallpapers are closed.
 
 ### Seek Wallpaper
 Sets wallpaper playback position.
