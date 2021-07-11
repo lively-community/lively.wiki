@@ -120,11 +120,7 @@ Sets wallpaper playback position.
   Example: `seekwp --value +10`
 
 ###### Special cases:
-Full support for media files only.
-
 For webpages only value of 0 have effect which reloads the page.
-
-Require Lively v1.2.6 or above.
 
 ### Customize Wallpaper
 Set the [Lively Properties](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction) of the wallpaper.
