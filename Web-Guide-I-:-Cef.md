@@ -33,8 +33,8 @@ Can be turned on by:
 
 `Lively settings -> Wallpaper -> Web Browser -> Engine -> MS Edge`
 
-If not working, install WebView2 runtime on host system (Evergreen Standalone Installer x86 or x64):
+Require installation WebView2 runtime on host system (Evergreen Standalone Installer x86 or x64):
 
 https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section
 
-Other application that require WebView2 will also make use of this.
+Other application that require WebView2 will also make use of this and windows update will keep it up-to-date.
