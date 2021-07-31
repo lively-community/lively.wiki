@@ -1,4 +1,8 @@
-### Creating a simple webm video playing webpage
+CefSharp browser plugin does not support x264 codec due to licensing, when trying to play it will be a blank white screen.
+
+WebView Edge plugin supports x264 codec.
+
+### Creating a simple webm video playing webpage for Cefsharp
 1. Make sure installed version of Lively is **v0.9.6** or above.
 2. Video files need to be in **.webm** format with **VP8** or higher codec, this is a licensing limitation.
 3. Create a new text file, open in notepad and paste the following code:
