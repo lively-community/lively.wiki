@@ -1,4 +1,3 @@
-## Introduction
 <img src="https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/resources/screen_saver.gif" width="450" height="250"/>
 
 Lively can set currently running wallpapers as fullscreen [Screensaver.](https://en.wikipedia.org/wiki/Screensaver)
