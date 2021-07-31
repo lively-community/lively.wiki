@@ -1,4 +1,3 @@
-## Video Wallpaper
 <img src="https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/resources/wallpaper_video.gif" width="450" height="250"/>
 
 Lively can play any video files as system wallpaper.
