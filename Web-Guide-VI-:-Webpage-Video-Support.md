@@ -1,4 +1,4 @@
-CefSharp browser plugin does not support x264 codec due to licensing, when trying to play it will be a blank white screen.
+CefSharp browser plugin does not support x264 codec due to licensing; when trying to play it will be a blank white screen.
 
 [Edge Webview2](https://github.com/rocksdanister/lively/wiki/Web-Guide-I-:-Cef#webview2-microsoft-edge) plugin supports x264 codec.
 
