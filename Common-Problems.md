@@ -10,7 +10,12 @@ Share the file(s) along with more information by creating a [new Issue](https://
 #### Lively keeps crashing on start?
 Do you have any fps overlay software like Rivatuner statistics server(RTSS) from msi afterburner or equivalent on system? 
 
-If yes then add exception to lively and reduce its detection level to low, else create a new bug report.
+If yes then add reduce the detection in RTSS to low; if that does not help add exceptions to the following programs:
+
+- `<install_location>/livelywpf.exe`
+- `<install_location>/plugins/cef/LivelyCefSharp.exe`
+- `<install_location>/plugins/mpv/mpv.exe`
+
 
 #### Windows protected your pc (Smart screen warning)?
 Click **More info** -> **run anyway**
