@@ -8,6 +8,8 @@ Require **Windows version 1903** or above and installation of .net runtime and o
 ## Windows Store
 If Github release is giving you problems/you are unable to install .net runtime on host system, this is an alternative.
 
+Due to bug [issue (540)](https://github.com/rocksdanister/lively/issues/540) store version of Lively is several months old and lacks many improvements like displayport hotplug fix, metadata fetch for streams etc..
+
 #### Pros:
 1. Updated through Windows store.
 2. Works on version of Windows 10 older than 1903.
