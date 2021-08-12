@@ -18,8 +18,6 @@ https://www.codeproject.com/Articles/856020/Draw-Behind-Desktop-Icons-in-Windows
 ### Project Structure
 Lively is a WPF(Windows Presentation Foundation) application hosting native UWP(Universal Windows Platform) controls using XAML Island.
 
-Some of the main UWP controls are under UserControls folder.
-
 Further read:
 
 https://docs.microsoft.com/en-us/windows/apps/desktop/modernize/host-custom-control-with-xaml-islands
