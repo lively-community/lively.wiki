@@ -40,7 +40,7 @@ Lively implements several logic for pausing wallpaper, can be changed by:
 `Settings -> Performance -> Wallpaper Playback -> Pause Algorithm`
 
 ##### Foreground Process
-Current default, checks foreground program to determine wallpaper playback behaviour. 
+Current default, checks foreground program to determine wallpaper playback behavior. 
 
 ##### All Process
 Checks all running programs to determine wallpaper playback behavior (work in progress.)
