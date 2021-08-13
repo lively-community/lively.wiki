@@ -43,7 +43,7 @@ Lively implements several logic for pausing wallpaper, can be changed by:
 Current default, checks foreground program to determine wallpaper playback behaviour. 
 
 ##### All Process
-Checks all running programs to determine wallpaper playback behaviour.
+(not implemented yet) Checks all running programs to determine wallpaper playback behaviour.
 
 ##### Direct3D
 Checks if a full-screen (exclusive mode) Direct3D application is running; none of the additional performance settings have any effect in this mode.
