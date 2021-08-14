@@ -24,6 +24,3 @@ Due to bug [issue (540)](https://github.com/rocksdanister/lively/issues/540) sto
 7. Slightly higher memory usage.
 
 **Download:** https://www.microsoft.com/store/apps/9NTM2QC6QWS7
-
-## Note
-Wallpaper compatibility is maintained, all the _supported wallpapers_ work the same regardless of Lively version.
