@@ -8,7 +8,7 @@ Lively is developed using Visual Studio Community 2019 and require:
 
 The libraries used are from nuget package manager, just restore them within visual studio.
 
-Lively is a 32bit application and build is tested for only x86, so set CPU to x86 from Any CPU.
+Lively is a 32bit application and build is tested for only x86; set CPU to x86 from Any CPU.
 
 ### Introduction
 How is Lively drawing behind desktop icons?
