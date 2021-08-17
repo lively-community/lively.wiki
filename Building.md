@@ -27,13 +27,17 @@ Both the videoplayer (mpv player) and web browser (CefSharp) are separate progra
 2. Portability- keeping the wallpaper player and main UI separate removes lively UI and Wallpaper framework dependency.
 3. Efficiency - in the future Lively UI and Core can be made separate programs.
 
-Currently the web browser is hosted in a separate repository:
+Web browser (CefSharp):
 
 https://github.com/rocksdanister/lively-cef
 
+Video player (Mpv):
+
+https://mpv.io/installation/
+
 Lively's own wallpaper plugin programs are coded to close themselves in the event Lively main program shutdown unexpectedly.
 
-For external program .exe (Unity, godot..) wallpapers or plugins that don't shutdown themselves in the event Lively closes unexpectedly - `livelySubProcess` is the optional watchdog program that terminates them and refreshes desktop.
+For external program .exe (mpv player, Unity..) wallpapers or plugins that don't shutdown themselves in the event Lively closes unexpectedly - `livelySubProcess` is the optional watchdog program that terminates them and refreshes desktop.
 
 ### Wallpaper Plugin
 New wallpaper player/plugin can be added by implementing the `IWallpaper` interface:
