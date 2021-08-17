@@ -49,7 +49,7 @@ Checks all running programs to determine wallpaper playback behavior (work in pr
 Checks if a full-screen (exclusive mode) Direct3D application is running; none of the additional performance settings have any effect in this mode.
 
 ###### Note 
-The data collected is stored only in memory and never sent online.
+The data collected is stored only in-memory and never shared anywhere.
 
 ### Laptops/systems with multiple gpu?
 Windows by default may use the igpu/weaker gpu instead of the main gpu.
