@@ -14,7 +14,7 @@ Default installation of lively does not require administrator rights (recommende
 
 [.NET Core 3.1 x86 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/3.1) and [Visual C++ Redistributable](https://aka.ms/vs/16/release/vc_redist.x86.exe) are required to be installed 
 
-(Lively setup comes with it, just follow the instructions during installation.)
+(Lively installer handles this, just follow the setup guide.)
 
 Wallpapers and lively settings are stored in Local Appdata:
 
