@@ -6,7 +6,7 @@ Lively can play any animated gifs as system wallpaper.
 Lively uses native windows 10 image control for gif playback and performance impact is very minimal.
 
 ### Integer scaler
-Alternatively mpv player can be used to play gifs, which is configured to use **Integer scaling** when gif is detected for additional sharpness.
+Alternatively mpv player can be used to play gifs, which automatically uses **Integer scaling** when gif is detected for additional sharpness.
 
 #### Note
 Lively also supports regular picture files (jpeg, png ...) so that you can manage all your wallpapers in one place!
