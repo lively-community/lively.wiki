@@ -1,7 +1,7 @@
 ## Chromium Embedded Framework
 Lively bundles lightweight chromium rendering engine.
 
-Everything that works on regular browser will work the same, including some added features such as retrieving system information.
+Everything that works on regular browser will work the same in addition some added features such as retrieving system information is available.
 
 ### Why bundle a full web browser, why not use already installed browser on the system?
 Namely two reasons:
