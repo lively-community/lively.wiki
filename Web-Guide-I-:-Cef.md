@@ -1,5 +1,5 @@
 ## Chromium Embedded Framework
-Lively bundles lightweight chromium rendering engine CEF. 
+Lively bundles lightweight chromium rendering engine.
 
 Everything that works on regular browser will work the same, including some added features such as retrieving system information.
 
