@@ -70,3 +70,13 @@ function livelyCurrentTrack(data)
    console.log(obj.Title + " " + obj.Artist);
 }
 ```
+
+### --area-weather
+**(THIS FEATURE IS NOT READY)** Gets the current weather of the region.
+
+```js
+function livelyCurrentWeather(data)
+{
+...
+}
+```
