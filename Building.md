@@ -39,13 +39,3 @@ Lively's own wallpaper plugin programs are coded to close themselves in the even
 
 For external program .exe (mpv player, Unity..) wallpapers or plugins that don't shutdown themselves in the event Lively closes unexpectedly - `livelySubProcess` is the optional watchdog program that terminates them and refreshes desktop.
 
-### Wallpaper Plugin
-New wallpaper player/plugin can be added by implementing the `IWallpaper` interface:
-
-https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/src/livelywpf/livelywpf/Core/Interface/Wallpaper.cs
-
-1. Make a new class implementing IWallpaper interface in [Wallpapers](https://github.com/rocksdanister/lively/tree/dev-v1.0-fluent-netcore/src/livelywpf/livelywpf/Core/Wallpapers) folder.
-2. Add new WallpaperType enum category (if required) in the [Enums.cs](https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/src/livelywpf/livelywpf/Enums.cs) file.
-3. Implement new plugin selection in [SetpDesktop.cs](https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/src/livelywpf/livelywpf/Core/SetupDesktop.cs) - SetWallpaper() function.
-4. (Optional) Implement wallpaper preview code in [WallpaperPreviewWindow.xaml.cs](https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/src/livelywpf/livelywpf/Views/Dialogues/WallpaperPreviewWindow.xaml.cs) (if its a new wallpaper category.)
-5. (Optional) If the new plugin require user input you need to setup lively to forward it in [RawInputDX.xaml.cs](https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/src/livelywpf/livelywpf/Core/InputForwarding/RawInputDX.xaml.cs)
