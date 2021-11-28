@@ -15,10 +15,10 @@ If Github release is giving you problems/you are unable to install .net runtime 
 #### Cons:
 1. Lacks modern UI features such as smooth scroll, animated tile preview etc.
 2. No native image viewer for picture/gif wallpaper, can't handle higher resolution files.
-3. No preview gif generation during wallpaper import.
-4. No application wallpaper (unity, godot..) support.
-5. Wallpaper save directory cannot be changed.
-6. Slower updates compared to Github release.
+3. No application wallpaper (unity, godot..) support.
+4. Wallpaper save directory cannot be changed.
+5. Slower updates compared to Github release.
+6. No desktop picture wallpaper of Live wallpaper support.
 7. Slightly higher memory usage.
 
 **Download:** https://www.microsoft.com/store/apps/9NTM2QC6QWS7
