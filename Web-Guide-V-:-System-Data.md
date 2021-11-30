@@ -78,6 +78,7 @@ function livelyCurrentTrack(data)
 function livelyCurrentWeather(data)
 {
    var obj = JSON.parse(data);
-   console.log(obj.Temp + " " + obj.FeelsLike + " " + obj.Humidity);
+   console.log(obj.Units); // metric
+   console.log(obj.Current.Temp + " " + obj.Current.TempMin + " " + obj.Current.TempMax + obj.Current.FeelsLike + " " + obj.Current.Humidity + " " + obj.Current.Description);
 }
 ```
