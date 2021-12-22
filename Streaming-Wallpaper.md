@@ -8,7 +8,6 @@ mpv player and youtube-dl are used to play video streams.
 
 ## Not working?
 1. Update the youtube-dl binary.
-2. youtube-dl requires Microsoft Visual C++ 2010 to run, try installing it.
 
 #### Updating youtube-dl
 1. Download the latest version of [youtube-dl](https://github.com/ytdl-org/youtube-dl/releases) software.
