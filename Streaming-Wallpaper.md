@@ -27,4 +27,4 @@ mpv player and youtube-dl are used to play video streams.
 7. To adjust video quality, Lively Settings -> Wallpaper > Stream -> Video Quality.
 
 ## Note
-Currently video is streamed, its mainly intended for live streams.
+This is mainly intended for live streams and will consume internet data.
