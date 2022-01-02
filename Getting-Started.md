@@ -24,11 +24,10 @@ _(Wallpaper install location can be changed in Lively settings.)_
 
 When uninstalling user will be prompted whether to delete this folder.
 
-### Windows settings
+### Windows settings (optional)
 1. Press the Win + R keys to open Run, type SystemPropertiesPerformance.exe into Run, click on "OK" to open Performance Options.
 2. Enable/Check "Animate controls and elements inside windows" (If already checked, then uncheck and check.) & Apply.
 3. Click "Apply" then press "OK" to close the window.
 
 ### High Contrast Mode
-High contrast mode in windows disables certain visual features, Lively will not be able to play wallpaper behind desktop icons if this windows feature is enabled.
-
+High contrast mode in windows disables certain visual features, all features of Lively may not function properly in this mode.
