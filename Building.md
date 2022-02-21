@@ -2,30 +2,28 @@
 Lively is developed using Visual Studio Community 2019 and require:
 1. .Net Core cross-platform development
 2. .NET Desktop Development
-3. Universal Windows Platform Development
-4. .Net Core 3.1 SDK
+3. [WinUI 3 (Unpackaged)](https://docs.microsoft.com/en-us/windows/apps/winui/winui3/create-your-first-winui3-app?pivots=winui3-unpackaged-csharp)
+4. .Net 3.1 and .Net 5 SDK
 5. Windows 10 1903 SDK
-
-The libraries used are from nuget package manager, just restore them within visual studio.
 
 Lively is a 32bit application and build is tested for only x86, set CPU architecture to x86 from Any CPU.
 
-### Introduction
-How is Lively drawing behind desktop icons?
-
-https://www.codeproject.com/Articles/856020/Draw-Behind-Desktop-Icons-in-Windows-plus
-
 ### Project Structure
-Lively is a WPF(Windows Presentation Foundation) application hosting native UWP(Universal Windows Platform) controls using XAML Island.
+Lively is split into separate application and communicate over grpc protocol.
 
-Further read:
+The Core (Lively project) is a wpf project and has no dependency on the main UI project.
 
-https://docs.microsoft.com/en-us/windows/apps/desktop/modernize/host-custom-control-with-xaml-islands
+Plugins are structured in the Core folder as follows:
+* ../Plugins/UI
+* ../Plugins/Wv2
+* ../Plugins/Cef
+* ../Plugins/Wmf
+* ../Plugins/Mpv
+* ../Plugins/Watchdog
 
-Default video player (mpv) and web browser (CefSharp) are separate programs, this is done for several reasons:
-1. Stability - if the player program encounter a problem this does not cause lively or remaining wallpapers to crash.
-2. Portability- keeping the wallpaper player and main UI separate removes lively UI and Wallpaper framework dependency.
-3. Efficiency - in the future Lively UI and Core can be made separate programs.
+Lively's own wallpaper plugin programs are designed to close themselves in the event of unexpected shutdown - for the rest Watchdog is required.
+
+### Related projects
 
 Web browser (CefSharp):
 
@@ -34,8 +32,3 @@ https://github.com/rocksdanister/lively-cef
 Video player (mpv):
 
 https://mpv.io/installation/
-
-Lively's own wallpaper plugin programs are coded to close themselves in the event Lively main program shutdown unexpectedly.
-
-For external program .exe (mpv player, Unity..) wallpapers or plugins that don't shutdown themselves in the event Lively closes unexpectedly - `livelySubProcess` is the optional watchdog program that terminates them and refreshes desktop.
-
