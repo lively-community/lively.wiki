@@ -4,7 +4,7 @@ Lively is developed using Visual Studio Community 2019 and require:
 2. .NET Desktop Development
 3. [WinUI 3 (Unpackaged)](https://docs.microsoft.com/en-us/windows/apps/winui/winui3/create-your-first-winui3-app?pivots=winui3-unpackaged-csharp)
 4. .Net 3.1 and .Net 5 SDK
-5. Windows 10 1903 SDK
+5. Windows 10 xxx SDK (TBD ??)
 
 Lively is a 32bit application and build is tested for only x86, set CPU architecture to x86 from Any CPU.
 
