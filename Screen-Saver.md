@@ -10,12 +10,7 @@ Think of Lively as a powerful screen saver manager with modern features like mul
 
 Lively screensavers can be setup in several ways, follow any one of the following methods.
 
-#### 1. Lively Settings
-From v1.6 onwards screensaver can be enabled directly from Lively settings.
-
-Get started by navigating to `Lively Settings -> System` menu.
-
-#### 2. Windows Screensaver file
+#### 1. Windows Screensaver file
 1. Download the screensaver file from latest [release.](https://github.com/rocksdanister/lively/releases)
 2. Extract the zip, rightclick the `.scr` file -> Install.
 3. Select `Lively` screensaver in [Windows settings.](https://www.windowscentral.com/how-enable-screen-savers-windows-10)
@@ -24,7 +19,7 @@ Get started by navigating to `Lively Settings -> System` menu.
 **Note:** 
 The screensaver utility requires [.NET Core 3.1 x86 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/3.1) to be installed.
 
-#### 3. Command Line / Shortcut
+#### 2. Command Line / Shortcut
 You can also start the screensaver using command line control/autohotkey shortcut.
 
 **Instructions:**
