@@ -1,5 +1,3 @@
-<img src="https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/resources/wallpaper_yt.gif" width="450" height="250"/>
-
 Lively can play video streams as wallpaper, simply drag'n'drop the link into the library.
 
 Video quality can be configured in settings.
