@@ -16,9 +16,6 @@ Lively screensavers can be setup in several ways, follow any one of the followin
 3. Select `Lively` screensaver in [Windows settings.](https://www.windowscentral.com/how-enable-screen-savers-windows-10)
 4. Configure it - set the time out and enjoy!
 
-**Note:** 
-The screensaver utility requires [.NET Core 3.1 x86 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/3.1) to be installed.
-
 #### 2. Command Line / Shortcut
 You can also start the screensaver using command line control/autohotkey shortcut.
 
