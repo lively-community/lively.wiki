@@ -13,7 +13,7 @@ For OLED, Plasma or CRT displays which are susceptibe to burn-in it is advised t
 
 The main purpose of Lively's screensavers is to add another layer of customization to your pc, use screensavers as burn-in protection at your own risk!
 
-## Setup
+## Setup instructions
 
 Lively screensavers can be setup in several ways, follow any one of the following methods.
 
