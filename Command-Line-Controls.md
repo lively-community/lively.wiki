@@ -39,6 +39,8 @@ with PATH variable and command utility:
 
 There will be a 1sec delay for script execution if you directly send message to Lively executable instead of the [command utility.](https://github.com/rocksdanister/lively/releases)
 
+(Lively v2.0 and above download from [here](https://github.com/rocksdanister/lively-beta/releases/tag/v1.9.5.0))
+
 ## Commands
 
 ### Open Application
