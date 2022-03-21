@@ -7,6 +7,6 @@ Lively can play animated gifs as system wallpaper.
 When gif is detected **Integer scaling** is used for improved sharpness.
 
 #### Note
-Regular picture files (jpeg, png ...) so that you can manage all your wallpapers in one place!
+Regular picture files (jpeg, png ...) are also supported so that you can manage all your wallpapers in one place!
 
 The `Gif Player` settings is tied to picture player.
