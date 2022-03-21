@@ -3,7 +3,7 @@
 
 Lively can play animated gifs as system wallpaper.
 
-### Integer scaler
+### Sharpness
 When gif is detected **Integer scaling** is used for improved sharpness.
 
 #### Note
