@@ -20,7 +20,7 @@ Lively screensavers can be setup in several ways, follow any one of the followin
 #### 1. Windows Screensaver file
 1. Download the screensaver file:
 
-Lively Microsoft store v2.0 and above from [here](https://github.com/rocksdanister/lively-beta/releases/download/v1.9.5.0/Screensaver.zip)
+Lively Microsoft store v2.0 and above from [here](https://github.com/rocksdanister/lively-beta/releases/download/v1.9.5.0/lively_screen_saver.zip)
 
 Lively installer v1.7.4.2 from [here](https://github.com/rocksdanister/lively/releases/download/v1.7.4.2/lively_screen_saver.zip)
 
