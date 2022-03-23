@@ -18,8 +18,12 @@ The main purpose of Lively's screensavers is to add another layer of customizati
 Lively screensavers can be setup in several ways, follow any one of the following methods.
 
 #### 1. Windows Screensaver file
-1. Download the screensaver file from latest [release.](https://github.com/rocksdanister/lively/releases)
-(Lively v2.0 and above download from [here](https://github.com/rocksdanister/lively-beta/releases/tag/v1.9.5.0))
+1. Download the screensaver file:
+
+Lively installer v1.7.4.2 from [here](https://github.com/rocksdanister/lively/releases/download/v1.7.4.2/lively_screen_saver.zip)
+
+Lively Microsoft store v2.0 and above from [here](https://github.com/rocksdanister/lively-beta/releases/download/v1.9.5.0/Screensaver.zip)
+
 2. Extract the zip, rightclick the `.scr` file -> Install.
 3. Select `Lively` screensaver in [Windows settings.](https://www.windowscentral.com/how-enable-screen-savers-windows-10)
 4. Configure it - set the time out and enjoy!
