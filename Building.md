@@ -9,9 +9,11 @@ Lively is developed using Visual Studio Community 2022 and require:
 Lively is a 32bit application and build is tested for only x86, set CPU architecture to x86 from Any CPU.
 
 ### Project Structure
-Lively is split into separate application and communicate over grpc protocol.
+Lively is split into separate application and communicate over grpc ipc protocol using namedpipes.
 
 The Core (Lively project) is a wpf project and has no dependency on the main UI project.
+
+The wallpaper player plugins are also separate projects and has no dependency.
 
 Plugins are structured in the Core folder as follows:
 * ../Plugins/UI
