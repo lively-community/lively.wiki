@@ -13,7 +13,7 @@ Lively is split into separate application and communicate over grpc ipc protocol
 
 The Core (Lively project) is a wpf project and has no dependency on the main UI project.
 
-The wallpaper player plugins are also separate projects and has no dependency.
+The wallpaper player plugins are also separate projects and has no dependency on Core or UI project.
 
 Plugins are structured in the Core folder as follows:
 * ../Plugins/UI
