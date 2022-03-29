@@ -21,6 +21,8 @@ Plugins are structured in the Core folder as follows:
 * ../Plugins/Mpv
 * ../Plugins/Watchdog
 
+Create a `Plugins` folder inside the Core project and copy the required plugin builds there - the core project will copy it to output during build.
+
 Lively's own wallpaper plugin programs are designed to close themselves in the event of unexpected shutdown - for the rest Watchdog is required.
 
 ### Related projects
