@@ -1,5 +1,5 @@
 ### Requirements
-Lively is developed using Visual Studio Community 2019 and require:
+Lively is developed using Visual Studio Community 2022 and require:
 1. .Net Core cross-platform development
 2. .NET Desktop Development
 3. [WinUI 3 (Unpackaged)](https://docs.microsoft.com/en-us/windows/apps/winui/winui3/create-your-first-winui3-app?pivots=winui3-unpackaged-csharp)
