@@ -40,11 +40,11 @@ Lively's own wallpaper plugin programs are designed to close themselves in the e
 * `Lively.Screensaver` - [Screensaver](https://github.com/rocksdanister/lively/wiki/Screen-Saver) utility.
 * `Lively.Commandline` - [Commandline](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls) control utility.
 
-Lively and WinUI project use .net6 or latest.
+Lively and WinUI project use .NET 6 or latest.
 
-All class libraries use .net-standard2.0 for compatibility.
+All class libraries use .NET Standard 2.0 for compatibility.
 
-Plugins use .net-framework4.7.2 to reduce build size.
+Plugins use .NET Framework 4.7.2 to reduce build size.
 
 ### Related projects
 
