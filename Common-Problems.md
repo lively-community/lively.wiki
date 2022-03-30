@@ -7,15 +7,15 @@ or alternatively open logs folder in Lively's data folder:
  
 Share the file(s) along with more information by creating a [new Issue](https://github.com/rocksdanister/lively/issues) if its a problem or [discussion](https://github.com/rocksdanister/lively/discussions) if its a question.
 
-#### Lively keeps crashing on start?
+#### Lively keeps crashing on start/performance overlay visible?
 Do you have any fps overlay software like Rivatuner statistics server(RTSS) from msi afterburner or equivalent on system? 
 
 If yes then add reduce the detection in RTSS to low, if that does not work then add exceptions to the following programs:
 
-- `<install_location>/livelywpf.exe`
-- `<install_location>/plugins/cef/LivelyCefSharp.exe`
-- `<install_location>/plugins/mpv/mpv.exe`
-
+- `<install_location>/Lively.exe`
+- `<install_location>/plugins/Cef/Lively.PlayerCefSharp.exe`
+- `<install_location>/plugins/UI/Lively.UI.WinUI.exe`
+- `<install_location>/plugins/Mpv/mpv.exe`
 
 #### Windows protected your pc (Smart screen warning)?
 Click **More info** -> **run anyway**
