@@ -27,6 +27,26 @@ Create a `Plugins` folder inside the Core project and copy the required plugin (
 
 Lively's own wallpaper plugin programs are designed to close themselves in the event of unexpected shutdown - for the rest Watchdog is required.
 
+### Projects summary
+* Lively - core that handles all the system tasks.
+* Lively.Models - data models.
+* Lively.UI.WinUI - primary UI front-end.
+* Lively.UI.Wpf - alternative UI front-end.
+* Lively.Grpc.Common - Grpc classes and proto files.
+* Lively.Grpc.Client - client library used to interact with the core.
+* Lively.ConsoleDemo - sample console project using `Lively.Grpc.Client` library.
+* Lively.Watchdog - Program that monitors and cleans up resources in the event Lively core crashes unexpectedly.
+* Lively.Screensaver - Screensaver utility.
+* Lively.Commandline - Commandline control utility.
+* Lively.Common - Commonly used helper functions and constants.
+
+#### Note
+Lively and WinUI project use .net6 or latest.
+
+All class libraries use .net-standard2.0 for compatibility.
+
+Plugins use .net-framework4.7.2 to reduce build size.
+
 ### Related projects
 
 Web browser (CefSharp):
