@@ -37,8 +37,8 @@ Lively's own wallpaper plugin programs are designed to close themselves in the e
 * `Lively.Grpc.Client` - Client library used to interact with the core.
 * `Lively.ConsoleDemo` - Sample console test project using `Lively.Grpc.Client` library.
 * `Lively.Watchdog` - Program that monitors and cleans up resources in the event Lively core crashes unexpectedly.
-* `Lively.Screensaver` - Screensaver utility.
-* `Lively.Commandline` - Commandline control utility.
+* `Lively.Screensaver` - [Screensaver](https://github.com/rocksdanister/lively/wiki/Screen-Saver) utility.
+* `Lively.Commandline` - [Commandline](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls) control utility.
 
 Lively and WinUI project use .net6 or latest.
 
