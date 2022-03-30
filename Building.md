@@ -27,7 +27,7 @@ Create a `Plugins` folder inside the Core project and copy the required plugin (
 
 Lively's own wallpaper plugin programs are designed to close themselves in the event of unexpected shutdown - for the rest Watchdog is required.
 
-#### Project summary
+#### Summary
 * `Lively` - Core that handles all the system tasks.
 * `Lively.Models` - Data models shared between projects.
 * `Lively.Common` - Helper functions and constants shared between projects.
