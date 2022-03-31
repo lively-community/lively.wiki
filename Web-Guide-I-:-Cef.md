@@ -31,6 +31,12 @@ Uses the native operating system Chromium Edge browser, currently **under develo
 
 Can be turned on by:
 
+Lively v2.0:
+
+Still under development:
+
+Lively v.1.7.4.2:
+
 `Lively settings -> Wallpaper -> Web Browser -> Engine -> MS Edge`
 
 Require installation WebView2 runtime on host system (Evergreen Standalone Installer x86 or x64):
