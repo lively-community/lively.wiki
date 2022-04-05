@@ -52,4 +52,4 @@ Implement [IWallpaper](https://github.com/rocksdanister/lively/blob/core-separat
 ### Related projects
 [Browser (CefSharp)](https://github.com/rocksdanister/lively-cef)
 
-[Mpv video player](https://mpv.io/installation/)
+[Video player (Mpv)](https://mpv.io/installation/)
