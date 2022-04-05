@@ -6,7 +6,7 @@ Lively is developed using Visual Studio Community 2022 and require:
 4. .Net 6 SDK and .Net Framework 4.7.2
 5. Windows 10.0.18362 SDK
 
-Lively is a 32bit application and build is tested for only x86, set CPU architecture to x86 from Any CPU.
+Set CPU architecture to x86 from Any CPU.
 
 ### Project Structure
 Lively is split into separate application and communicate over grpc ipc protocol using namedpipes.
