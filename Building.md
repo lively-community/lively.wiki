@@ -50,10 +50,6 @@ Plugins use .NET Framework 4.7.2 to reduce build size.
 Implement [IWallpaper](https://github.com/rocksdanister/lively/blob/core-separation/src/Lively/Lively/Core/IWallpaper.cs) and add it to [Wallpaper Factory.](https://github.com/rocksdanister/lively/blob/core-separation/src/Lively/Lively/Factories/WallpaperFactory.cs)
 
 ### Related projects
-Web browser (CefSharp):
+[Browser (CefSharp)](https://github.com/rocksdanister/lively-cef)
 
-https://github.com/rocksdanister/lively-cef
-
-Video player (mpv):
-
-https://mpv.io/installation/
+[Mpv video player](https://mpv.io/installation/)
