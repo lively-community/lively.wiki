@@ -317,6 +317,8 @@ IfFalseAction=[!CommandMeasure "MeasureRunNight" "Run"]
 ```
 
 ## Arduino
+**This tutorial is not updated for Lively 2.0**
+
 Full project files can be downloaded from [here.](https://github.com/rocksdanister/lively-commandline-arduino)
 
 ### Rotary hue changer (video only)
