@@ -16,7 +16,7 @@ Requires Windows 10 1809 or above.
 **Download:** https://www.microsoft.com/store/apps/9NTM2QC6QWS7
 
 #### FAQ
-Q. Where is Lively 2.0 with the new UI and CORE redesign ?
+**Q.** Where is Lively 2.0 with the new UI and CORE redesign ?
 
 Lively 2.0 is currently available on Windows store; the installer version release was pulled due to pending issues.
 
