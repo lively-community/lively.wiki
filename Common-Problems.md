@@ -18,8 +18,9 @@ For Lively installer v1.0:
 * `<install_location>/plugins/mpv/mpv.exe`
 
 For Windows store Lively v2.0:
-* `Lively.UI.WinUI.exe`
-* `LivelyCefSharp.exe`
+* `<install_location>/Lively.UI.WinUI.exe`
+* `<install_location>/Build/Plugins/cef/LivelyCefSharp.exe`
+* `<install_location>/Build/Plugins/mpv/mpv.exe`
 
 #### Windows protected your pc (Smart screen warning)?
 Click **More info** -> **run anyway**
