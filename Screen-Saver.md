@@ -34,8 +34,3 @@ You can also start the screensaver using command line control/autohotkey shortcu
 **Instructions:**
 
 https://github.com/rocksdanister/lively/wiki/Command-Line-Controls
-
-## Note
-The screensaver will be installed in `C:\Windows\System32\Lively.scr`, some anti-virus software may falsely flag the file so make sure to add an exception.
-
-To remove delete the installed .scr file.
