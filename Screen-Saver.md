@@ -24,7 +24,7 @@ Lively Microsoft store v2.0 and above from [here](https://github.com/rocksdanist
 
 Lively installer v1.7.4.2 from [here](https://github.com/rocksdanister/lively/releases/download/v1.7.4.2/lively_screen_saver.zip)
 
-2. Extract the zip, copy the .scr file to `C:\Windows\system32` or location of your choice.
+2. Extract the zip, copy the .scr file to `C:\Windows\system32`
 3. Right-click the copied .scr file -> Install.
 4. Select `Lively` screensaver in [Windows settings.](https://www.windowscentral.com/how-enable-screen-savers-windows-10)
 5. Configure it - set the time out and enjoy!
