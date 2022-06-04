@@ -32,7 +32,6 @@ Lively's own wallpaper plugin programs are designed to close themselves in the e
 * `Lively.Models` - Data models shared between projects.
 * `Lively.Common` - Helper functions and constants shared between projects.
 * `Lively.UI.WinUI` - Primary UI front-end.
-* `Lively.UI.Wpf` - Alternative UI front-end.
 * `Lively.Grpc.Common` - Grpc classes and proto files.
 * `Lively.Grpc.Client` - Client library used to interact with the core.
 * `Lively.ConsoleDemo` - Sample console test project using `Lively.Grpc.Client` library.
