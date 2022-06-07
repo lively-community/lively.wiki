@@ -18,11 +18,14 @@ Default installation of lively does not require administrator rights (recommende
 
 Wallpapers and lively settings are stored in Local Appdata:
 
-`C:\Users\<UserName>\AppData\Local\Lively Wallpaper` 
+`C:\Users\<UserName>\AppData\Local\Lively Wallpaper` (Installer version.)
+
+`%LocalAppData%\Packages\12030rocksdanister.LivelyWallpaper_97hta09mmv6hy\LocalCache\Local\Lively Wallpaper` (Windows store version.)
 
 _(Wallpaper install location can be changed in Lively settings.)_
 
 When uninstalling user will be prompted whether to delete this folder.
+(Windows store version will automatically remove this without any prompt.)
 
 ### Windows settings (optional)
 1. Press the Win + R keys to open Run, type SystemPropertiesPerformance.exe into Run, click on "OK" to open Performance Options.
