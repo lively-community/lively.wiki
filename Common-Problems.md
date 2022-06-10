@@ -26,7 +26,7 @@ For Windows store Lively v2.0:
 Click **More info** -> **run anyway**
 
 #### .Net Core required message?
-Install [.NET Core 3.1 x86 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/3.1)
+Install [.NET Core 6 x86 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.5-windows-x86-installer)
 
 #### Video wallpapers (Example: Eternal Light) not working?
 If your Windows version is N/KN additional codec installation is required: https://www.codecguide.com/windows_media_codecs.htm
