@@ -37,3 +37,5 @@ Rick Carlson
 Anna Lewis
 
 Thorkan
+
+Cynthia Segura
