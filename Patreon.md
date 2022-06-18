@@ -41,3 +41,5 @@ Thorkan
 Cynthia Segura
 
 Nathan Moulin
+
+Hart Bauer
