@@ -9,7 +9,7 @@ Every gpu, including Intel HD graphics have dedicated hardware to decode video -
 
 Website wallpaper can be made less resource intensive depending on its design (refreshing less often, low fps, simple design..)
 
-**_Regardless of wallpaper type, lively will completetly pause the playback of the wallpaper when fullscreen apps or games run._**
+_Regardless of wallpaper type, lively will completetly pause the playback of the wallpaper when fullscreen apps or games run._
 
 Optionally lively can:
 1. Pause wallpaper based on running application.
