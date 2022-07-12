@@ -7,7 +7,7 @@ or alternatively open logs folder in Lively's data folder:
  
 Share the file(s) along with more information by creating a [new Issue](https://github.com/rocksdanister/lively/issues) if its a problem or [discussion](https://github.com/rocksdanister/lively/discussions) if its a question.
 
-#### .Net Core required message?
+#### When trying to open the program I get .Net Core required message?
 Install [.NET Core 6 x86 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.6-windows-x86-installer)
 
 #### Lively keeps crashing on start/performance overlay visible?
