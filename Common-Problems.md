@@ -7,26 +7,20 @@ or alternatively open logs folder in Lively's data folder:
  
 Share the file(s) along with more information by creating a [new Issue](https://github.com/rocksdanister/lively/issues) if its a problem or [discussion](https://github.com/rocksdanister/lively/discussions) if its a question.
 
+#### .Net Core required message?
+Install [.NET Core 6 x86 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.6-windows-x86-installer)
+
 #### Lively keeps crashing on start/performance overlay visible?
 Do you have any fps overlay software like Rivatuner statistics server(RTSS) from msi afterburner or equivalent on system? 
 
 If yes then add reduce the detection in RTSS to low, if that does not work then add exceptions to the following programs:
 
-For Lively installer v1.0:
-* `<install_location>/livelywpf.exe`
-* `<install_location>/plugins/cef/LivelyCefSharp.exe`
-* `<install_location>/plugins/mpv/mpv.exe`
-
-For Windows store Lively v2.0:
 * `<install_location>/Lively.UI.WinUI.exe`
 * `<install_location>/Build/Plugins/Cef/Lively.PlayerCefSharp.exe`
 * `<install_location>/Build/Plugins/Mpv/mpv.exe`
 
 #### Windows protected your pc (Smart screen warning)?
 Click **More info** -> **run anyway**
-
-#### .Net Core required message?
-Install [.NET Core 6 x86 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.6-windows-x86-installer)
 
 #### Video wallpapers (Example: Eternal Light) not working?
 If your Windows version is N/KN additional codec installation is required: https://www.codecguide.com/windows_media_codecs.htm
