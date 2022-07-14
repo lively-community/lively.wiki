@@ -15,9 +15,9 @@ Do you have any fps overlay software like Rivatuner statistics server(RTSS) from
 
 If yes then add reduce the detection in RTSS to low, if that does not work then add exceptions to the following programs:
 
-* `<install_location>/Lively.UI.WinUI.exe`
-* `<install_location>/Build/Plugins/Cef/Lively.PlayerCefSharp.exe`
-* `<install_location>/Build/Plugins/Mpv/mpv.exe`
+* `<install_location>/Plugins/UI/Lively.UI.WinUI.exe`
+* `<install_location>/Plugins/Cef/Lively.PlayerCefSharp.exe`
+* `<install_location>/Plugins/Mpv/mpv.exe`
 
 #### Windows protected your pc (Smart screen warning)?
 Click **More info** -> **run anyway**
