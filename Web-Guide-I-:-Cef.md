@@ -34,4 +34,5 @@ Follow the following steps to use WebView2 for rendering web wallpapers:
 2. Installation WebView2 runtime on host system (Evergreen Standalone Installer x86 or x64):
 https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section
 3. Enable `Lively settings -> Wallpaper -> Web Browser -> Engine -> WebView2`
+
 Other application that require WebView2 will also make use of this and windows update will keep it up-to-date.
