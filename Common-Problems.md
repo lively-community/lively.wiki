@@ -34,9 +34,9 @@ Make sure selected videoplayer is mpv.
 Windows by default may use the igpu/weaker gpu instead of the main gpu.
 
 If performance is too slow make sure to change the gpu in windows/driver control panel for the following programs:
-* `<install_location>/livelywpf.exe`
-* `<install_location>/plugins/cef/LivelyCefSharp.exe`
-* `<install_location>/plugins/mpv/mpv.exe`
+* `<install_location>/Plugins/UI/Lively.UI.WinUI.exe`
+* `<install_location>/Plugins/Cef/Lively.PlayerCefSharp.exe`
+* `<install_location>/Plugins/Mpv/mpv.exe`
 
 #### Desktop Window Manager(DWM) high cpu usage?
 If you have multiple monitors, make sure they are all connected and using the same gpu.
