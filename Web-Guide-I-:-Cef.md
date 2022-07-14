@@ -32,7 +32,7 @@ Uses the native operating system Chromium Edge browser, currently **under develo
 Follow the following steps to use WebView2 for rendering web wallpapers:
 1. Download the WebView2 plugin from [Release page.](https://github.com/rocksdanister/lively/releases)
 2. Extract and copy `Wv2` plugin folder to `<install_location>/Plugins/`
-3. Installation WebView2 runtime `Evergreen Standalone Installer x86` [(Click here to download.)](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section)
+3. Install WebView2 runtime `Evergreen Standalone Installer x86` [(Click here to download.)](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section)
 4. Enable `Lively settings -> Wallpaper -> Web Browser -> Engine -> WebView2`
 
 Other application that require WebView2 will also make use of this and windows update will keep it up-to-date.
