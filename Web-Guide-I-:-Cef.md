@@ -29,18 +29,9 @@ Lively has complete control over the browser instance and its actions.
 ## WebView2 (Microsoft Edge)
 Uses the native operating system Chromium Edge browser, currently **under development.**
 
-Can be turned on by:
-
-Lively v2.0:
-
-Still under development:
-
-Lively v.1.7.4.2:
-
-`Lively settings -> Wallpaper -> Web Browser -> Engine -> MS Edge`
-
-Require installation WebView2 runtime on host system (Evergreen Standalone Installer x86 or x64):
-
+Follow the following steps to use WebView2 for rendering web wallpapers:
+1. Download the WebView2 plugin from [release.](https://github.com/rocksdanister/lively/releases)
+2. Installation WebView2 runtime on host system (Evergreen Standalone Installer x86 or x64):
 https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section
-
+3. Enable `Lively settings -> Wallpaper -> Web Browser -> Engine -> WebView2`
 Other application that require WebView2 will also make use of this and windows update will keep it up-to-date.
