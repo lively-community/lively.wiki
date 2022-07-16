@@ -90,29 +90,3 @@ It is also possible to implement [Lively Properties](https://github.com/rocksdan
 Uses official vlc player build.
 
 Still under development.
-
-### libMPV
-Uses [mpv player](https://github.com/mpv-player/mpv) engine.
-
-libMPV (External) means the player is a separate program controlled by lively.
-
-Custom mpv configuration file can be used by creating the file in:
-
-`C:\Users\<UserName>\AppData\Local\Lively Wallpaper\mpv\mpv.conf`
-
-Also supports Lively Properties similar to mpv player.
-
-### libVLC
-Uses [vlc player](https://github.com/videolan/libvlcsharp) engine.
-
-libVLC (External) means the player is a separate program controlled by lively.
-
-Lively dose not include this player plugin by default, separate download is required:
-1. Download libVLCPlayer.zip from latest [release.](https://github.com/rocksdanister/lively/releases)
-2. Make new folder `<Lively install location>\plugins\libVLCPlayer` and extract the zip contents.
-3. Switch videoplayer to libVLC or libVLC(External) in Lively settings -> Wallpapers -> Video Player.
-
-### Microsoft Media Foundation (wmf)
-Use built in windows video player.
-
-Not recommended due to being limited features and not updated.
