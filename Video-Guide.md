@@ -89,4 +89,6 @@ It is also possible to implement [Lively Properties](https://github.com/rocksdan
 ### Vlc
 Uses official vlc player build.
 
-Still under development.
+[Setup instructions](https://youtu.be/8vgrsoBGoHI?t=88)
+
+(Still under development.)
