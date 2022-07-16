@@ -7,5 +7,5 @@ Before starting code work make a github issue and discuss it with the maintainer
 If you have UI/UX suggestions or mockups then create a [issue.](https://github.com/rocksdanister/lively/issues)
 
 #### Localization
-Help translate Lively to more languages, [learn more..](https://github.com/rocksdanister/lively-translations)
+Help translate Lively to more languages, [learn more..](https://crwd.in/lively-wallpaper)
 
