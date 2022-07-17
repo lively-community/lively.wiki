@@ -54,8 +54,6 @@ Adam El Kateb
 
 สัภยา ปิ่นวันนา
 
-Christian
-
 Jeffrey Dinowitz
 
 Dzony
