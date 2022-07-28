@@ -60,9 +60,8 @@ Example:
 ```
 [Download sample wallpapers](https://github.com/rocksdanister/system-stats-wallpaper)
 ### --system-nowplaying
-**(THIS FEATURE IS NOT READY)** Gets the currently playing audio track from Windows - works with youtube(chrome), spotify, foobar, media players... 
+**(THIS FEATURE IS NOT READY)** Gets the currently playing audio track from Windows - works with Browser, Spotify, Foobar, Media players etc..
 
-Any application that shows its track in Windows media control will work.
 Example:
 ```html
 <!DOCTYPE html>
