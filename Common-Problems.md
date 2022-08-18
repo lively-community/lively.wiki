@@ -15,7 +15,7 @@ Unless its a .zip file Lively only remembers the location of the wallpaper file;
 
 #### WallpaperPluginNotFoundException/Antivirus warning when selecting wallpaper?
 Some antivirus(AV) software's heuristics system may report some part of as virus due to its high sensitivity, this is a false-positive. 
-Every release of Lively is tested with Windows Security/Defender only from our side.
+Every release of Lively is tested only with Windows Security/Defender from our side.
 
 If possible try submitting the file for analysis to your AV software directly:
 
