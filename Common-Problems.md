@@ -14,7 +14,7 @@ Install [.NET Core 6 x86 Desktop Runtime](https://dotnet.microsoft.com/en-us/dow
 Unless its a `Lively .zip` file Lively only remembers the location of the wallpaper file; the original file may have been moved or deleted. Do not use temporary location such as Downloads folder to store the files.
 
 #### WallpaperPluginNotFoundException/Antivirus warning when selecting wallpaper?
-Some antivirus(AV) software's heuristics system may report some part of as virus due to its high sensitivity, this is a false-positive. 
+Some Anti-virus(AV) software's heuristics system may report some part of as virus due to its high sensitivity, this is a false-positive. 
 Lively is only tested with Microsoft Security/Windows Defender from our side.
 
 If possible try submitting the file for analysis to your AV software directly:
