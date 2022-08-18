@@ -11,7 +11,7 @@ Share the file(s) along with more information by creating a [new Issue](https://
 Install [.NET Core 6 x86 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.6-windows-x86-installer)
 
 #### WallpaperNotFoundException/File not found message when selecting wallpaper?
-Unless its a .zip file Lively only remembers the location of the wallpaper file, the original file may have been renamed or deleted. Do not use temporary location such as Downloads folder to store the files.
+Unless its a .zip file Lively only remembers the location of the wallpaper file; the original file may have been moved or deleted. Do not use temporary location such as Downloads folder to store the files.
 
 #### Lively keeps crashing on start/performance overlay visible?
 Do you have any fps overlay software like Rivatuner statistics server(RTSS) from msi afterburner or equivalent on system? 
