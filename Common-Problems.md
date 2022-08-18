@@ -13,6 +13,14 @@ Install [.NET Core 6 x86 Desktop Runtime](https://dotnet.microsoft.com/en-us/dow
 #### WallpaperNotFoundException/File not found message when selecting wallpaper?
 Unless its a .zip file Lively only remembers the location of the wallpaper file; the original file may have been moved or deleted. Do not use temporary location such as Downloads folder to store the files.
 
+#### WallpaperPluginNotFoundException/Antivirus warning when selecting wallpaper?
+Some antivirus(AV) software's heuristics system may report some part of as virus due to its high sensitivity, this is a false-positive. 
+Every release of Lively is tested with Windows Security/Defender only from our side.
+
+If possible try submitting the file for analysis to your AV software directly:
+
+https://www.autohotkey.com/boards/viewtopic.php?t=62266
+
 #### Lively keeps crashing on start/performance overlay visible?
 Do you have any fps overlay software like Rivatuner statistics server(RTSS) from msi afterburner or equivalent on system? 
 
@@ -51,9 +59,6 @@ Install latest Visual C++ Redistributable: [vc_redist.x86.exe](https://aka.ms/vs
 Yes its possible, follow these [steps.](https://github.com/rocksdanister/lively/issues/10#issuecomment-696098947)
 
 Starting in June 2019 Google blocks logins from CEF based browsers to Google Services, this includes Gmail, Drive, Docs etc..
-
-#### Antivirus warning/ Files missing?
-Some antivirus software's heuristics system will report lively as virus depending on its sensitivity, not a lot I can do here. 
 
 _If you still wish to proceed exclude lively folder & exe in the antivirus software settings._
  
