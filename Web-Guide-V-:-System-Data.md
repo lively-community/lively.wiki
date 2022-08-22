@@ -1,7 +1,7 @@
 ### System Data
 
 ### --audio 
-Lively can return a 128 length decimal number array with system audio data. Just write the function livelyAudioListener(audioArray) in javascript file, lively will call the function whenever audio data is available. The values will be between 0-1(not always, be sure to verify).
+Lively can return a 128 length decimal number array with system audio data. The values will typically will be between 0-1(not always, be sure to verify).
 
 Add `--audio` to Arguments of `LivelyInfo.json` and add the following js code:
 ```js
