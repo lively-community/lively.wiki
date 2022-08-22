@@ -5,7 +5,7 @@ Lively can return a 128 length decimal number array with system audio data.
 
 The values will typically be between 0-1(not always, make sure to verify).
 
-Add `--audio` to Arguments of `LivelyInfo.json` and add the following javascript event:
+Add `--audio` to Arguments of `LivelyInfo.json` and create the following javascript event:
 ```js
 function livelyAudioListener(audioArray)
 {
