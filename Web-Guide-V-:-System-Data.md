@@ -17,6 +17,7 @@ Gets system hardware information.
 
 Add `--system-information` argument string to LivelyInfo.json and then restart Lively to enable this feature.
 
+[Download sample wallpapers](https://github.com/rocksdanister/system-stats-wallpaper)
 ```js
 function livelySystemInformation(data)
 {
@@ -58,7 +59,7 @@ Example:
 </script>
 </html>
 ```
-[Download sample wallpapers](https://github.com/rocksdanister/system-stats-wallpaper)
+
 ### --system-nowplaying
 **(THIS FEATURE IS NOT READY)** Gets the currently playing audio track from Windows - works with Browser, Spotify, Foobar, Media players etc..
 
