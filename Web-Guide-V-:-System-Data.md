@@ -12,7 +12,7 @@ function livelyAudioListener(audioArray)
  //will be called when data is available (usually <= 32ms)
 }
 ```
-[Download sample wallpapers](https://github.com/rocksdanister/WebGL-Fluid-Simulation)
+[Download sample wallpapers](https://github.com/rocksdanister/audio-visualizer-wallpaper)
 
 ### --system-information
 Gets system hardware information.
