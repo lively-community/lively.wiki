@@ -1,4 +1,4 @@
-## Chromium Embedded Framework
+## Cef (Chromium Embedded Framework)
 Lively bundles lightweight chromium rendering engine.
 
 Everything that works on regular browser should work the same in addition to some additional Lively API for wallpapers.
