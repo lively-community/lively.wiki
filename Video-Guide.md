@@ -92,4 +92,4 @@ Uses official vlc player build.
 (Still under development.)
 
 ### Windows Media Foundation (wmf)
-TODO
+(Still under development.)
