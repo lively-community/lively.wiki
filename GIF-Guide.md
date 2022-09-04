@@ -7,6 +7,7 @@ Lively can play animated gifs as system wallpaper.
 Regular picture files (jpeg, png ...) are also supported so that you can manage all your wallpapers in one place!
 
 ### Gif Player Setup
+Currently lively supports these gif players:
 * [Mpv](https://github.com/rocksdanister/lively/wiki/GIF-Guide#mpv)
 * [Win10](https://github.com/rocksdanister/lively/wiki/GIF-Guide#win10)
 
