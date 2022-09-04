@@ -20,5 +20,5 @@ Lively can play video streams as wallpaper.
 6. Simply drag and drop the video website address into lively window to set as wallpaper.
 7. To adjust video quality, Lively Settings -> Wallpaper > Stream -> Video Quality.
 
-## Note
+### Note
 This is mainly intended for live streams and will consume internet data.
