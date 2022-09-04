@@ -15,5 +15,7 @@ This is the default and recommended player; uses the official mpv player build.
 ### Win10
 Uses native Windows image control.
 
+(Still under development.)
+
 #### Note
 Regular picture files (jpeg, png ...) are also supported so that you can manage all your wallpapers in one place!
