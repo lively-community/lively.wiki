@@ -1,6 +1,4 @@
-Lively can play video streams as wallpaper, simply drag'n'drop the link into the library.
-
-Video quality can be configured in settings.
+Lively can play video streams as wallpaper.
 
 ## Not working?
 1. Update the youtube-dl binary.
