@@ -10,12 +10,12 @@ Regular picture files (jpeg, png ...) are also supported so that you can manage 
 * [Mpv](https://github.com/rocksdanister/lively/wiki/GIF-Guide#mpv)
 * [Win10](https://github.com/rocksdanister/lively/wiki/GIF-Guide#win10)
 
-### Mpv
+#### Mpv
 This is the default and recommended player; uses the official mpv player build.
 
 **Integer scaling** is used for improved wallpaper sharpness.
 
-### Win10
+#### Win10
 Uses native Windows image control.
 
 (Still under development.)
