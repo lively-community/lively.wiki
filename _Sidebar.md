@@ -5,7 +5,6 @@
 * [Streaming Wallpaper][y-tube]
 * [Application Wallpaper][app-wallpaper]
 * [GIF Wallpaper][gif]
-* [Lively Wallpaper File][lively-zip]
 * Web Wallpaper
   * [Player][web_player]
   * [Interaction][web_interaction]
@@ -34,7 +33,6 @@
 [web_sysinfo]: https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data
 [web_shader]: https://github.com/rocksdanister/lively/wiki/Web-Guide-III-:-Shaders
 [web_interaction]: https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction
-[lively-zip]: https://github.com/rocksdanister/lively/wiki/Lively-Wallpaper-File
 [screen_saver]: https://github.com/rocksdanister/lively/wiki/Screen-Saver
 [perf]: https://github.com/rocksdanister/lively/wiki/Performance
 [cmd]: https://github.com/rocksdanister/lively/wiki/Command-Line-Controls
