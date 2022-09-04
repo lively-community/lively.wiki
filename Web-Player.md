@@ -8,7 +8,7 @@ Currently lively supports these web players:
 #### Cef (Chromium Embedded Framework)
 Lively bundles lightweight chromium rendering engine using CefSharp.
 
-#### Some difference between Lively browser from regular browser behavior
+##### Some difference between Lively browser from regular browser behavior
 * Video/audio autoplay is allowed, no need to mute audio.
 * Lively API support for [System Data](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data) and [Input.](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction)
 * Hyperlinks open in the same window.
@@ -18,7 +18,7 @@ Lively bundles lightweight chromium rendering engine using CefSharp.
 * Uses memory cache, settings and cookie gets removed on exit (disk cache can be configured in lively settings.)
 * Minimal - no extension support, less RAM usage...
 
-## WebView2 (Microsoft Edge)
+#### WebView2 (Microsoft Edge)
 Uses the native operating system Chromium Edge browser, currently **under development.**
 
 Follow the following steps to use WebView2 for rendering web wallpapers:
