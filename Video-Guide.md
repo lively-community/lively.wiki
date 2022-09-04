@@ -5,14 +5,14 @@ Lively can play any video files as system wallpaper.
 **Windows N/KN/Education** systems require installation of [additional codecs](https://www.codecguide.com/windows_media_codecs.htm) for video playback.
 
 ## Video Player Setup
-Currently lively supports these videoplayers for wallpaper:
-* Mpv
-* Vlc
-* Windows Media Foundation (wmf)
+Currently lively supports these video players:
+* [Mpv](https://github.com/rocksdanister/lively/wiki/Video-Guide#mpv)
+* [Vlc](https://github.com/rocksdanister/lively/wiki/Video-Guide#vlc)
+* [Windows Media Foundation (wmf)](https://github.com/rocksdanister/lively/wiki/Video-Guide#windows-media-foundation-wmf)
 
-In settings videoplayer can be switched.
+In settings video player can be switched.
 
-### Mpv
+#### Mpv
 This is the **default** and **recommended** player; uses the official mpv player build.
 
 Custom configuration file can be used, create file 
@@ -84,12 +84,12 @@ It is also possible to implement [Lively Properties](https://github.com/rocksdan
 }
 ```
 
-### Vlc
+#### Vlc
 Uses official vlc player build.
 
 [Setup instructions](https://youtu.be/8vgrsoBGoHI?t=88)
 
 (Still under development.)
 
-### Windows Media Foundation (wmf)
+#### Windows Media Foundation (wmf)
 (Still under development.)
