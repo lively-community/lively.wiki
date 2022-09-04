@@ -1,7 +1,7 @@
 <img src="https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/resources/main_dragdrop.gif" width="450" height="250"/>
 
 ## System Requirement
-* OS: Windows 10 1903 or above (Installer version.)
+* OS: Windows 10 1903 or above (Installer) / Windows 10 1803 or above (Windows store)
 * Processor: Intel i3 or equivalent
 * Memory: 2048 MB RAM 
 * Graphics: HD Graphics 3000 or above  
