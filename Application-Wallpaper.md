@@ -33,7 +33,7 @@ In that case you will have to manually create Lively .zip file and import it tha
 3. Create zip file of the folder, making sure LivelyInfo.json is in root folder.
 4. Drag'n'drop the created Lively .zip file into library.
 
-## Notes
+### Notes
 * Wallpaper playback pause is currently disabled for application wallpapers due to bugs.
 * Make sure to check [Run in background](https://docs.unity3d.com/Manual/class-PlayerSettingsStandalone.html) for Unity application.
 * Make sure to set [Fullscreen Mode](https://docs.unity3d.com/Manual/class-PlayerSettingsStandalone.html) to Windowed for Unity application.
