@@ -9,9 +9,9 @@
 * Web Wallpaper
   * [Player][web_player]
   * [Interaction][web_interaction]
+  * [System Data][web_sysinfo]
   * [Web Video][web_video]
   * [Shader][web_shader]
-  * [System Data][web_sysinfo]
 * [Screen Saver][screen_saver]
 * [Performance][perf]
 * [Command Line Controls][cmd]
