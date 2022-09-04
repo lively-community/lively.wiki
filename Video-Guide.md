@@ -10,7 +10,7 @@ Currently lively supports these videoplayers for wallpaper:
 * Vlc
 * Windows Media Foundation (wmf)
 
-In settings videoplayer can be switched realtime during playback.
+In settings videoplayer can be switched.
 
 ### Mpv
 This is the **default** and **recommended** player; uses the official mpv player build.
