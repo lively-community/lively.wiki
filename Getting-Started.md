@@ -18,7 +18,7 @@ Default installation of lively does not require administrator rights (recommende
 
 Wallpapers and lively settings are stored in Local Appdata depending on:
 
-#### Installer:
+#### Installer
 
 `C:\Users\<UserName>\AppData\Local\Lively Wallpaper`
 
