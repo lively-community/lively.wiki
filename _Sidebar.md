@@ -7,7 +7,7 @@
 * [GIF Wallpaper][gif]
 * [Lively Wallpaper File][lively-zip]
 * Web Wallpaper
-  * [Cef][web_cef]
+  * [Player][web_player]
   * [Interaction][web_interaction]
   * [Web Video][web_video]
   * [Shader][web_shader]
@@ -29,7 +29,7 @@
 [video]: https://github.com/rocksdanister/lively/wiki/Video-Guide
 [y-tube]: https://github.com/rocksdanister/lively/wiki/Streaming-Wallpaper
 [gif]: https://github.com/rocksdanister/lively/wiki/GIF-Guide
-[web_cef]: https://github.com/rocksdanister/lively/wiki/Web-Guide-I-:-Cef
+[web_player]: https://github.com/rocksdanister/lively/wiki/Web-Player
 [web_video]: https://github.com/rocksdanister/lively/wiki/Web-Guide-VI-:-Webpage-Video-Support
 [web_sysinfo]: https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data
 [web_shader]: https://github.com/rocksdanister/lively/wiki/Web-Guide-III-:-Shaders
