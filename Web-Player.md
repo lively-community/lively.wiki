@@ -1,9 +1,14 @@
-## Cef (Chromium Embedded Framework)
-Lively bundles lightweight chromium rendering engine.
+Lively supports webpages as wallpaper, everything that works in browser will work the same in additional to Lively API for enhancements.
 
-Everything that works on regular browser should work the same in addition to some additional Lively API for wallpapers.
+### Web Player Setup
+Currently lively supports these web players:
+* [Cef (Chromium Embedded Framework)](https://github.com/rocksdanister/lively/wiki/Web-Player#cef-chromium-embedded-framework)
+* [WebView2 (Microsoft Edge)](https://github.com/rocksdanister/lively/wiki/Web-Player#webview2-microsoft-edge)
 
-### Some difference between Lively browser from regular browser behavior
+#### Cef (Chromium Embedded Framework)
+Lively bundles lightweight chromium rendering engine using CefSharp.
+
+#### Some difference between Lively browser from regular browser behavior
 * Video/audio autoplay is allowed, no need to mute audio.
 * Lively API support for [System Data](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data) and [Input.](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction)
 * Hyperlinks open in the same window.
