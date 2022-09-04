@@ -10,6 +10,8 @@ Regular picture files (jpeg, png ...) are also supported so that you can manage 
 * [Mpv](https://github.com/rocksdanister/lively/wiki/GIF-Guide#mpv)
 * [Win10](https://github.com/rocksdanister/lively/wiki/GIF-Guide#win10)
 
+In settings gif player can be changed.
+
 #### Mpv
 This is the default and recommended player; uses the official mpv player build.
 
