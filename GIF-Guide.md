@@ -3,6 +3,9 @@
 
 Lively can play animated gifs as system wallpaper.
 
+#### Note
+Regular picture files (jpeg, png ...) are also supported so that you can manage all your wallpapers in one place!
+
 ### Gif Player Setup
 * Mpv
 * Win10
@@ -16,6 +19,3 @@ This is the default and recommended player; uses the official mpv player build.
 Uses native Windows image control.
 
 (Still under development.)
-
-#### Note
-Regular picture files (jpeg, png ...) are also supported so that you can manage all your wallpapers in one place!
