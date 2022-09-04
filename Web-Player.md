@@ -1,6 +1,8 @@
 <img src="https://github.com/rocksdanister/lively/blob/core-separation/resources/wallpaper_html.gif" width="450" height="250"/>
 
-Lively supports webpages as wallpaper - everything that works in browser will work the same in additional to Lively API for enhancements.
+Lively supports webpages as wallpaper.
+
+Everything that works in browser will work the same in additional to Lively API for enhancements.
 
 ### Web Player Setup
 Currently lively supports these web players:
