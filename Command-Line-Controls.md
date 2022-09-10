@@ -45,35 +45,35 @@ There will be a 1sec delay for script execution if you directly send message to 
 ### Open Application
 Open Lively main application.
 
-```app --showApp <state>```
+```--showApp <state>```
 
 **state:** true/false - open/minimize Lively tray application.
 
 ### Quit Application
 Close all wallpapers and exit Lively.
 
-```app --shutdown <state>```
+```--shutdown <state>```
 
 **state:** `true/false`
 
 ### Wallpaper Playback
 Control wallpaper playback state.
 
-```app --play <state>```
+```--play <state>```
 
 **state:** `true/false` - play/pause wallpapers.
 
 ### Wallpaper Volume
 Set global sound level of all wallpapers.
 
-```app --volume <volume-level>```
+```--volume <volume-level>```
 
 **volume-level:** Number in the range 0-100.
 
 ### Desktop Icon
 Control desktop icon visibility.
 
-```app --showIcons <state>```
+```--showIcons <state>```
 
 **state:** true/false - show/hide desktop icons.
 
