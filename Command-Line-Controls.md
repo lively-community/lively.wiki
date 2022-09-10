@@ -48,6 +48,13 @@ Open Lively main application.
 
 **state:** true/false - open/minimize Lively tray application.
 
+### Quit Application
+Close all wallpapers and exit Lively.
+
+```app --shutdown <state>```
+
+**state:** `true/false`
+
 ### Wallpaper Playback
 Control wallpaper playback state.
 
