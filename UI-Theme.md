@@ -10,7 +10,7 @@ Uses a frame from live wallpaper as background; [custom themes can also be inclu
 #### User selection
 Load a custom background file.
 
-## Types of themes
+## Themes types
 #### Picture
 Uses image file as theme.
 #### Shader
