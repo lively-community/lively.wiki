@@ -7,7 +7,7 @@ Lively UI can be customised using themes.
 Uses Mica (Windows 11 only) if Windows transparency is enabled in operating system settings.
 #### Dynamic
 Uses a frame from live wallpaper as background; [custom themes can also be included with wallpaper.](https://github.com/rocksdanister/lively/wiki/UI-Theme#custom-wallpaper-theme)
-#### Custom picture
+#### User selection
 Load a custom background file.
 
 ## Custom wallpaper theme
