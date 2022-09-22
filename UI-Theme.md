@@ -15,3 +15,6 @@ Wallpaper makers can include a theme by creating `lively_theme` folder with the 
 
 #### Note
 When Dynamic is selected Lively first checks if custom theme is present before automatically creating theme.
+
+## Shader theme
+TODO
