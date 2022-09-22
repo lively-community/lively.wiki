@@ -10,14 +10,14 @@ Uses a frame from live wallpaper as background; [custom themes can also be inclu
 #### User selection
 Load a custom background file.
 
-## Custom wallpaper theme
-Wallpaper makers can include a theme by creating `lively_theme` folder with the wallpaper. 
-
-#### Note
-When Dynamic is selected Lively first checks if custom theme is present before automatically creating theme.
-
 ## Types of themes
 #### Picture
 Uses image file as theme.
 #### Shader
 TODO
+
+## Custom wallpaper theme
+Wallpaper makers can include a theme by creating `lively_theme` folder with the wallpaper. 
+
+#### Note
+When Dynamic is selected Lively first checks if custom theme is present before automatically creating theme.
