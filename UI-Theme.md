@@ -20,4 +20,4 @@ TODO
 Wallpaper makers can include a theme by creating `lively_theme` folder with the wallpaper. 
 
 #### Note
-When Dynamic is selected Lively first checks if custom theme is present before automatically creating theme.
+When [Dynamic theme](https://github.com/rocksdanister/lively/wiki/UI-Theme#dynamic) is selected Lively first checks if custom theme is present before automatically creating theme.
