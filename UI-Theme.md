@@ -1,10 +1,12 @@
+<img src="https://user-images.githubusercontent.com/17554161/191426966-d696c9b9-9756-47cd-8f3a-0b9b9c6cb2e1.jpg" width="450" />
+
 Lively UI can be customised using themes.
 
 ## Types of theme
 #### Default
 Uses Mica (Windows 11 only) if Windows transparency is enabled in operating system settings.
 #### Dynamic
-Uses a frame from live wallpaper as background; [themes can be also included with wallpaper.](https://github.com/rocksdanister/lively/wiki/UI-Theme/_edit#custom-wallpaper-theme)
+Uses a frame from live wallpaper as background; [custom themes can be also included with wallpaper.](https://github.com/rocksdanister/lively/wiki/UI-Theme/_edit#custom-wallpaper-theme)
 #### Custom picture
 Load a custom background file.
 
