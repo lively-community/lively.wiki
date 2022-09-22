@@ -2,7 +2,7 @@
 
 Lively UI can be customised using themes.
 
-## Types of theme
+## Theme settings
 #### Default
 Uses Mica (Windows 11 only) if Windows transparency is enabled in operating system settings.
 #### Dynamic
@@ -16,5 +16,8 @@ Wallpaper makers can include a theme by creating `lively_theme` folder with the 
 #### Note
 When Dynamic is selected Lively first checks if custom theme is present before automatically creating theme.
 
-## Shader theme
+## Types of themes
+#### Picture
+Uses image file as theme.
+#### Shader
 TODO
