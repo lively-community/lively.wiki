@@ -13,8 +13,6 @@ Load a custom background file.
 ## Theme types
 #### Picture
 Uses image file as theme.
-#### Shader
-TODO
 
 ## Custom wallpaper theme
 Wallpaper makers can include a theme by creating `lively_theme` folder with the wallpaper. 
