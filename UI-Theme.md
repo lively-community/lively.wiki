@@ -1,6 +1,6 @@
 <img src="https://user-images.githubusercontent.com/17554161/191426966-d696c9b9-9756-47cd-8f3a-0b9b9c6cb2e1.jpg" width="450" />
 
-Lively UI can be customised using themes.
+Lively interface can be customised using themes.
 
 ## Theme settings
 #### Default
