@@ -100,7 +100,7 @@ Set wallpaper project to primary screen.
 
 Import and set file as wallpaper to screen 1.
 
-```setwp --file "D:\media\video.mp4" ---monitor 1```
+```setwp --file "D:\media\video.mp4" --monitor 1```
 
 ### Close Wallpaper(s)
 Closes the running wallpaper on the given screen.
