@@ -14,6 +14,8 @@ Load a custom background file.
 #### Picture
 Uses image file as theme.
 
+#### More coming soon..
+
 ## Custom wallpaper theme
 Wallpaper makers can include a theme by creating `lively_theme` folder with the wallpaper. 
 
