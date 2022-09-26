@@ -5,6 +5,8 @@ https://github.com/rocksdanister/shadertoy-heartfelt
 #### Lively audio visualizer API demo
 https://github.com/rocksdanister/audio-visualizer-wallpaper
 
+https://github.com/DigitalNaut/AudioDotVisualizer
+
 https://github.com/elias123tre/lively-audio-visualizer
 
 https://github.com/NowbodyAnybody/Lively-Audio-Visualizer
