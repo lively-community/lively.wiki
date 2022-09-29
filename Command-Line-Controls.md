@@ -5,6 +5,7 @@
   * [Quit App](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#quit-application)
   * [Playback](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#wallpaper-playback)
   * [Volume](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#wallpaper-volume)
+  * [Screenshot](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#screenshot)
   * [Desktop Icon](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#desktop-icon)
   * [Screen Saver](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#screen-saver)
   * [Set Wallpaper](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#set-wallpaper)
@@ -69,6 +70,15 @@ Set global sound level of all wallpapers.
 ```--volume <volume-level>```
 
 **volume-level:** Number in the range 0-100.
+
+### Screenshot
+Take wallpaper screenshot.
+
+```screenshot --file <file-path> --monitor <screen-id>```
+
+**screen-id:** (optional) The screen number as seen in Lively control panel, if not given primary screen is default.
+
+**file-path:** Screenshot savefile location (.jpg)
 
 ### Desktop Icon
 Control desktop icon visibility.
