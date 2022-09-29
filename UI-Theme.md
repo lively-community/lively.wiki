@@ -12,7 +12,7 @@ Load a custom background file.
 
 ## Theme types
 #### Picture
-Uses image file (animated gif is also supported) as theme.
+Uses image file including animated gif as theme.
 
 #### More coming soon..
 
