@@ -1,6 +1,8 @@
 <img src="https://user-images.githubusercontent.com/17554161/191426966-d696c9b9-9756-47cd-8f3a-0b9b9c6cb2e1.jpg" width="450" />
 
 Lively interface can be customised using themes.
+#### Note
+Windows [Transparency effects](https://www.makeuseof.com/windows-11-disable-transparency-effects/) is required to be turned ON for themes to work completely.
 
 ## Theme settings
 #### Default
