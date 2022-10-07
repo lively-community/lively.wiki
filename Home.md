@@ -13,6 +13,7 @@
   * [Shader][web_shader]
 * [Screen Saver][screen_saver]
 * [Performance][perf]
+* [Theme][theme]
 * [Command Line Controls][cmd]
 * [Taskbar Customization][_taskbar]
 * [Differences Between Distributions][dist_diff]
@@ -35,6 +36,7 @@
 [web_interaction]: https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction
 [screen_saver]: https://github.com/rocksdanister/lively/wiki/Screen-Saver
 [perf]: https://github.com/rocksdanister/lively/wiki/Performance
+[theme]: https://github.com/rocksdanister/lively/wiki/UI-Theme
 [cmd]: https://github.com/rocksdanister/lively/wiki/Command-Line-Controls
 [_taskbar]: https://github.com/rocksdanister/lively/wiki/Taskbar
 [problems]: https://github.com/rocksdanister/lively/wiki/Common-Problems
