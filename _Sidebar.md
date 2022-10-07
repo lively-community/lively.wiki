@@ -11,6 +11,7 @@
   * [System Data][web_sysinfo]
   * [Web Video][web_video]
   * [Shader][web_shader]
+* [Theme][theme]
 * [Screen Saver][screen_saver]
 * [Performance][perf]
 * [Command Line Controls][cmd]
@@ -35,6 +36,7 @@
 [web_interaction]: https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction
 [screen_saver]: https://github.com/rocksdanister/lively/wiki/Screen-Saver
 [perf]: https://github.com/rocksdanister/lively/wiki/Performance
+[theme]: https://github.com/rocksdanister/lively/wiki/UI-Theme
 [cmd]: https://github.com/rocksdanister/lively/wiki/Command-Line-Controls
 [_taskbar]: https://github.com/rocksdanister/lively/wiki/Taskbar
 [problems]: https://github.com/rocksdanister/lively/wiki/Common-Problems
