@@ -2,7 +2,7 @@
 
 Lively interface can be customised using themes.
 #### Note
-Windows [Transparency effects](https://www.makeuseof.com/windows-11-disable-transparency-effects/) is required to be turned ON for themes to work completely.
+Windows [Transparency effects](https://www.thewindowsclub.com/enable-or-disable-windows-transparency-effects-in-windows) is required to be turned ON for themes to work completely.
 
 ## Theme settings
 #### Default
