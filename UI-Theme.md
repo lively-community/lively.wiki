@@ -2,7 +2,8 @@
 
 Lively interface can be customised using themes.
 #### Note
-Windows [Transparency effects](https://www.thewindowsclub.com/enable-or-disable-windows-transparency-effects-in-windows) is required to be turned ON for themes to work completely.
+Windows _Transparency effects_ is required to be turned ON for themes to work completely:
+> Press the Windows Key + R, type in ms-settings:colors and press Enter. Locate Transparency effects and turn it ON.
 
 ## Theme settings
 #### Default
