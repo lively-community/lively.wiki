@@ -12,7 +12,7 @@ Check the [Performance](https://github.com/rocksdanister/lively/wiki/Performance
 ## Setup
 Default installation of lively does not require administrator rights (recommended). 
 
-[.NET Core 6 x86 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.6-windows-x86-installer) and [Visual C++ Redistributable](https://aka.ms/vs/16/release/vc_redist.x86.exe) are required to be installed for installer version. 
+[.NET Core 6 x86 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.9-windows-x86-installer) and [Visual C++ Redistributable](https://aka.ms/vs/16/release/vc_redist.x86.exe) are required to be installed for installer version. 
 
 (Lively installer handles this, just follow the setup guide.)
 
