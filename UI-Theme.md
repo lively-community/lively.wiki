@@ -7,7 +7,7 @@ Windows _Transparency effects_ is required for themes to work completely:
 
 ## Theme settings
 #### Default
-Uses Mica (Windows 11 only) if transparency is enabled in operating system settings.
+Uses Mica (Windows 11 only) if _Transparency effects_ is turned on in operating system settings.
 #### Dynamic
 Uses a frame from live wallpaper as background; [custom themes can also be included with wallpaper.](https://github.com/rocksdanister/lively/wiki/UI-Theme#custom-wallpaper-theme)
 #### User selection
