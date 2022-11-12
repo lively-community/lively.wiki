@@ -1,5 +1,5 @@
 ## Installer/Github release
-Require installation of .net runtime and other dependencies on host system, distributed and updated via github. 
+Require installation of .net runtime and other dependencies on host system (admin rights needed), distributed and updated via github. 
 
 Requires Windows 10 1903 or above.
 
