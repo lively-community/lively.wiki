@@ -1,12 +1,16 @@
 ## Installer/Github release
-Require installation of .net runtime and other dependencies on host system (admin rights needed), distributed and updated via github. 
+Require installation of .NET runtime and other dependencies on host system (admin account is required during installation.)
+
+Distributed and updated via github. 
 
 Requires Windows 10 1903 or above.
 
 **Download:** https://github.com/rocksdanister/lively/releases
 
 ## Windows Store
-Does NOT Require installation dependencies on host system, distributed and updated via Microsoft store. 
+Does NOT Require installation dependencies on host system. 
+
+Distributed and updated via Microsoft store with fast download speeds and incremental updater.
 
 Requires Windows 10 1809 or above.
 
