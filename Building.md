@@ -34,7 +34,7 @@ Lively's own wallpaper plugin programs are designed to close themselves in the e
 * `Lively.UI.WinUI` - Primary UI front-end.
 * `Lively.Grpc.Common` - Grpc classes and proto files.
 * `Lively.Grpc.Client` - Client library used to interact with the core.
-* `Lively.ConsoleDemo` - Sample console test project using `Lively.Grpc.Client` library.
+* `Lively.ConsoleDemo` - Sample console project using `Lively.Grpc.Client` library.
 * `Lively.Watchdog` - Program that monitors and cleans up resources in the event Lively core crashes unexpectedly.
 * `Lively.Screensaver` - [Screensaver](https://github.com/rocksdanister/lively/wiki/Screen-Saver) utility.
 * `Lively.Commandline` - [Commandline](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls) control utility.
