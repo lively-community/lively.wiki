@@ -14,6 +14,20 @@ function livelyAudioListener(audioArray)
 ```
 [Download sample wallpapers](https://github.com/rocksdanister/audio-visualizer-wallpaper)
 
+### --pause-event
+To receive notification when wallpaper is played, add the following string to `LivelyInfo.json`:
+```js
+  "Arguments": "--pause-event true",
+```
+then handle it in the page:
+```js
+function livelyWallpaperPlaybackChanged(data)
+{
+ var obj = JSON.parse(data);
+ console.log(obj.IsPaused);
+}
+```
+
 ### --system-information
 Gets system hardware information.
 
