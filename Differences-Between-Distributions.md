@@ -17,5 +17,5 @@ Requires Windows 10 1809 or above.
 #### Limitations:
 1. No application wallpaper (unity, godot..) support yet.
 
-**Download:** https://www.microsoft.com/store/apps/9NTM2QC6QWS7
+**Download:** https://apps.microsoft.com/store/detail/9NTM2QC6QWS7
 
