@@ -6,7 +6,7 @@ Lively can also handle games made in Unity and Godot engine.
 
 **_It goes without saying, do not run random applications you find on the internet as wallpaper unless you are sure it is safe._**
 
-This feature is not available in Windows store version of Lively.
+This feature is **not available** in Windows store version of Lively.
 
 ## Problem Importing?
 Lively resizes application into small window and embeds it into Lively's own window and screen captures that region for creating preview gif during importing wallpaper. This can cause issue with application that have their own code for sizing and position and try to enter fullscreen mode..
