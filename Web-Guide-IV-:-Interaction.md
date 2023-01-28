@@ -49,7 +49,6 @@ Example:
   "property1Class": {
     "max": 100,
     "min": 0,
-    "tick": 25,
     "text": "Property 1",
     "type": "slider",
     "value": 43 
@@ -97,7 +96,6 @@ LivelyProperties.json
   "rainIntensity": {
     "max": 100,
     "min": 0,
-    "tick": 25,
     "step": 0.01,
     "text": "Intensity",
     "type": "slider",
