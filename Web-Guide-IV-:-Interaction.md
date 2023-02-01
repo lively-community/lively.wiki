@@ -10,6 +10,7 @@
   * [Label](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#label)
   * [Color Picker](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#color-picker)
   * [Checkbox](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#checkbox)
+* [JSON Schema](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#json-schema)
 
 ## Mouse & Keyboard
 Desktop does not forward mouse and keyboard input to wallpapers, so Lively is doing it instead.
