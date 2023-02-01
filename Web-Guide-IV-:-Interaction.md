@@ -200,3 +200,6 @@ Note:
   }
 }
 ```
+
+#### JSON Schema
+JSON Schema for Lively Properties can be found [here](https://github.com/rocksdanister/lively/tree/core-separation/schemas)
