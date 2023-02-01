@@ -203,4 +203,4 @@ Note:
 ```
 
 #### JSON Schema
-JSON Schema for Lively Properties can be found [here](https://github.com/rocksdanister/lively/tree/core-separation/schemas) and [JSON Schema Store](https://www.schemastore.org/json/)
+JSON Schema for Lively Properties can be found [here](https://github.com/rocksdanister/lively/tree/core-separation/schemas) and [Schema Store](https://www.schemastore.org/json/)
