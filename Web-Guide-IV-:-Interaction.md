@@ -137,7 +137,7 @@ Event is called each time a key is pressed.
 }
 ```
 #### Folder Dropdown
-Scans the given folder & populate the dropdown list automatically.
+Scans the given folder & populate the dropdown list automatically; has an optional FileDialog for adding more files.
 > **Returns**:  Relative file location if file exists, null otherwise.
 ```json 
 {
