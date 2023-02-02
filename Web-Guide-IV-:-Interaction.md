@@ -150,10 +150,7 @@ Scans the given folder & populate the dropdown list automatically.
   }
 ```
 Note: 
-* Require Lively version 0.8.7 or above.
-* Only works for directory within parent html file.
-* Only the given folder is scanned, inner directories are ignored.
-* (sometimes) Wallpaper needs to be reloaded if folder contents change.
+* Only works for directory within parent html file, inner directories are ignored.
 #### Button
 
 > **Returns**: value String.
