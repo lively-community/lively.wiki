@@ -80,73 +80,30 @@ Example:
 **(THIS FEATURE IS NOT READY)** Gets the currently playing audio track from Windows - works with Browser, Spotify, Foobar, Media players etc..
 
 Example:
-```html
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Test</title>
-    <style>
-      body {
-        display: flex;
-        align-items: center;
-        align-content: center;
-        justify-content: center;
-        height: 100vh;
-      }
-      img {
-        border: solid 1px rgb(0 0 0 / 50%);
-        width: 150px;
-        height: 150px;
-        box-shadow: 3px 3px 18px rgba(0, 0, 0, 0.5);
-      }
-      div {
-        padding: 10px;
-      }
-      h1 {
-        margin: 0;
-      }
-    </style>
-  </head>
-  <body>
-    <div>
-      <img src="" alt="" />
-    </div>
-    <div>
-      <h1>Title <span>Subtitle</span></h1>
-      <h2>Artist</h2>
-      <h3>
-        <span>Album</span> <span id="trackNum">Track Number</span>/<span id="trackCount"
-          >Track Count</span
-        >
-      </h3>
-      <span id="genre">Genre</span>
-      <span id="type">Playback Type</span>
-    </div>
-    <div id="data" style="position: absolute; top: 0; left: 0">
-      Received data goes here
-    </div>
-  </body>
-  <script defer>
-    function livelyCurrentTrack(data) {
-      document.querySelector('#data').innerText = data;
-      let obj = JSON.parse(data);
-      document.querySelector("h2").innerText = obj.AlbumArtist;
-      document.querySelector("h3 > span").innerText = obj.AlbumTitle;
-      document.querySelector("#trackCount").innerText = obj.AlbumTrackCount;
-      document.querySelector("h2").innerText = obj.Artist;
-      document.querySelector("#genre").innerText = obj.Genres.join(", ");
-      document.querySelector("#type").innerText = obj.PlaybackType;
-      document.querySelector("h1 > span").innerText = obj.Subtitle;
-      document.querySelector("img").src = 'data:image/png;base64, '+ obj.Thumbnail;
-      document.querySelector("h1").innerText = obj.Title;
-      document.querySelector("#trackNum").innerText = obj.TrackNumber;
-    }
-  </script>
-</html>
-
+```js
+function livelyCurrentTrack(data) {
+  let obj = JSON.parse(data);
+  //when no track playing returns null
+  if (obj != null)
+  {
+    console.log(obj.Title);
+  }
+}
+```
+Sample data:
+```json
+{
+  "AlbumArtist": null,
+  "AlbumTitle": null,
+  "AlbumTrackCount": 0,
+  "Artist": null,
+  "Genres": null,
+  "PlaybackType": null,
+  "Subtitle": null,
+  "Thumbnail": null,
+  "Title": null,
+  "TrackNumber": 0
+}
 ```
 
 ### --area-weather
