@@ -105,15 +105,15 @@ function livelyCurrentTrack(data) {
 Sample data:
 ```json
 {
-  "AlbumArtist": null,
-  "AlbumTitle": null,
+  "AlbumArtist": "Various Artists",
+  "AlbumTitle": "NCS: The Best of 2015",
   "AlbumTrackCount": 0,
-  "Artist": null,
-  "Genres": null,
-  "PlaybackType": null,
-  "Subtitle": null,
-  "Thumbnail": null,
-  "Title": null,
+  "Artist": "Cartoon",
+  "Genres": [],
+  "PlaybackType": "Music",
+  "Subtitle": "",
+  "Thumbnail": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz3..", //base64 image
+  "Title": "On & On",
   "TrackNumber": 0
 }
 ```
