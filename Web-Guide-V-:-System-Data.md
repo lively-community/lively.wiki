@@ -102,7 +102,6 @@ function livelyCurrentTrack(data) {
   }
 }
 ```
-[Download sample wallpapers](https://github.com/rocksdanister/audio-visualizer-wallpaper)
 Sample data:
 ```json
 {
@@ -118,6 +117,7 @@ Sample data:
   "TrackNumber": 0
 }
 ```
+[Download sample wallpapers](https://github.com/rocksdanister/audio-visualizer-wallpaper)
 
 ### --area-weather
 **(THIS FEATURE IS NOT READY)** Gets the current weather of the region.
