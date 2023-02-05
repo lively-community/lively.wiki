@@ -28,7 +28,7 @@ then handle it in the page:
 function livelyWallpaperPlaybackChanged(data)
 {
  var obj = JSON.parse(data);
- console.log(obj.IsPaused); //true/false
+ console.log(obj.IsPaused); //true or false
 }
 ```
 
@@ -85,13 +85,17 @@ Example:
 ```
 
 ### --system-nowplaying
-**(THIS FEATURE IS NOT READY)** Gets the currently playing audio track from Windows - works with Browser, Spotify, Foobar, Media players etc..
+**(THIS FEATURE IS NOT READY)** Gets the currently playing audio track from Windows - works with Browser, Spotify, Media players.
 
-Example:
+To enable this feature add the following to `LivelyInfo.json`:
+```js
+  "Arguments": "--system-nowplaying",
+```
+then handle it in page:
 ```js
 function livelyCurrentTrack(data) {
   let obj = JSON.parse(data);
-  //when no track playing returns null
+  //when no track is playing its null
   if (obj != null)
   {
     console.log(obj.Title);
