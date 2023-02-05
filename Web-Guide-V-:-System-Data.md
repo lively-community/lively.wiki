@@ -112,7 +112,7 @@ Sample data:
   "Genres": [],
   "PlaybackType": "Music",
   "Subtitle": "",
-  "Thumbnail": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz3..", //base64 image
+  "Thumbnail": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz3..",
   "Title": "On & On",
   "TrackNumber": 0
 }
