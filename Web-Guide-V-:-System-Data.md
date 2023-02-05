@@ -39,7 +39,7 @@ To enable this feature add the following to `LivelyInfo.json`:
 ```js
   "Arguments": "--system-information",
 ```
-
+then handle it in the page:
 ```js
 function livelySystemInformation(data)
 {
@@ -52,6 +52,7 @@ function livelySystemInformation(data)
 }
 ```
 [Download sample wallpapers](https://github.com/rocksdanister/system-stats-wallpaper)
+
 Example:
 ```html
 <!DOCTYPE html>
