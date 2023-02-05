@@ -9,13 +9,14 @@ To receive notification when wallpaper playback state is changed add the followi
 ```js
   "Arguments": "--audio",
 ```
-[Download sample wallpapers](https://github.com/rocksdanister/audio-visualizer-wallpaper)
+then handle it in the page:
 ```js
 function livelyAudioListener(audioArray)
 {
  //will be called when data is available (usually <= 32ms)
 }
 ```
+[Download sample wallpapers](https://github.com/rocksdanister/audio-visualizer-wallpaper)
 
 ### --pause-event
 To receive notification when wallpaper playback state is changed add the following string to `LivelyInfo.json`:
