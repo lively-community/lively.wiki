@@ -5,7 +5,7 @@ Lively can return a 128 length decimal number array with system audio data.
 
 The values will typically be between 0-1(not always, make sure to verify).
 
-To receive notification when wallpaper playback state is changed add the following string to `LivelyInfo.json`:
+To enable this feature add the following to `LivelyInfo.json`:
 ```js
   "Arguments": "--audio",
 ```
@@ -35,9 +35,11 @@ function livelyWallpaperPlaybackChanged(data)
 ### --system-information
 Gets system hardware information.
 
-Add `--system-information` argument string to LivelyInfo.json and then restart Lively to enable this feature.
+To enable this feature add the following to `LivelyInfo.json`:
+```js
+  "Arguments": "--system-information",
+```
 
-[Download sample wallpapers](https://github.com/rocksdanister/system-stats-wallpaper)
 ```js
 function livelySystemInformation(data)
 {
@@ -79,6 +81,7 @@ Example:
 </script>
 </html>
 ```
+[Download sample wallpapers](https://github.com/rocksdanister/system-stats-wallpaper)
 
 ### --system-nowplaying
 **(THIS FEATURE IS NOT READY)** Gets the currently playing audio track from Windows - works with Browser, Spotify, Foobar, Media players etc..
