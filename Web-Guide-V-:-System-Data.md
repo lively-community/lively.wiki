@@ -51,6 +51,7 @@ function livelySystemInformation(data)
     console.log("RAM(Total): " + obj.TotalRam + " RAM(Free): " + obj.CurrentRamAvail);
 }
 ```
+[Download sample wallpapers](https://github.com/rocksdanister/system-stats-wallpaper)
 Example:
 ```html
 <!DOCTYPE html>
@@ -81,7 +82,6 @@ Example:
 </script>
 </html>
 ```
-[Download sample wallpapers](https://github.com/rocksdanister/system-stats-wallpaper)
 
 ### --system-nowplaying
 **(THIS FEATURE IS NOT READY)** Gets the currently playing audio track from Windows - works with Browser, Spotify, Foobar, Media players etc..
