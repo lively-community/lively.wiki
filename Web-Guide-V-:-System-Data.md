@@ -28,7 +28,7 @@ then handle it in the page:
 function livelyWallpaperPlaybackChanged(data)
 {
  var obj = JSON.parse(data);
- console.log(obj.IsPaused);
+ console.log(obj.IsPaused); //true/false
 }
 ```
 
