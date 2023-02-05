@@ -102,6 +102,7 @@ function livelyCurrentTrack(data) {
   }
 }
 ```
+[Download sample wallpapers](https://github.com/rocksdanister/audio-visualizer-wallpaper)
 Sample data:
 ```json
 {
