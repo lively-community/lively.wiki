@@ -120,6 +120,7 @@ Sample data:
 [Download sample wallpapers](https://github.com/rocksdanister/audio-visualizer-wallpaper)
 
 **Note**
+
 Any player that supports Windows media overlay will support this function, if not then check the player settings. Some data such as Subtitle may not be available unless the player supports it.
 
 ### --area-weather
