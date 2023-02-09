@@ -31,7 +31,7 @@ Lively's own wallpaper plugin programs are designed to close themselves in the e
 * `Lively` - Core that handles all the system tasks.
 * `Lively.Models` - Data models shared between projects.
 * `Lively.Common` - Helper functions and constants shared between projects.
-* `Lively.Common.Serviceshttp` - Commonly used services shared between projects.
+* `Lively.Common.Services` - Commonly used services shared between projects.
 * `Lively.UI.WinUI` - Primary UI front-end.
 * `Lively.Grpc.Common` - Grpc classes and proto files.
 * `Lively.Grpc.Client` - Client library used to interact with the core.
