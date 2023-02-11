@@ -18,9 +18,9 @@ Lively can play video streams as wallpaper.
 4. Goto `\plugins\mpv\` folder and copy the `youtube-dl.exe` file to this location.
 5. Make sure "Detect Streams" is checked in Lively Settings -> Wallpaper > Stream
 6. Simply drag and drop the video website address into lively window to set as wallpaper.
-7. If you did the above steps correctly, after restarting the application stream quality settings should be visible:
+* If you did the above steps correctly, after restarting the application stream quality settings should be visible:
 
-Lively Settings -> Wallpaper > Stream -> Video Quality.
+  `Lively Settings -> Wallpaper > Stream -> Video Quality.`
 
 ### Note
 This is mainly intended for live streams and will consume internet data.
