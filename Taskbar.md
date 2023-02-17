@@ -1,7 +1,7 @@
 # Themes
 <img src="https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/resources/taskbar_theme.gif" width="400" height="225"/>
 
-Starting from **v1.5** onwards Lively supports system taskbar appearance customization.
+Lively supports system taskbar appearance customization.
 
 The following styles are supported:
 * **Clear:** Transparent taskbar.
