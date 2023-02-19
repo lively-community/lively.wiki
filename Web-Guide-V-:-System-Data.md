@@ -99,6 +99,11 @@ function livelyCurrentTrack(data) {
   if (obj != null)
   {
     console.log(obj.Title);
+    if (obj.Thumbnail != null)
+    {
+        //base64 string..
+        img.src = obj.Thumbnail;
+    }
   }
 }
 ```
