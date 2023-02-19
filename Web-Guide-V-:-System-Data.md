@@ -101,7 +101,7 @@ function livelyCurrentTrack(data) {
     console.log(obj.Title);
     if (obj.Thumbnail != null)
     {
-        //base64 string..
+        //base64 string.
         img.src = obj.Thumbnail;
     }
   }
