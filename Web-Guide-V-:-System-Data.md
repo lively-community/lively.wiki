@@ -1,3 +1,5 @@
+Lively provides powerful API to create interactive webpages, all these features work seamlessly without any tinkering from the user side.
+
 ## Contents
 * [Audio data](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data#--audio)
 * [Hardware data](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data#--system-information)
