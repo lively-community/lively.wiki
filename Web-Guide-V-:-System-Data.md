@@ -22,7 +22,7 @@ then handle it in the page:
 ```js
 function livelyAudioListener(audioArray)
 {
- //will be called when data is available (usually <= 32ms)
+ //will be fired when data is available.
 }
 ```
 [Download sample wallpapers](https://github.com/rocksdanister/audio-visualizer-wallpaper)
