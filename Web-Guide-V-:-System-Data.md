@@ -4,8 +4,8 @@ Lively provides powerful API to create interactive webpages that works seamlessl
 * [Audio data](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data#--audio)
 * [Hardware data](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data#--system-information)
 * [Music data](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data#--system-nowplaying)
-* [Pause status](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data#--pause-event)
 * [Weather data](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data#--area-weather)
+* [Pause status](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data#--pause-event)
 
 ### --audio 
 Lively can return a 128 length decimal number array with system audio data. 
@@ -123,6 +123,18 @@ Any player that supports Windows media overlay will support this function, if no
 
 The event is fired whenever the track changes, wallpaper resuming from pause and if any new track data become available (thumbnail loaded.)
 
+### --area-weather
+**(THIS FEATURE IS NOT READY)** Gets the current weather of the region.
+
+```js
+function livelyCurrentWeather(data)
+{
+   var obj = JSON.parse(data);
+   console.log(obj.Units); // metric
+   console.log(obj.Current.Temp + " " + obj.Current.TempMin + " " + obj.Current.TempMax + obj.Current.FeelsLike + " " + obj.Current.Humidity + " " + obj.Current.Description);
+}
+```
+
 ### --pause-event
 To receive notification when wallpaper playback state is changed add the following string to `LivelyInfo.json`:
 ```js
@@ -134,17 +146,5 @@ function livelyWallpaperPlaybackChanged(data)
 {
  var obj = JSON.parse(data);
  console.log(obj.IsPaused); //true or false
-}
-```
-
-### --area-weather
-**(THIS FEATURE IS NOT READY)** Gets the current weather of the region.
-
-```js
-function livelyCurrentWeather(data)
-{
-   var obj = JSON.parse(data);
-   console.log(obj.Units); // metric
-   console.log(obj.Current.Temp + " " + obj.Current.TempMin + " " + obj.Current.TempMax + obj.Current.FeelsLike + " " + obj.Current.Humidity + " " + obj.Current.Description);
 }
 ```
