@@ -80,7 +80,9 @@ Example:
 ```
 
 ### --system-nowplaying
-**(THIS FEATURE IS NOT READY)** Gets the currently playing audio track from Windows - works with Browser, Spotify, Media players.
+Gets the currently playing audio track from Windows - works with Browser, Spotify, Media players.
+
+Require Lively v2.0.6.0 or above.
 
 To enable this feature add the following to `LivelyInfo.json`:
 ```js
