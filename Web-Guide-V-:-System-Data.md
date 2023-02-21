@@ -1,4 +1,9 @@
-## Lively System Data API
+## Contents
+* [Audio data](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data#--audio)
+* [Hardware data](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data#--system-information)
+* [Music data](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data#--system-nowplaying)
+* [Pause status](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data#--pause-event)
+* [Weather data](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data#--area-weather)
 
 ### --audio 
 Lively can return a 128 length decimal number array with system audio data. 
@@ -17,20 +22,6 @@ function livelyAudioListener(audioArray)
 }
 ```
 [Download sample wallpapers](https://github.com/rocksdanister/audio-visualizer-wallpaper)
-
-### --pause-event
-To receive notification when wallpaper playback state is changed add the following string to `LivelyInfo.json`:
-```js
-  "Arguments": "--pause-event true",
-```
-then handle it in the page:
-```js
-function livelyWallpaperPlaybackChanged(data)
-{
- var obj = JSON.parse(data);
- console.log(obj.IsPaused); //true or false
-}
-```
 
 ### --system-information
 Gets system hardware information.
@@ -129,6 +120,20 @@ Sample data:
 Any player that supports Windows media overlay will support this function, if not then check the player settings. Some data such as Subtitle may not be available unless the player supports it.
 
 The event is fired whenever the track changes, wallpaper resuming from pause and if any new track data become available (thumbnail loaded.)
+
+### --pause-event
+To receive notification when wallpaper playback state is changed add the following string to `LivelyInfo.json`:
+```js
+  "Arguments": "--pause-event true",
+```
+then handle it in the page:
+```js
+function livelyWallpaperPlaybackChanged(data)
+{
+ var obj = JSON.parse(data);
+ console.log(obj.IsPaused); //true or false
+}
+```
 
 ### --area-weather
 **(THIS FEATURE IS NOT READY)** Gets the current weather of the region.
