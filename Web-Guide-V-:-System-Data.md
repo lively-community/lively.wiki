@@ -123,8 +123,8 @@ Any player that supports Windows media overlay will support this function, if no
 
 The event is fired whenever the track changes, wallpaper resuming from pause and if any new track data become available (thumbnail loaded.)
 
-### --area-weather
-**(THIS FEATURE IS NOT READY)** Gets the current weather of the region.
+### --area-weather (THIS FEATURE IS NOT READY)
+Gets the current weather of the region.
 
 ```js
 function livelyCurrentWeather(data)
