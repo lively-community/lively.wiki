@@ -102,7 +102,7 @@ function livelyCurrentTrack(data) {
     if (obj.Thumbnail != null)
     {
         //base64 string
-        img.src = obj.Thumbnail;
+        console.log(obj.Thumbnail);
     }
   }
 }
@@ -127,6 +127,8 @@ Sample data:
 **Note**
 
 Any player that supports Windows media overlay will support this function, if not then check the player settings. Some data such as Subtitle may not be available unless the player supports it.
+
+The event is fired whenever the track changes, wallpaper resuming from pause and if any track data updates (thumbnail becomes available.)
 
 ### --area-weather
 **(THIS FEATURE IS NOT READY)** Gets the current weather of the region.
