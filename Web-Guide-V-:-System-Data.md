@@ -1,6 +1,6 @@
-Lively provides powerful API to create interactive webpages with extra features, all these works without any additional work from users side.
+Lively provides powerful API to create webpage wallpapers with extra features, all these works out of the box for the user.
 
-### Contents
+## Contents
 * [Audio data](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data#--audio)
 * [Hardware data](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data#--system-information)
 * [Music data](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data#--system-nowplaying)
