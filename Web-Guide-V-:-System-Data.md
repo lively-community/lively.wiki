@@ -28,7 +28,7 @@ function livelyAudioListener(audioArray)
 [Download sample wallpapers](https://github.com/rocksdanister/audio-visualizer-wallpaper)
 
 ### --system-information
-Gets system hardware information.
+Gets real-time system hardware information like cpu, gpu usage.
 
 To enable this feature add the following to `LivelyInfo.json`:
 ```js
