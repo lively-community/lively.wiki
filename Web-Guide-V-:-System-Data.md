@@ -1,8 +1,8 @@
 Lively provides powerful API to create webpage wallpapers with extra features, all these works out of the box for the user.
 
 ## Contents
-* [Audio data](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data#--audio)
-* [Music data](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data#--system-nowplaying)
+* [Audio data (visualizer)](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data#--audio)
+* [Music data (NowPlaying)](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data#--system-nowplaying)
 * [Hardware data](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data#--system-information)
 * [Weather data](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data#--area-weather)
 * [Pause status](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data#--pause-event)
