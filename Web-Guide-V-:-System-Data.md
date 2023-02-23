@@ -2,8 +2,8 @@ Lively provides powerful API to create webpage wallpapers with extra features, a
 
 ## Contents
 * [Audio data](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data#--audio)
-* [Hardware data](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data#--system-information)
 * [Music data](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data#--system-nowplaying)
+* [Hardware data](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data#--system-information)
 * [Weather data](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data#--area-weather)
 * [Pause status](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data#--pause-event)
 
@@ -26,6 +26,54 @@ function livelyAudioListener(audioArray)
 }
 ```
 [Download sample wallpapers](https://github.com/rocksdanister/audio-visualizer-wallpaper)
+
+### --system-nowplaying
+Gets the currently playing audio track from Windows - works with Browser (Chrome), Spotify, Media players.
+
+Require Lively v2.0.6.0 or above.
+
+To enable this feature add the following to `LivelyInfo.json`:
+```js
+  "Arguments": "--system-nowplaying",
+```
+then handle it in page:
+```js
+function livelyCurrentTrack(data) {
+  let obj = JSON.parse(data);
+  //when no track is playing its null
+  if (obj != null)
+  {
+    console.log(obj.Title);
+    if (obj.Thumbnail != null)
+    {
+        //base64 string
+        console.log(obj.Thumbnail);
+    }
+  }
+}
+```
+Sample data:
+```json
+{
+  "AlbumArtist": "Various Artists",
+  "AlbumTitle": "NCS: The Best of 2015",
+  "AlbumTrackCount": 0,
+  "Artist": "Cartoon",
+  "Genres": [],
+  "PlaybackType": "Music",
+  "Subtitle": "",
+  "Thumbnail": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz3..",
+  "Title": "On & On",
+  "TrackNumber": 0
+}
+```
+[Download sample wallpapers](https://github.com/rocksdanister/audio-visualizer-wallpaper)
+
+**Note**
+
+Any player that supports Windows media overlay will support this function, if not then check the player settings. Some data such as Subtitle may not be available unless the player supports it.
+
+The event is fired whenever the track changes, wallpaper resuming from pause and if any new track data become available (thumbnail loaded.)
 
 ### --system-information
 Gets real-time system hardware information like cpu, gpu usage.
@@ -78,54 +126,6 @@ Example:
 </script>
 </html>
 ```
-
-### --system-nowplaying
-Gets the currently playing audio track from Windows - works with Browser (Chrome), Spotify, Media players.
-
-Require Lively v2.0.6.0 or above.
-
-To enable this feature add the following to `LivelyInfo.json`:
-```js
-  "Arguments": "--system-nowplaying",
-```
-then handle it in page:
-```js
-function livelyCurrentTrack(data) {
-  let obj = JSON.parse(data);
-  //when no track is playing its null
-  if (obj != null)
-  {
-    console.log(obj.Title);
-    if (obj.Thumbnail != null)
-    {
-        //base64 string
-        console.log(obj.Thumbnail);
-    }
-  }
-}
-```
-Sample data:
-```json
-{
-  "AlbumArtist": "Various Artists",
-  "AlbumTitle": "NCS: The Best of 2015",
-  "AlbumTrackCount": 0,
-  "Artist": "Cartoon",
-  "Genres": [],
-  "PlaybackType": "Music",
-  "Subtitle": "",
-  "Thumbnail": "iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz3..",
-  "Title": "On & On",
-  "TrackNumber": 0
-}
-```
-[Download sample wallpapers](https://github.com/rocksdanister/audio-visualizer-wallpaper)
-
-**Note**
-
-Any player that supports Windows media overlay will support this function, if not then check the player settings. Some data such as Subtitle may not be available unless the player supports it.
-
-The event is fired whenever the track changes, wallpaper resuming from pause and if any new track data become available (thumbnail loaded.)
 
 ### --area-weather
 **(THIS FEATURE IS NOT READY)** Gets the current weather of the region.
