@@ -16,6 +16,7 @@ Lively screensavers can be setup in several ways, follow any one of the followin
 3. Right-click the copied .scr file -> Install.
 4. Select `Lively` screensaver in [Windows settings.](https://www.windowscentral.com/how-enable-screen-savers-windows-10)
 5. Configure it - set the time out and enjoy! (Only supports running current wallpaper are screensaver right now.)
+6. Reopen the Active Wallpaper dialog to see update.
 
 #### 2. Command Line / Shortcut
 You can also start the screensaver using command line control/autohotkey shortcut.
