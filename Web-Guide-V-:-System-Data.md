@@ -71,9 +71,11 @@ Sample data:
 
 **Note**
 
-Any player that supports Windows media overlay will support this function, if not then check the player settings. Some data such as Subtitle may not be available unless the player supports it.
+Any player that supports Windows media overlay will support this function, if not then check the player settings. Some data like Subtitle, Thumbnail.. may not be available for some media.
 
 The event is fired whenever the track changes, wallpaper resuming from pause and if any new track data become available (thumbnail loaded.)
+
+When no media is playing null is returned.
 
 ### --system-information
 Gets real-time system hardware information like cpu, gpu usage.
