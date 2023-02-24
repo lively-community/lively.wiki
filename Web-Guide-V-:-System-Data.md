@@ -1,6 +1,6 @@
 <img src="https://github.com/rocksdanister/lively/blob/core-separation/resources/music_api.gif" width="450" height="250"/>
 
-Lively provides powerful API to create webpage wallpapers.
+Lively provides powerful API to create webpage wallpapers which works seamlessly to the end user.
 
 ## Contents
 * [Audio data (Visualizer)](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data#--audio)
