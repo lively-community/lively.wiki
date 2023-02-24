@@ -30,7 +30,7 @@ function livelyAudioListener(audioArray)
 [Download sample wallpapers](https://github.com/rocksdanister/audio-visualizer-wallpaper)
 
 ### --system-nowplaying
-Gets the currently playing audio track from Windows. Works with Browser (Chrome), Spotify, Media players..
+Gets the currently playing audio track from Windows; works with Browser (Chrome), Spotify, Media players..
 
 Require Lively v2.0.6.0 or above.
 
