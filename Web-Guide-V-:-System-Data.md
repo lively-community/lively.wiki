@@ -1,4 +1,4 @@
-<img src="https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/resources/music_api.gif" width="450" height="250"/>
+<img src="https://github.com/rocksdanister/lively/blob/core-separation/resources/music_api.gif" width="450" height="250"/>
 
 Lively provides powerful API to create webpage wallpapers with extra features, all these works out of the box for the user.
 
