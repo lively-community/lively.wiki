@@ -156,3 +156,7 @@ function livelyWallpaperPlaybackChanged(data)
  console.log(obj.IsPaused); //true or false
 }
 ```
+
+**Note**
+
+Only rendering is paused by Lively, JavaScript code can be still executed during pause.
