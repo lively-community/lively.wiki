@@ -1,5 +1,5 @@
-<img src="https://github.com/rocksdanister/lively/blob/core-separation/resources/music_api.gif" height="250"/>
-<img src="https://raw.githubusercontent.com/Dunner/system-stats-wallpaper/main/src/Simple%20System%203D/nbqrhcpx.gif" height="250"/>
+<img src="https://github.com/rocksdanister/lively/blob/core-separation/resources/music_api.gif" width="400"/>
+<img src="https://raw.githubusercontent.com/Dunner/system-stats-wallpaper/main/src/Simple%20System%203D/nbqrhcpx.gif" width="400"/>
 
 Lively provides powerful API to create webpage wallpapers which works out of the box for the user.
 
