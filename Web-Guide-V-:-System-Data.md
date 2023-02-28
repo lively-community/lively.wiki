@@ -160,4 +160,4 @@ function livelyWallpaperPlaybackChanged(data)
 
 **Note**
 
-Only rendering is paused by Lively, JavaScript code can be still executed during pause.
+Only rendering is paused when wallpaper is paused, JavaScript code can be still executed during pause.
