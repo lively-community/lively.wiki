@@ -15,9 +15,15 @@ In settings player can be changed.
 #### Mpv
 This is the **default** and **recommended** player; uses the official mpv player build.
 
-Custom configuration file can be used, create file 
+Custom configuration file can be used, create `mpv.conf` file in: 
 
-`<Lively install location>\plugins\mpv\portable_config\mpv.conf`
+`<Lively install location>\plugins\mpv\portable_config\`
+
+or application data folder:
+
+Installer: `C:\Users\<UserName>\AppData\Local\Lively Wallpaper\Mpv\portable_config\`
+
+Windows store: `%LocalAppData%\Packages\12030rocksdanister.LivelyWallpaper_97hta09mmv6hy\LocalCache\Local\Lively Wallpaper\Mpv\portable_config\`
 
 and follow the [manual](https://mpv.io/manual/master/) for mpv commands.
 
