@@ -1,4 +1,4 @@
-<img src="https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/resources/cmd_rm.gif" width="450" height="250"/>
+<img src="https://raw.githubusercontent.com/rocksdanister/lively-commandline-arduino/main/resources/rotary_demo.gif" width="450" height="250"/>
 
 Lively can be controlled with command line arguments from terminal which allows you to interact with Lively through scripts or third party applications.
 
