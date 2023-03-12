@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/rocksdanister/lively-commandline-arduino/main/resources/rotary_demo.gif" width="450" height="250"/>
 
-Lively can be controlled with command line arguments from terminal which allows you to interact with Lively through scripts or third party applications.
+Lively can be controlled with commands from terminal which allows interaction through scripts or third party applications.
 
 ## Contents
 * [Instruction](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#instruction)
