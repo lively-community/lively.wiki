@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/rocksdanister/lively-commandline-arduino/main/resources/rotary_demo.gif" width="450" height="250"/>
+<img src="https://raw.githubusercontent.com/rocksdanister/lively-commandline-arduino/main/resources/rotary_demo.gif" width="450" />
 
 Lively can be controlled with commands from terminal which allows interaction through scripts or third party applications.
 
