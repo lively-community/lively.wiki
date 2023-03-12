@@ -18,6 +18,10 @@ Lively screensavers can be setup in several ways, follow any one of the followin
 5. Configure it - set the time out and enjoy! (Only supports running current wallpaper are screensaver right now.)
 6. Reopen the Active Wallpaper dialog to see update.
 
+**Note**
+
+Some third party Anti-virus software may flag the file, it is [false positive.](https://github.com/rocksdanister/lively/discussions/1504)
+
 #### 2. Command Line / Shortcut
 You can also start the screensaver using command line control/autohotkey shortcut.
 
