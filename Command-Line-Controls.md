@@ -1,3 +1,7 @@
+<img src="https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/resources/cmd_rm.gif" width="450" height="250"/>
+
+Lively can be controlled with command line arguments from terminal which allows you to interact with Lively through scripts or third party applications.
+
 ## Contents
 * [Instruction](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#instruction)
 * [Commands](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#commands)
@@ -17,12 +21,6 @@
 * [Arduino](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#arduino)
 
 ## Instruction
-<img src="https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/resources/cmd_rm.gif" width="450" height="250"/>
-
-Lively can be controlled with command line arguments from terminal.
-
-This allows you to interact with Lively through scripts or third party applications.
-
 Make sure Lively is already running and then send the commands through its main executable.
 
 (Alternatively download the [command utility](https://github.com/rocksdanister/lively/releases/download/v2.0.4.0/lively_command_utility.zip) which includes `--help` documentation and also if required set it as [PATH](https://www.howtogeek.com/118594/how-to-edit-your-system-path-for-easy-command-line-access/) for easy access.)
