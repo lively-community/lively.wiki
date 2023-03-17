@@ -99,16 +99,16 @@ Show currently running wallpaper as screen saver.
 
 **file-path:** Folder path containing LivelyInfo.json project file/File path of the wallpaper file.
 
-If the file is not found in Lively's library then it is automatically imported (media files only.)
+~~If the file is not found in Lively's library then it is automatically imported (media files only.)~~ currently broken 😅
 
 ###### Example:
 Set wallpaper project to primary screen.
 
 ```setwp --file "C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\xyz"```
 
-~~Import and set file as wallpaper to screen 1.~~
+Set wallpaper file to screen 1.
 
-~~```setwp --file "D:\media\video.mp4" --monitor 1````~~ broken for now 😅
+```setwp --file "D:\media\video.mp4" --monitor 1````
 
 ### Close Wallpaper(s)
 Closes the running wallpaper on the given screen.
