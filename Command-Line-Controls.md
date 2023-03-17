@@ -106,9 +106,9 @@ Set wallpaper project to primary screen.
 
 ```setwp --file "C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\xyz"```
 
-Import and set file as wallpaper to screen 1.
+~~Import and set file as wallpaper to screen 1.~~
 
-```setwp --file "D:\media\video.mp4" --monitor 1```
+~~```setwp --file "D:\media\video.mp4" --monitor 1````~~ broken for now 😅
 
 ### Close Wallpaper(s)
 Closes the running wallpaper on the given screen.
