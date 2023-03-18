@@ -201,7 +201,7 @@ Button press: `setprop --monitor 1 --property "button_name=true"`
 The default Livelyproperty of media files can be [referred](https://github.com/rocksdanister/lively/wiki/Video-Guide) here.
 
 ## Python
-Place Livelycu.exe in the program folder or PATH.
+Copy Livelycu.exe to the program folder or system PATH.
 ```python
 import subprocess
 
