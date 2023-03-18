@@ -17,6 +17,7 @@ Lively can be controlled with commands from terminal which allows interaction th
   * [Seek Wallpaper](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#seek-wallpaper)
   * [Customize Wallpaper](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#customize-wallpaper)
 * [AutoHotkey](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#autohotkey)
+* [Python](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#python)
 * [Rainmeter](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#rainmeter)
 * [Arduino](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#arduino)
 
@@ -283,7 +284,33 @@ Set currently running wallpaper(s) as fullscreen screen saver(s.)
 #z::
 Run cmd.exe /c livelycu.exe screensaver --show true,,hide 
 ```
+## Python
 
+```python
+import subprocess
+
+def changeProperty(name, value, monitor):
+    """
+    Customize running wallpaper.
+    """
+   runCommand(['setprop', f'--monitor={monitor}', f'--property={name}={value}'])
+   return;
+
+def setWallpaper(path, monitor):
+    """
+    Set a wallpaper from the library.
+    """
+   runCommand(['setwp', f'--monitor={monitor}', f'--file={path}'])
+   return;
+   
+def runCommand(args):
+    subprocess.run(['Livelycu'] + args)
+    print(['Livelycu'] + args)
+    return;
+
+setWallpaper('D:\\test\\test_clip.mp4', 1)
+#changeProperty('hue', 30, 1)
+```
 ## Rainmeter
 
 The following [Rainmeter](https://www.rainmeter.net/) meters require adding Lively command utility to system PATH variable.
