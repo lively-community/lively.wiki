@@ -209,15 +209,15 @@ def changeProperty(name, value, monitor):
     """
     Customize running wallpaper.
     """
-   runCommand(['setprop', f'--monitor={monitor}', f'--property={name}={value}'])
-   return;
+    runCommand(['setprop', f'--monitor={monitor}', f'--property={name}={value}'])
+    return;
 
 def setWallpaper(path, monitor):
     """
     Set a wallpaper from the library.
     """
-   runCommand(['setwp', f'--monitor={monitor}', f'--file={path}'])
-   return;
+    runCommand(['setwp', f'--monitor={monitor}', f'--file={path}'])
+    return;
    
 def runCommand(args):
     """
