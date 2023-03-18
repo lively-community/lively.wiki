@@ -201,7 +201,7 @@ Button press: `setprop --monitor 1 --property "button_name=true"`
 The default Livelyproperty of media files can be [referred](https://github.com/rocksdanister/lively/wiki/Video-Guide) here.
 
 ## Python
-Copy Livelycu.exe to the program folder or system PATH.
+Python scripts can be used to control Lively, for example:
 ```python
 import subprocess
 
@@ -222,6 +222,7 @@ def setWallpaper(path, monitor):
 def runCommand(args):
     """
     Execute lively commandline command with the list of arguments.
+    Copy Livelycu.exe to the program folder or system PATH.
     """
     subprocess.run(['Livelycu'] + args)
     return;
