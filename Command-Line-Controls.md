@@ -333,7 +333,7 @@ Name=Lively Hue
 Author=rocksdanister
 Information=Cycles different video hue property based on time.
 Version=1.0
-License=Creative Commons Attribution - Non - Commercial - Share Alike 3.0
+License=MIT
 
 [Variables]
 
