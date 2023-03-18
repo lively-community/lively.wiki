@@ -220,8 +220,10 @@ def setWallpaper(path, monitor):
    return;
    
 def runCommand(args):
+    """
+    Execute lively commandline command with the list of arguments.
+    """
     subprocess.run(['Livelycu'] + args)
-    print(['Livelycu'] + args)
     return;
 
 setWallpaper('D:\\test\\test_clip.mp4', 1)
