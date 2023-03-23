@@ -224,7 +224,9 @@ def runCommand(args):
     Execute lively commandline command with the list of arguments.
     Copy Livelycu.exe to the program folder or system PATH.
     """
-    subprocess.run(['Livelycu'] + args)
+    si = subprocess.STARTUPINFO()
+    si.dwFlags |= subprocess.STARTF_USESHOWWINDOW
+    subprocess.run(['Livelycu'] + args, startupinfo=si)
     return;
 
 setWallpaper('D:\\test\\test_clip.mp4', 1)
