@@ -22,6 +22,8 @@ Wallpapers and lively settings are stored in Local Appdata depending on:
 
 `C:\Users\<UserName>\AppData\Local\Lively Wallpaper`
 
+`C:\Users\<UserName>\AppData\Local\Temp\Lively Wallpaper`
+
 #### Windows store
 
 `%LocalAppData%\Packages\12030rocksdanister.LivelyWallpaper_97hta09mmv6hy\LocalCache\Local\Lively Wallpaper`
