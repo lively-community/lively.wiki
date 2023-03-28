@@ -23,7 +23,7 @@ Lively bundles lightweight chromium rendering engine using CefSharp.
 * Minimal - no extension support, less RAM usage...
 
 #### WebView2 (Microsoft Edge)
-Uses the native operating system Chromium Edge browser, currently **under development.**
+Uses the native operating system Chromium Edge browser, currently **under development, do not create bug reports.**
 
 Follow the following steps to use WebView2 for rendering web wallpapers (Installer version only.):
 1. Download the WebView2 plugin from [Release page.](https://github.com/rocksdanister/lively/releases/download/v2.0.6.1/lively_webview2.zip)
