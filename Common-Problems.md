@@ -1,5 +1,5 @@
 #### Having a problem, how do I get help / How to retrieve log files?
-Goto Lively settings (Gear icon) -> System -> Log File
+Open Lively settings -> System -> Log File
 
 or alternatively open logs folder in Lively's data folder:
  
