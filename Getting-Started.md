@@ -4,7 +4,7 @@
 * OS: Windows 10 1903 or above (Installer) / Windows 10 1803 or above (Windows store)
 * Processor: Intel i3 or equivalent
 * Memory: 2048 MB RAM 
-* Graphics: HD Graphics 3000 or above  
+* Graphics: Intel HD Graphics 4600 or above  
 * DirectX: Version 10 or above  
 * Storage: 1GB available space
  
