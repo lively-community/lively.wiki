@@ -12,6 +12,7 @@ Lively can be controlled with commands from terminal which allows interaction th
   * [Screenshot](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#screenshot)
   * [Desktop Icon](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#desktop-icon)
   * [Screen Saver](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#screen-saver)
+  * [Placement Method](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#placement-method)
   * [Set Wallpaper](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#set-wallpaper)
   * [Close Wallpaper](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#close-wallpapers)
   * [Seek Wallpaper](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#seek-wallpaper)
@@ -92,6 +93,13 @@ Show currently running wallpaper as screen saver.
 ```screensaver --show <state>```
 
 **state:** true/false - start/stop screen saver.
+
+### Placement Method
+Change wallpaper placement method/layout.
+
+```layout <placement>```
+
+**placement:** per, span or duplicate.
 
 ### Set Wallpaper
 ```setwp --file <file-path> --monitor <screen-id>```
