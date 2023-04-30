@@ -97,7 +97,7 @@ Show currently running wallpaper as screen saver.
 ### Placement Method
 Change wallpaper placement method/layout.
 
-```layout <placement>```
+```--layout <placement>```
 
 **placement:** per, span or duplicate.
 
