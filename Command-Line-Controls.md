@@ -108,8 +108,6 @@ Change wallpaper placement method/layout.
 
 **file-path:** Folder path containing LivelyInfo.json project file/File path of the wallpaper file.
 
-~~If the file is not found in Lively's library then it is automatically imported (media files only.)~~ currently broken 😅
-
 ###### Example:
 Set wallpaper project to primary screen.
 
