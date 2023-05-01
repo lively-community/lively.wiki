@@ -200,7 +200,7 @@ Button press: `setprop --monitor 1 --property "button_name=true"`
 The default Livelyproperty of media files can be [referred](https://github.com/rocksdanister/lively/wiki/Video-Guide) here.
 
 ### Placement Method
-Change wallpaper placement method/layout.
+Changes the wallpaper placement method after closing the running wallpapers.
 
 ```--layout <placement>```
 
