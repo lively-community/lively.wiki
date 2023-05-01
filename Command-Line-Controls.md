@@ -94,13 +94,6 @@ Show currently running wallpaper as screen saver.
 
 **state:** true/false - start/stop screen saver.
 
-### Placement Method
-Change wallpaper placement method/layout.
-
-```--layout <placement>```
-
-**placement:** per, span or duplicate.
-
 ### Set Wallpaper
 ```setwp --file <file-path> --monitor <screen-id>```
 
@@ -205,6 +198,13 @@ Reset properties: `setprop --monitor 1 --property "lively_default_settings_reloa
 Button press: `setprop --monitor 1 --property "button_name=true"`
 
 The default Livelyproperty of media files can be [referred](https://github.com/rocksdanister/lively/wiki/Video-Guide) here.
+
+### Placement Method
+Change wallpaper placement method/layout.
+
+```--layout <placement>```
+
+**placement:** per, span or duplicate.
 
 ## Python
 Python scripts can be used to control Lively, for example:
