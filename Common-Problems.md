@@ -1,5 +1,5 @@
 #### Having a problem, how do I get help / How to retrieve log files?
-Open Lively settings -> System -> Log File
+Right-click tray-icon Report Bug -> Create log report file.
 
 or alternatively open logs folder in Lively's data folder:
  
