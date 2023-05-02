@@ -1,9 +1,7 @@
 Lively can play video streams as wallpaper.
 
 ## Not working?
-1. Update the youtube-dl binary.
-
-#### Updating yt-dlp
+Try the following:
 1. Download the latest version of [yt-dlp](https://github.com/yt-dlp/yt-dlp/releases) software.
 2. Close any running video wallpapers.
 3. Navigate to Lively install location.
