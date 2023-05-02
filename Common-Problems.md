@@ -2,8 +2,14 @@
 Right-click tray-icon -> Report Bug -> Create log report file.
 
 or alternatively open logs folder in Lively's data folder:
- 
+
+ Installer:
+
 `C:\Users\<UserName>\AppData\Local\Lively Wallpaper\logs`
+
+Microsoft store:
+
+`%LocalAppData%\Packages\12030rocksdanister.LivelyWallpaper_97hta09mmv6hy\LocalCache\Local\Lively Wallpaper`
  
 Share the file(s) along with more information by creating a [new Issue](https://github.com/rocksdanister/lively/issues) if its a problem or [discussion](https://github.com/rocksdanister/lively/discussions) if its a question.
 
