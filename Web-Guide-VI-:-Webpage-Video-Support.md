@@ -1,7 +1,5 @@
 CefSharp browser plugin does not support x264 codec due to licensing; when trying to play it will be a blank white screen.
 
-[Edge Webview2](https://github.com/rocksdanister/lively/wiki/Web-Player#webview2-microsoft-edge) plugin supports x264 codec; due to CORS issue only online files for now.
-
 ### Converting existing videos to webm
 1. To convert existing video files you can use third party software such as [HandBreak](https://handbrake.fr/)
 2. Open handbreak & in Source selection select the video file.
