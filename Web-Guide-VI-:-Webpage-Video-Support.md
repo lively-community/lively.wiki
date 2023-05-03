@@ -1,4 +1,4 @@
-CefSharp browser plugin does not support x264 codec due to licensing; when trying to play it will be a blank white screen.
+CefSharp browser plugin does not support x264 codec due to licensing.
 
 ### Converting existing videos to webm
 1. To convert existing video files you can use third party software such as [HandBreak](https://handbrake.fr/)
