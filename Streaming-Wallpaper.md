@@ -14,7 +14,7 @@ Try the following:
   `C:\Program Files (x86)\Lively Wallpaper\`
 
 4. Open `\plugins\mpv\` folder, rename `yt-dlp` to `youtube-dl` and copy the file to this location.
-5. Make sure "Detect Streams" is checked in Lively Settings -> Wallpaper > Stream
+5. Close and re-open Lively, make sure "Detect Streams" is checked in Lively Settings -> Wallpaper > Stream
 6. Simply drag and drop the video website address into lively window to set as wallpaper.
 * If you did the above steps correctly, after restarting the application stream quality settings should be visible:
 
