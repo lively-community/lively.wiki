@@ -35,7 +35,7 @@ Recommended and persistent way to interact with webpage wallpapers is via Lively
 4. Its super **easy** to setup and most of the work is done for you already.
 5. Works across different wallpaper layouts - span, duplicate and perscreen with each layout having its own property file.
 6. Can be paired with other Lively features like [commandline control.](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#customize-wallpaper)
-6. Officialy maintained and supported by Lively.
+6. Officially supported and updated through Lively.
 
 #### To set it up:
 1. Make sure installed version of Lively is **v0.8** or above.
