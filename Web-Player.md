@@ -20,10 +20,13 @@ Lively bundles lightweight chromium rendering engine using CefSharp.
 * Right click menu is disabled.
 * File downloading is disabled.
 * Uses memory cache, settings and cookie gets removed on exit (disk cache can be configured in lively settings.)
-* Minimal - no extension support, less RAM usage...
+* Minimal - no extension support, less RAM usage.
+* Does not support x264 video codec due to licensing.
 
 #### WebView2 (Microsoft Edge)
 Uses the native operating system Chromium Edge browser, currently **under development, do not create bug reports.**
+
+Support x264 video codec.
 
 Follow the following steps to use WebView2 for rendering web wallpapers (Installer version only.):
 1. Download the WebView2 plugin from [Release page.](https://github.com/rocksdanister/lively/releases/download/v2.0.6.1/lively_webview2.zip)
