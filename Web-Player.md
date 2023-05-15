@@ -24,7 +24,9 @@ Lively bundles lightweight chromium rendering engine using CefSharp.
 * Does not support x264 video codec due to licensing.
 
 #### WebView2 (Microsoft Edge)
-Uses the native operating system Chromium Edge browser, currently **under development, do not create bug reports.**
+Uses the native operating system Chromium Edge browser.
+
+**Currently under development, do not create bug reports.**
 
 Support x264 video codec.
 
