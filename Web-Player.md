@@ -2,7 +2,7 @@
 
 Lively supports webpages as wallpaper.
 
-Everything that works in browser will work the same in additional to Lively API for enhancements.
+Everything that works in browser will work in additional to Lively API for enhancements.
 
 ### Web Player Setup
 Currently lively supports these web players:
