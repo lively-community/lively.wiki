@@ -19,6 +19,7 @@ Lively bundles lightweight chromium rendering engine using CefSharp.
 * Custom link handling for Shadertoy and Youtube.
 * Right click menu is disabled.
 * File downloading is disabled.
+* Extensions are disabled.
 * Uses memory cache, settings and cookie gets removed on exit (disk cache can be configured in lively settings.)
 * Minimal - no extension support, less RAM usage.
 * Does not support x264 video codec due to licensing.
