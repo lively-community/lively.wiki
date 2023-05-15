@@ -15,7 +15,7 @@ Lively bundles lightweight chromium rendering engine using CefSharp.
 ##### Some difference between Lively browser from regular browser behavior
 * Video/audio autoplay is allowed, no need to mute audio.
 * Lively API support for [System Data](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data) and [Input.](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction)
-* Hyperlinks open in the same window.
+* Hyperlinks open in the same instance.
 * Custom link handling for Shadertoy and Youtube.
 * Right click menu is disabled.
 * File downloading is disabled.
