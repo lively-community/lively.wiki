@@ -7,9 +7,9 @@
   * [Dropdown](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#dropdown)
   * [Folder Dropdown](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#folder-dropdown)
   * [Button](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#button)
-  * [Label](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#label)
   * [Color Picker](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#color-picker)
   * [Checkbox](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#checkbox)
+  * [Label](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#label)
 * [JSON Schema](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#json-schema)
 
 ## Mouse & Keyboard
@@ -165,18 +165,8 @@ Note:
  }
 }
 ```
-#### Label
-
-> **Returns**: value String.
-```json
-{
- "label1": {
-  "type": "label",
-  "value": "This is a title"
-  }
-}
-```
 #### Color Picker
+<img width="278" alt="color-picker" src="https://github.com/rocksdanister/lively/assets/17554161/8f67d1b0-c3a9-41f1-91b7-d13f9d5e6d39">
 
 > **Returns**: hex color string starting with #
 ```json
@@ -189,6 +179,7 @@ Note:
 }
 ```
 #### Checkbox
+<img width="278" alt="checkbox" src="https://github.com/rocksdanister/lively/assets/17554161/c7d1a0f7-1bed-458a-bac5-893c5e5f6f4a">
 
 > **Returns**: true or false.
 ```json
@@ -197,6 +188,18 @@ Note:
     "type": "checkbox",
     "value": true,
     "text": "Post Processing"
+  }
+}
+```
+
+#### Label
+
+> **Returns**: value String.
+```json
+{
+ "label1": {
+  "type": "label",
+  "value": "This is a title"
   }
 }
 ```
