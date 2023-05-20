@@ -59,8 +59,9 @@ Example:
   }
 }
 ```
+`LivelyProperties.json` file in wallpaper root directory.
+
 ```js
-//inside the html, lively event.
 function livelyPropertyListener(name, val)
 {
     // or switch-case...
@@ -74,6 +75,8 @@ function livelyPropertyListener(name, val)
     }
 }
 ```
+//Javascript function, lively property change event.
+
 You can check out the [Raindrop project](https://github.com/rocksdanister/shadertoy-heartfelt) for a complete example.
 
 Note:
