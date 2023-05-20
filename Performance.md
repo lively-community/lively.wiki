@@ -23,7 +23,7 @@ Every cpu & gpu runs at various clockspeed based on performance demand, for exam
 
 <img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/377a13d6-0576-40d2-80ab-4d0c606d8bf1">
 
-_So high gpu or cpu usage can be due to low clockspeed, third party utility like gpu-z can be used to observe this._
+_So high usage can be due to low clockspeed, third party utility like gpu-z can be used to observe this._
 
 If you are still worried about performance, I recommend the following:
  
