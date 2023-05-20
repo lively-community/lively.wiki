@@ -30,14 +30,14 @@ Wallpapers and lively settings are stored in Local Appdata depending on:
 
 `C:\Users\<UserName>\AppData\Local\Temp\Lively Wallpaper`
 
-#### Windows store
+#### Microsoft Store
 
 `%LocalAppData%\Packages\12030rocksdanister.LivelyWallpaper_97hta09mmv6hy\LocalCache\Local\Lively Wallpaper`
 
 _(Wallpaper install location can be changed in Lively settings.)_
 
 When uninstalling user will be prompted whether to delete this folder.
-(Windows store version will automatically remove this without any prompt.)
+(Microsoft Store version will automatically remove this without any prompt.)
 
 ### Windows settings (optional)
 1. Press the Win + R keys to open Run, type SystemPropertiesPerformance.exe into Run, click on "OK" to open Performance Options.
