@@ -13,13 +13,11 @@
 * [JSON Schema](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#json-schema)
 
 ## Mouse & Keyboard
-Desktop does not forward mouse and keyboard input to wallpapers, so Lively is doing it instead.
-
-Lively **v1.1.9** onwards supports keyboard input, by default only mouse is enabled and keyboard can be enabled by:
+By default only mouse input is enabled for wallpaper, keyboard can be enabled by:
 
 `Lively settings -> Wallpaper ->Interaction -> Wallpaper Input -> Keyboard`
 
-when `Keyboard` is selected, mouse input is also enabled.
+<img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/b7a9e8d9-4219-4e6e-a2cf-b98974215d73">
 
 **Note:**
 [Application](https://github.com/rocksdanister/lively/wiki/Application-Wallpaper) wallpapers can create their input hooks, so disabling input does not guarantee input to be disabled for them.
