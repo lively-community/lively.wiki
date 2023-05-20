@@ -9,7 +9,7 @@ Currently lively supports these web players:
 * [Cef (Chromium Embedded Framework)](https://github.com/rocksdanister/lively/wiki/Web-Player#cef-chromium-embedded-framework)
 * [WebView2 (Microsoft Edge)](https://github.com/rocksdanister/lively/wiki/Web-Player#webview2-microsoft-edge)
 
-<img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/9e5f23cd-b973-4f99-b118-ee233f6312ab">
+<img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/be953264-a7d7-4eac-b540-6b8c23e9a322">
 
 #### Cef (Chromium Embedded Framework)
 Lively bundles lightweight chromium rendering engine using CefSharp.
