@@ -19,9 +19,11 @@ Additionally lively can:
 ### Understanding Task Manager readings
 Looking at Taskmanager cpu & gpu usage on the Processes tab can be misleading, because it is a relative measure based on clockspeed of the hardware.
 
-Every cpu & gpu runs at various clockspeed based on performance demand, for example if the gpu is in low performance mode(usually on desktop, clockspeed 300mhz on my gtx 750) the gpu usage will be very high which is still normal & consumes less power.
+Every cpu & gpu runs at various clockspeed based on performance demand, for example if the gpu is in low performance mode/idle say on desktop with less than 500mhz the gpu usage will be very high which is still normal & consumes less power.
 
-_So high gpu or cpu usage can be due to low clockspeed, better to use utility like gpu-z to observe both clockspeed & usage._
+<img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/377a13d6-0576-40d2-80ab-4d0c606d8bf1">
+
+So high gpu or cpu usage can be due to low clockspeed, better to use utility like gpu-z to observe both clockspeed & usage.
 
 If you are still worried about performance, I recommend the following:
  
