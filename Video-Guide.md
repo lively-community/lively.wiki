@@ -10,7 +10,7 @@ Currently lively supports these video players:
 * [Vlc](https://github.com/rocksdanister/lively/wiki/Video-Guide#vlc)
 * [Windows Media Foundation (wmf)](https://github.com/rocksdanister/lively/wiki/Video-Guide#windows-media-foundation-wmf)
 
-![Screenshot 2023-05-20 144455-mh bak](https://github.com/rocksdanister/lively/assets/17554161/657b1617-ff32-4d1f-84c3-33ce0e397fe2)
+<img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/657b1617-ff32-4d1f-84c3-33ce0e397fe2">
 
 #### Mpv
 This is the **default** and **recommended** player; uses the official mpv player build.
