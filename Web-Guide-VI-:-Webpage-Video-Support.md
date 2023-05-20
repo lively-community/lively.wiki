@@ -1,6 +1,6 @@
 CefSharp browser plugin does not support x264 codec due to licensing.
 
-### Converting existing videos to webm
+### Converting mp4 videos to webm
 1. To convert existing video files you can use third party software such as [HandBreak](https://handbrake.fr/)
 2. Open handbreak & in Source selection select the video file.
 3. In **Summary** under **Format** select **WebM.**
