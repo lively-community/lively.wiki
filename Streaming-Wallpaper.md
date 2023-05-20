@@ -1,4 +1,4 @@
-Lively can play video streams as wallpaper.
+Lively can play online video streams as wallpaper.
 
 ## Not working?
 Try the following:
