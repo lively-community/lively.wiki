@@ -59,7 +59,7 @@ Example:
   }
 }
 ```
-`LivelyProperties.json` file in wallpaper root directory.
+LivelyProperties.json file in wallpaper root directory.
 
 ```js
 function livelyPropertyListener(name, val)
@@ -75,7 +75,7 @@ function livelyPropertyListener(name, val)
     }
 }
 ```
-//Javascript function, lively property change event.
+Javascript function, lively property change event.
 
 You can check out the [Raindrop project](https://github.com/rocksdanister/shadertoy-heartfelt) for a complete example.
 
