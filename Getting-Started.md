@@ -38,5 +38,7 @@ When uninstalling user will be prompted whether to delete this folder.
 2. Enable/Check "Animate controls and elements inside windows" (If already checked, then uncheck and check.) & Apply.
 3. Click "Apply" then press "OK" to close the window.
 
+<img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/b6103e5b-fb03-486a-a208-c5cc30b431e2">
+
 ### High Contrast Mode
 High contrast mode in windows disables certain visual features, all features of Lively may not function properly in this mode.
