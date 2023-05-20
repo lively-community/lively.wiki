@@ -193,6 +193,7 @@ Note:
 ```
 
 #### Label
+<img width="278" alt="label" src="https://github.com/rocksdanister/lively/assets/17554161/acfc6fbc-b376-4a4c-8314-f13d8114e81a">
 
 > **Returns**: value String.
 ```json
