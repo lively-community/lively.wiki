@@ -20,6 +20,7 @@ By default only mouse input is enabled for wallpaper, keyboard can be enabled by
 <img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/b7a9e8d9-4219-4e6e-a2cf-b98974215d73">
 
 **Note:**
+
 [Application](https://github.com/rocksdanister/lively/wiki/Application-Wallpaper) wallpapers can create their input hooks, so disabling input does not guarantee input to be disabled for them.
 
 ## Lively Properties
