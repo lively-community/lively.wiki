@@ -1,5 +1,7 @@
 <img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/3ec1f901-77ec-4132-94f9-1ea41ca02d6e">
 
+<img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/afbd3130-b975-48d9-858a-a33ec0024d1a">
+
 ## System Requirement
 * OS: Windows 10 1903 or above (Installer) / Windows 10 1803 or above (Windows store)
 * Processor: Intel i3 or equivalent
