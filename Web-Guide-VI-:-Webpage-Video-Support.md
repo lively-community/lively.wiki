@@ -7,6 +7,12 @@ CefSharp browser plugin does not support x264 codec due to licensing.
 4. In **Video** select **VP8** or **VP9** as **Video Codec.**
 4. Click on **Start Encode**.
 
+<p float="left">
+  <img width="350" src="https://github.com/rocksdanister/lively/assets/17554161/6cf9748d-7763-46d7-adf3-c0d516f2c2f9">
+  <img width="350" src="https://github.com/rocksdanister/lively/assets/17554161/9e27e517-3a07-45a9-8b83-0f7e27d943a4">
+  <img width="350" src="https://github.com/rocksdanister/lively/assets/17554161/c917761e-af0f-4bd6-a52a-7642a8897895">
+</p>
+
 ### Creating a webm video webpage for Cefsharp
 1. Make sure installed version of Lively is **v0.9.6** or above.
 2. Video files need to be in **.webm** format with **VP8** or higher codec, this is a licensing limitation.
