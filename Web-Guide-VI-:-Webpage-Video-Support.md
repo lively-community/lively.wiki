@@ -8,9 +8,9 @@ CefSharp browser plugin does not support x264 codec due to licensing.
 4. Click on **Start Encode**.
 
 <p float="left">
-  <img width="250" src="https://github.com/rocksdanister/lively/assets/17554161/6cf9748d-7763-46d7-adf3-c0d516f2c2f9">
-  <img width="250" src="https://github.com/rocksdanister/lively/assets/17554161/9e27e517-3a07-45a9-8b83-0f7e27d943a4">
-  <img width="250" src="https://github.com/rocksdanister/lively/assets/17554161/c917761e-af0f-4bd6-a52a-7642a8897895">
+  <img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/6cf9748d-7763-46d7-adf3-c0d516f2c2f9">
+  <img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/9e27e517-3a07-45a9-8b83-0f7e27d943a4">
+  <img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/c917761e-af0f-4bd6-a52a-7642a8897895">
 </p>
 
 ### Creating a webm video webpage for Cefsharp
