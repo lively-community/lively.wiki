@@ -1,4 +1,4 @@
-<img src="https://user-images.githubusercontent.com/17554161/191426966-d696c9b9-9756-47cd-8f3a-0b9b9c6cb2e1.jpg" width="450" />
+<img width="647" alt="Screenshot 2023-05-20 144253" src="https://github.com/rocksdanister/lively/assets/17554161/a1417581-5aab-4840-870b-754071bb5a84">
 
 Lively interface can be customised using themes.
 #### Note
