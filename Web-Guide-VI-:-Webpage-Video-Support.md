@@ -5,7 +5,8 @@ CefSharp browser plugin does not support x264 codec due to licensing.
 2. Open handbreak & in Source selection select the video file.
 3. In **Summary** under **Format** select **WebM.**
 4. In **Video** select **VP8** or **VP9** as **Video Codec.**
-4. Click on **Start Encode**.
+5. Click on **Start Encode**.
+6. Video will be available in **Save As** location.
 
 <p float="left">
   <img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/6cf9748d-7763-46d7-adf3-c0d516f2c2f9">
