@@ -25,6 +25,8 @@ Lively can be controlled with commands from terminal which allows interaction th
 ## Instruction
 Make sure Lively is already running and then send the commands through its main executable.
 
+<img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/384717a4-b273-45b3-aa30-a2437959fd97">
+
 (Alternatively download the [command utility](https://github.com/rocksdanister/lively/releases/download/v2.0.4.0/lively_command_utility.zip) which includes `--help` documentation and also if required set it as [PATH](https://www.howtogeek.com/118594/how-to-edit-your-system-path-for-easy-command-line-access/) for easy access.)
 
 For example the wallpaper audio can by muted by running the following commands 
