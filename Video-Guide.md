@@ -5,6 +5,8 @@ Lively can play any video files as system wallpaper.
 **Windows N/KN/Education** systems require installation of [additional codecs](https://www.codecguide.com/windows_media_codecs.htm) for video playback.
 
 ## Video Player Setup
+![Screenshot 2023-05-20 144455-mh bak](https://github.com/rocksdanister/lively/assets/17554161/bcccd709-ebe5-44a2-a04e-f98c93a5ce6c)
+
 Currently lively supports these video players:
 * [Mpv](https://github.com/rocksdanister/lively/wiki/Video-Guide#mpv)
 * [Vlc](https://github.com/rocksdanister/lively/wiki/Video-Guide#vlc)
