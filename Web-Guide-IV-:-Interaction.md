@@ -43,7 +43,6 @@ Recommended and persistent way to interact with webpage wallpapers is via Lively
 
 Example:
 ```json
-//LivelyProperties.json in wallpaper path
  {
   "property1Class": {
     "max": 100,
@@ -87,10 +86,8 @@ LivelyProperties.json
 ## Controls
 
 #### Slider
-
 > **Returns**: Integer.
 ```json
-//LivelyProperties.json in wallpaper path
  {
   "rainIntensity": {
     "max": 100,
