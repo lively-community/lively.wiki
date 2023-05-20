@@ -1,11 +1,11 @@
 ## User Manual
 <img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/3ec1f901-77ec-4132-94f9-1ea41ca02d6e">
 
-Basic navigation
+Basic navigation.
 
 <img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/afbd3130-b975-48d9-858a-a33ec0024d1a">
 
-To re-open or quit Lively rightclick the tray-icon.
+Once started to open or quit Lively right-click the tray-icon.
 
 ## System Requirement
 * OS: Windows 10 1903 or above (Installer) / Windows 10 1803 or above (Windows store)
