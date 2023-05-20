@@ -5,6 +5,10 @@ Lively comes with a video player and web browser - the wallpapers are basically 
 
 So to answer the question - it all depends on the wallpaper you choose to run.
 
+<img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/e4d5e493-7ba6-44c8-a2b7-e1a1bc1d3b18">
+
+> Video wallpaper using dedicated gpu video hardware
+
 Every gpu, including Intel HD graphics have dedicated hardware to decode video - so video wallpapers should be consistent in terms of resource cost if you use the same quality video (provided you are playing supported video file by your hardware, if working correctly taskmanager will show it as **Video Decode** in **GPU Engine** section.) 
 
 Website wallpaper can be made less resource intensive depending on its design (refreshing less often, low fps, simple design..)
