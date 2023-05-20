@@ -11,6 +11,8 @@ Currently lively supports these gif players:
 * [Mpv](https://github.com/rocksdanister/lively/wiki/GIF-Guide#mpv)
 * [Win10](https://github.com/rocksdanister/lively/wiki/GIF-Guide#win10)
 
+<img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/ead287e7-eb82-40cb-8085-ecced02e44b3">
+
 In settings player can be changed.
 
 #### Mpv
