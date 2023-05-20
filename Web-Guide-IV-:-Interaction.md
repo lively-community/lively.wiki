@@ -86,6 +86,8 @@ LivelyProperties.json
 ## Controls
 
 #### Slider
+<img width="278" alt="slider" src="https://github.com/rocksdanister/lively/assets/17554161/99251857-a0c3-4f5c-93dc-31d3955228fd">
+
 > **Returns**: Integer.
 ```json
  {
@@ -100,6 +102,7 @@ LivelyProperties.json
 }
 ```
 #### Textbox
+<img width="278" alt="textbox" src="https://github.com/rocksdanister/lively/assets/17554161/a7cf4feb-0c0c-455a-ad32-51ec6ac6b186">
 
 > **Returns**: String.
 
@@ -114,6 +117,7 @@ Event is called each time a key is pressed.
 }
 ```
 #### Dropdown
+<img width="278" alt="dropdown" src="https://github.com/rocksdanister/lively/assets/17554161/0ce8b606-5246-45f7-a2f2-2147d4fb3855">
 
 > **Returns**: item array index, starting from 0
 ```json
@@ -132,6 +136,8 @@ Event is called each time a key is pressed.
 }
 ```
 #### Folder Dropdown
+<img width="278" alt="folder-dropdown" src="https://github.com/rocksdanister/lively/assets/17554161/46dce3b9-acdc-4270-893e-e07949d78470">
+
 Scans the given folder & populate the dropdown list automatically; has an optional FileDialog for adding more files.
 > **Returns**:  Relative file location if file exists, null otherwise.
 ```json 
@@ -147,6 +153,7 @@ Scans the given folder & populate the dropdown list automatically; has an option
 Note: 
 * Only works for directory within parent html file, inner directories are ignored.
 #### Button
+<img width="278" alt="button" src="https://github.com/rocksdanister/lively/assets/17554161/ecd575a1-754e-4076-9219-9c7cd4fc425a">
 
 > **Returns**: value String.
 ```json
