@@ -28,13 +28,13 @@ By default only mouse input is enabled for wallpaper, keyboard can be enabled by
 
 Recommended and persistent way to interact with webpage wallpapers is via LivelyProperty API.
 #### Why use lively properties?
-1. Saves values on disk, next time you open the wallpaper this settings will be **restored**.
-2. Supports **multiple displays**, each display will have its own properties & will be restored accordingly.
-3. Has **Restore Default** option which resets all user modified values to default value the wallpaper came with.
-4. Its super **easy** to setup and most of the work is done for you already.
-5. Works across different wallpaper layouts - span, duplicate and perscreen with each layout having its own property file.
-6. Can be paired with other Lively features like [commandline control.](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#customize-wallpaper)
-6. Officially supported and updated through Lively.
+* Saves values on disk, next time you open the wallpaper this settings will be **restored**.
+* Supports **multiple displays**, each display will have its own properties & will be restored accordingly.
+* Has **Restore Default** option which resets all user modified values to default value the wallpaper came with.
+* Its super **easy** to setup and most of the work is done for you already.
+* Works across different wallpaper layouts - span, duplicate and perscreen with each layout having its own property file.
+* Can be paired with other Lively features like [commandline control.](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#customize-wallpaper)
+* Officially supported and updated through Lively.
 
 #### To set it up:
 1. Make sure installed version of Lively is **v0.8** or above.
