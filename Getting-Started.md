@@ -1,4 +1,3 @@
-## User Manual
 <img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/3ec1f901-77ec-4132-94f9-1ea41ca02d6e">
 
 Basic navigation.
