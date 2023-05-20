@@ -1,4 +1,4 @@
-<img src="https://github.com/rocksdanister/lively/blob/dev-v1.0-fluent-netcore/resources/main_dragdrop.gif" width="450" height="250"/>
+<img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/e1c60be9-5012-44b3-9428-c91b8a6c90b5">
 
 ## System Requirement
 * OS: Windows 10 1903 or above (Installer) / Windows 10 1803 or above (Windows store)
