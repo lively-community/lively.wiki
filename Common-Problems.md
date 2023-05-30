@@ -27,6 +27,9 @@ If possible try submitting the file for analysis to your AV software directly:
 
 https://www.autohotkey.com/boards/viewtopic.php?t=62266
 
+#### Display sleep/screensaver not working?
+Windows by default does not sleep when any active audio streams are open, change `Multimedia settings -> When sharing media` settings of your current Windows powerplan to `Allow the computer to enter away mode` or `Allow the computer to sleep`
+
 #### Lively keeps crashing on start/performance overlay visible?
 Do you have any fps overlay software like Rivatuner statistics server(RTSS) from msi afterburner or equivalent on system? 
 
@@ -39,13 +42,10 @@ If yes then add reduce the detection in RTSS to low, if that does not work then 
 #### Windows protected your pc (Smart screen warning)?
 Click **More info** -> **run anyway**
 
-#### Video wallpapers (Example: Eternal Light) not working?
+#### Video wallpapers not working?
 If your Windows version is N/KN additional codec installation is required: https://www.codecguide.com/windows_media_codecs.htm
 
 Otherwise create a bug report.
-
-#### Screensaver/Display-sleep not working?
-Make sure selected videoplayer is mpv.
 
 #### Laptops/systems with multiple gpu?
 Windows by default may use the igpu/weaker gpu instead of the main gpu.
