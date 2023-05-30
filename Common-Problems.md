@@ -30,6 +30,13 @@ https://www.autohotkey.com/boards/viewtopic.php?t=62266
 #### Display sleep/screensaver not working?
 Windows by default does not sleep when any active audio streams are open, change `Multimedia settings -> When sharing media` settings of your current Windows powerplan to `Allow the computer to enter away mode` or `Allow the computer to sleep`
 
+You can also disable audio for video wallpapers by creating file
+mpv.conf:
+```
+--aid=no
+```
+in configuration folder: https://github.com/rocksdanister/lively/wiki/Video-Guide#mpv
+
 #### Lively keeps crashing on start/performance overlay visible?
 Do you have any fps overlay software like Rivatuner statistics server(RTSS) from msi afterburner or equivalent on system? 
 
