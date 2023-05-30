@@ -30,8 +30,8 @@ https://www.autohotkey.com/boards/viewtopic.php?t=62266
 #### Display sleep/screensaver not working?
 Windows by default does not sleep when any active audio streams are open, change `Multimedia settings -> When sharing media` settings of your current Windows powerplan to `Allow the computer to enter away mode` or `Allow the computer to sleep`
 
-You can also disable audio for video wallpapers by creating file
-mpv.conf:
+If that does not work, for video wallpapers you can try disabling audio by creating
+`mpv.conf` file:
 ```
 --aid=no
 ```
