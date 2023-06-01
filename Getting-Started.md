@@ -52,4 +52,4 @@ In some older versions of Windows for live wallpapers to work user will need to 
 High contrast mode in windows disables certain visual features, all features of Lively may not function properly in this mode.
 
 ## Learn more
-Visit [documentation](https://github.com/rocksdanister/lively/wiki) to learn more.
+Visit [home](https://github.com/rocksdanister/lively/wiki) to learn more.
