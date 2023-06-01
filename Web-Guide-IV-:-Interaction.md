@@ -173,7 +173,7 @@ Note:
 #### Color Picker
 <img width="278" alt="color-picker" src="https://github.com/rocksdanister/lively/assets/17554161/8f67d1b0-c3a9-41f1-91b7-d13f9d5e6d39">
 
-> **Returns**: hex color string starting with #
+> **Returns**: hex color string in format #RRGGBB
 ```json
  {
   "overlayColor": {
