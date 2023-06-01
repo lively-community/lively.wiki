@@ -3,7 +3,6 @@
 
 Lively can play animated gifs as system wallpaper.
 
-#### Note
 Regular picture files (jpeg, png ...) are also supported so that you can manage all your wallpapers in one place!
 
 ### Gif Player Setup
@@ -18,7 +17,7 @@ In settings player can be changed.
 #### Mpv
 This is the default and recommended player; uses the official mpv player build.
 
-**Integer scaling** is used for improved wallpaper sharpness.
+[Integer/Nearest-neighbor interpolation](https://en.wikipedia.org/wiki/Image_scaling#Algorithms) is used for improved GIF sharpness.
 
 #### Win10
 Uses native Windows image control.
