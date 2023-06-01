@@ -10,8 +10,8 @@
   * [Color Picker](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#color-picker)
   * [Checkbox](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#checkbox)
   * [Label](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#label)
-* [JSON Schema](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#json-schema)
 * [Video Player](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#video-player)
+* [JSON Schema](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#json-schema)
 
 ## Mouse & Keyboard
 By default only mouse input is enabled for wallpaper, keyboard can be enabled by:
@@ -210,9 +210,6 @@ Note:
 }
 ```
 
-#### JSON Schema
-JSON Schema for _Lively Properties_ can be found [here](https://github.com/rocksdanister/lively/tree/core-separation/schemas) and [Schema Store](https://www.schemastore.org/json/)
-
 #### Video Player
 Default _Lively Properties_ is used if user defined one is not present in the wallpaper media folder.
 
@@ -274,3 +271,6 @@ Default _Lively Properties_ is used if user defined one is not present in the wa
   }
 }
 ```
+
+#### JSON Schema
+JSON Schema for _Lively Properties_ can be found [here](https://github.com/rocksdanister/lively/tree/core-separation/schemas) and [Schema Store](https://www.schemastore.org/json/)
