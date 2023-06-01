@@ -7,6 +7,7 @@
 > Once started to open or quit Lively right-click the tray-icon.
 
 ## System Requirement
+The minimum hardware required to run Lively is as follows
 * OS: Windows 10 1903 or above (Installer) / Windows 10 1803 or above (Windows store)
 * Processor: Intel i3 or equivalent
 * Memory: 4096 MB RAM 
