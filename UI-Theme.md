@@ -5,7 +5,7 @@ Lively interface can be customised using themes.
 Windows _Transparency effects_ is required for themes to work completely:
 > Press the Windows Key + R, type in ms-settings:colors and press Enter. Locate Transparency effects and turn it ON.
 
-<img width="647" src="https://github.com/rocksdanister/lively/assets/17554161/590ab6fe-58a7-4a3c-a944-77c804172a2f">
+<img width="647" src="https://github.com/rocksdanister/lively/assets/17554161/1997d65f-f3bc-4705-9be2-eb09929cafa3">
 
 ## Theme settings
 #### Default
