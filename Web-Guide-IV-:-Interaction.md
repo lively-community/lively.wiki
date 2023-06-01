@@ -213,7 +213,7 @@ Note:
 JSON Schema for _Lively Properties_ can be found [here](https://github.com/rocksdanister/lively/tree/core-separation/schemas) and [Schema Store](https://www.schemastore.org/json/)
 
 #### Mpv player
-**Default LivelyProperty** is used if no user defined one is present in the wallpaper media folder:
+Default _Lively Properties_ is used if user defined one is not present in the wallpaper media folder:
 
 ```json
 {
