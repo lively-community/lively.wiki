@@ -35,7 +35,7 @@ Wallpapers and settings are stored in Local AppData depending on the distributio
 
 `%LocalAppData%\Packages\12030rocksdanister.LivelyWallpaper_97hta09mmv6hy\LocalCache\Local\Lively Wallpaper`
 
-<img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/7bf29955-c781-4485-96c3-a7b901616fb5">
+<img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/5926d9c6-c59c-410a-9972-a025c02ef651">
 
 _Wallpaper install location can be changed in Lively settings._
 
