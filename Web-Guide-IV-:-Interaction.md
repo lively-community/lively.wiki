@@ -38,10 +38,9 @@ Recommended and persistent way to interact with webpage wallpapers is via Lively
 * Officially supported and updated through Lively.
 
 #### To set it up:
-1. Make sure installed version of Lively is **v0.8** or above.
-2. Create **LivelyProperties.json** text file in wallpaper location, lively will generate menu's based on this file.
-3. In the webpage write `livelyPropertyListener(name, val)` event function, this will be called everytime user interacts with the menu.
-4. Once wallpaper is launched right-click it in gallery and select `Customise`
+1. Create **LivelyProperties.json** text file in wallpaper location, lively will generate menu's based on this file.
+2. In the webpage write `livelyPropertyListener(name, val)` event function, this will be called everytime user interacts with the menu.
+3. Once wallpaper is launched right-click it in gallery and select `Customise`
 
 Example:
 ```json
