@@ -16,13 +16,13 @@
  
 Check the [Performance](https://github.com/rocksdanister/lively/wiki/Performance) page for additional information.
 ## Setup
-Default installation of lively does not require administrator rights (recommended). 
+For installer version of Lively [.NET Core 6 x86 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.9-windows-x86-installer) and [Visual C++ Redistributable](https://aka.ms/vs/16/release/vc_redist.x86.exe) are required to be installed on the host system.
 
-[.NET Core 6 x86 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.9-windows-x86-installer) and [Visual C++ Redistributable](https://aka.ms/vs/16/release/vc_redist.x86.exe) are required to be installed for installer version. 
+(Installer handles this, just follow the setup guide.)
 
-(Lively installer handles this, just follow the setup guide.)
+For Microsoft store version of Lively no additional setup is required, to learn the difference between distributions [click here.](https://github.com/rocksdanister/lively/wiki/Differences-Between-Distributions)
 
-Wallpapers and lively settings are stored in Local Appdata depending on:
+Wallpapers and settings are stored in Local AppData depending on the distribution:
 
 #### Installer
 
