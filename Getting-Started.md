@@ -21,6 +21,8 @@ For installer version of Lively [.NET Core 6 x86 Desktop Runtime](https://dotnet
 
 For Microsoft store version of Lively no additional setup is required, [click here](https://github.com/rocksdanister/lively/wiki/Differences-Between-Distributions) to learn the difference between distributions.
 
+### Data
+
 Wallpapers and settings are stored in Local AppData depending on the distribution:
 
 #### Installer
