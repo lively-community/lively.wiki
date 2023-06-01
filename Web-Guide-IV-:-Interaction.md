@@ -11,6 +11,7 @@
   * [Checkbox](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#checkbox)
   * [Label](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#label)
 * [JSON Schema](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#json-schema)
+* [Mpv Player](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#mpv-player)
 
 ## Mouse & Keyboard
 By default only mouse input is enabled for wallpaper, keyboard can be enabled by:
@@ -212,7 +213,7 @@ Note:
 #### JSON Schema
 JSON Schema for _Lively Properties_ can be found [here](https://github.com/rocksdanister/lively/tree/core-separation/schemas) and [Schema Store](https://www.schemastore.org/json/)
 
-#### Mpv player
+#### Mpv Player
 Default _Lively Properties_ is used if user defined one is not present in the wallpaper media folder:
 
 ```json
