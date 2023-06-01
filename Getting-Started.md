@@ -37,8 +37,9 @@ Wallpapers and settings are stored in Local AppData depending on the distributio
 
 _(Wallpaper install location can be changed in Lively settings.)_
 
-When uninstalling user will be prompted whether to delete this folder.
-(Microsoft Store version will automatically remove this without any prompt.)
+For installer when uninstalling user will be prompted whether to delete this folder.
+
+For Microsoft Store version the data will be automatically removed without any prompt.
 
 ### Windows settings (optional)
 In some older versions of Windows for live wallpapers to work user will need to modify Windows settings as follows:
