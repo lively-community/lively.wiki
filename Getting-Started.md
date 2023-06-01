@@ -1,13 +1,13 @@
 <img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/3ec1f901-77ec-4132-94f9-1ea41ca02d6e">
 
-> Main page layout.
+_Main page layout._
 
 <img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/afbd3130-b975-48d9-858a-a33ec0024d1a">
 
-> Once started to open or quit Lively right-click the tray-icon.
+_Once started to open or quit Lively right-click the tray-icon._
 
 ## System Requirement
-The minimum hardware required to run Lively is as follows
+The minimum hardware required to run Lively is as follows:
 * OS: Windows 10 1903 or above (Installer) / Windows 10 1803 or above (Windows store)
 * Processor: Intel i3 or equivalent
 * Memory: 4096 MB RAM 
@@ -41,6 +41,7 @@ When uninstalling user will be prompted whether to delete this folder.
 (Microsoft Store version will automatically remove this without any prompt.)
 
 ### Windows settings (optional)
+In some older versions of Windows for live wallpapers to work user will need to modify Windows settings as follows:
 1. Press the Win + R keys to open Run, type SystemPropertiesPerformance.exe into Run, click on "OK" to open Performance Options.
 2. Enable/Check "Animate controls and elements inside windows" (If already checked, then uncheck and check.) & Apply.
 3. Click "Apply" then press "OK" to close the window.
@@ -49,3 +50,6 @@ When uninstalling user will be prompted whether to delete this folder.
 
 ### High Contrast Mode
 High contrast mode in windows disables certain visual features, all features of Lively may not function properly in this mode.
+
+## Learn more
+Visit [documentation](https://github.com/rocksdanister/lively/wiki) to learn more.
