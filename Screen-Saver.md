@@ -18,6 +18,8 @@ Lively screensavers can be setup in several ways, follow any one of the followin
 5. Configure it - set the time out and enjoy! (Only supports running current wallpaper are screensaver right now.)
 6. Reopen the Active Wallpaper dialog to see update.
 
+<img width="450" src="https://github.com/rocksdanister/lively/assets/17554161/b2d8f31b-ee0e-48ad-bcbf-c50fb6fc66fc">
+
 **Note**
 
 Some third party Anti-Virus software may flag the file, it is [False-Positive.](https://github.com/rocksdanister/lively/discussions/1504)
