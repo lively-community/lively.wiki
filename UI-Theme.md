@@ -1,9 +1,11 @@
-<img width="647" alt="Screenshot 2023-05-20 144253" src="https://github.com/rocksdanister/lively/assets/17554161/a1417581-5aab-4840-870b-754071bb5a84">
+<img width="647" src="https://github.com/rocksdanister/lively/assets/17554161/a1417581-5aab-4840-870b-754071bb5a84">
 
 Lively interface can be customised using themes.
 #### Note
 Windows _Transparency effects_ is required for themes to work completely:
 > Press the Windows Key + R, type in ms-settings:colors and press Enter. Locate Transparency effects and turn it ON.
+
+<img width="647" src="https://github.com/rocksdanister/lively/assets/17554161/590ab6fe-58a7-4a3c-a944-77c804172a2f">
 
 ## Theme settings
 #### Default
