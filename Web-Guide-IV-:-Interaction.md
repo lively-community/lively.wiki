@@ -210,7 +210,7 @@ Note:
 }
 ```
 
-#### Video Player
+### Video Player
 Default _Lively Properties_ is used if user defined one is not present in the wallpaper media folder.
 
 ```json
@@ -272,5 +272,5 @@ Default _Lively Properties_ is used if user defined one is not present in the wa
 }
 ```
 
-#### JSON Schema
+### JSON Schema
 JSON Schema for _Lively Properties_ can be found [here](https://github.com/rocksdanister/lively/tree/core-separation/schemas) and [Schema Store](https://www.schemastore.org/json/)
