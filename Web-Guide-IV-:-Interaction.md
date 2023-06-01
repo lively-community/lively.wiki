@@ -211,3 +211,65 @@ Note:
 
 #### JSON Schema
 JSON Schema for _Lively Properties_ can be found [here](https://github.com/rocksdanister/lively/tree/core-separation/schemas) and [Schema Store](https://www.schemastore.org/json/)
+
+#### Mpv player
+**Default LivelyProperty** is used if no user defined one is present in the wallpaper media folder:
+
+```json
+{
+  "saturation": {
+    "max": 100,
+    "min": -100,
+    "tick": 200,
+    "text": "Saturation",
+    "type": "slider",
+    "value": 0
+  },
+   "hue": {
+    "max": 100,
+    "min": -100,
+    "tick": 200,
+    "text": "Hue",
+    "type": "slider",
+    "value": 0
+  },
+  "brightness": {
+    "max": 100,
+    "min": -100,
+    "tick": 200,
+    "text": "Brightness",
+    "type": "slider",
+    "value": 0
+  },
+   "contrast": {
+    "max": 100,
+    "min": -100,
+    "tick": 200,
+    "text": "Contrast",
+    "type": "slider",
+    "value": 0
+  },
+  "gamma": {
+    "max": 100,
+    "min": -100,
+    "tick": 200,
+    "text": "Gamma",
+    "type": "slider",
+    "value": 0
+  },
+   "speed": {
+    "max": 5,
+    "min": 0.25,
+    "tick": 10,
+    "step": 0.01,
+    "text": "Speed",
+    "type": "slider",
+    "value": 1
+  },
+   "mute": {
+    "type": "checkbox",
+    "value": false,
+    "text": "Mute"
+  }
+}
+```
