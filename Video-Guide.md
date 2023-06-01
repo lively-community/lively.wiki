@@ -29,67 +29,6 @@ and follow the [manual](https://mpv.io/manual/master/) for mpv commands.
 
 It is also possible to implement [Lively Properties](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction) with mpv commands for real-time customization. 
 
-**Default LivelyProperty** is used if no user defined one is present in the wallpaper media folder:
-
-```json
-{
-  "saturation": {
-    "max": 100,
-    "min": -100,
-    "tick": 200,
-    "text": "Saturation",
-    "type": "slider",
-    "value": 0
-  },
-   "hue": {
-    "max": 100,
-    "min": -100,
-    "tick": 200,
-    "text": "Hue",
-    "type": "slider",
-    "value": 0
-  },
-  "brightness": {
-    "max": 100,
-    "min": -100,
-    "tick": 200,
-    "text": "Brightness",
-    "type": "slider",
-    "value": 0
-  },
-   "contrast": {
-    "max": 100,
-    "min": -100,
-    "tick": 200,
-    "text": "Contrast",
-    "type": "slider",
-    "value": 0
-  },
-  "gamma": {
-    "max": 100,
-    "min": -100,
-    "tick": 200,
-    "text": "Gamma",
-    "type": "slider",
-    "value": 0
-  },
-   "speed": {
-    "max": 5,
-    "min": 0.25,
-    "tick": 10,
-    "step": 0.01,
-    "text": "Speed",
-    "type": "slider",
-    "value": 1
-  },
-   "mute": {
-    "type": "checkbox",
-    "value": false,
-    "text": "Mute"
-  }
-}
-```
-
 #### Vlc
 Uses official vlc player build.
 
