@@ -35,7 +35,7 @@ Wallpapers and settings are stored in Local AppData depending on the distributio
 
 `%LocalAppData%\Packages\12030rocksdanister.LivelyWallpaper_97hta09mmv6hy\LocalCache\Local\Lively Wallpaper`
 
-<img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/bf0b43a7-ddb0-49de-be54-0ac0d99d25b3">
+<img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/7bf29955-c781-4485-96c3-a7b901616fb5">
 
 _Wallpaper install location can be changed in Lively settings._
 
@@ -49,7 +49,7 @@ In some older versions of Windows for live wallpapers to work user will need to 
 2. Enable/Check "Animate controls and elements inside windows" (If already checked, then uncheck and check.) & Apply.
 3. Click "Apply" then press "OK" to close the window.
 
-<img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/7bf29955-c781-4485-96c3-a7b901616fb5">
+<img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/0d2f72d6-72fd-4b27-8db1-c47b4d11d866">
 
 ### High Contrast Mode
 High contrast mode in windows disables certain visual features, all features of Lively may not function properly in this mode.
