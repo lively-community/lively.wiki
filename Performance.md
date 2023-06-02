@@ -1,4 +1,4 @@
-### What kind of system do I need to run lively?
+### How much resources does a wallpaper need?
 Lively application and wallpapers are two separate things.
 
 Lively comes with a video player and web browser - the wallpapers are basically videos and websites.
