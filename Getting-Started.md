@@ -25,7 +25,7 @@ For Microsoft store version of Lively no additional setup is required, to learn 
 
 ### Storage
 
-Wallpapers and settings are stored in Local AppData depending on the distribution:
+Wallpapers and settings are stored for each user based on the distribution:
 
 #### Installer
 
