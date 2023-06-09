@@ -37,7 +37,7 @@ Wallpapers and settings are stored for each user based on the distribution:
 
 `%LocalAppData%\Packages\12030rocksdanister.LivelyWallpaper_97hta09mmv6hy\LocalCache\Local\Lively Wallpaper`
 
-For installer when uninstalling user will be prompted whether to delete this folder.
+For installer version when uninstalling user will be prompted whether to delete this folder.
 
 For Microsoft Store version the data will be automatically removed without any prompt.
 
