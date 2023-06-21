@@ -1,6 +1,6 @@
 <img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/f01580a3-ea70-4afa-8164-a08a073dcc52">
 
-Lively leverages Machine Learning(ML) to create dynamic wallpapers.
+Lively leverages Machine Learning(ML) inference to create dynamic wallpapers.
 
 ## Types of ML operation
 #### Depth Wallpaper
