@@ -50,6 +50,7 @@ Example:
     "min": 0,
     "text": "Property 1",
     "type": "slider",
+    "help": "This is a tooltip",
     "value": 43 
   },
   "color1Class": {
@@ -101,6 +102,7 @@ LivelyProperties.json
     "step": 0.01,
     "text": "Intensity",
     "type": "slider",
+    "help": "Control the intensity of Rain",
     "value": 43
   }
 }
