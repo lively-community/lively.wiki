@@ -1,5 +1,6 @@
+<img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/f01580a3-ea70-4afa-8164-a08a073dcc52">
 
-## FAQ
+## Frequently Asked Questions (FAQ)
 #### Q. Download failed, what do I do?
 First Verify that internet is working. The ML files are hosted on github, some locations or network maybe blocking them.
 
@@ -20,3 +21,5 @@ Microsoft Store
 Depth wallpaper : `Midas`
 
 Create directory if it does not exist.
+
+#### Q. How is the depth generated, can I modify the depth wallpaper?
