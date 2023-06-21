@@ -39,7 +39,7 @@ Depth information or Depth Map is generated on the fly when creating the wallpap
 
 Based on this information the image pixels are shifted more when closer and less when further, Lively leverages GPU shaders to achieve this in a performant manner.
 
-The generated wallpaper is a webpage template:
+The generated wallpaper is a based on this webpage template:
 
 https://github.com/rocksdanister/depthmap-wallpaper
 
