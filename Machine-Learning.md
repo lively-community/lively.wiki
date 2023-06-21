@@ -8,7 +8,7 @@ Lively leverages Machine Learning(ML) to create dynamic wallpapers.
 
 Predict depth(distance from camera) of any 2D image and generate a 3D like parallax effect.
 
-_More coming soon_
+_More coming soon.._
 
 ## Frequently Asked Questions (FAQ)
 #### Q. Download failed, what do I do?
