@@ -20,10 +20,10 @@ https://github.com/rocksdanister/lively-ml-models/releases
 
 Depending on your Lively setup and the machine learning category the file(s) needs to be copied to: 
 
-Installer
+##### Installer
 `C:\Users\<UserName>\AppData\Local\Lively Wallpaper\ML\<ModelName>\`
 
-Microsoft Store
+##### Microsoft Store
 `%LocalAppData%\Packages\12030rocksdanister.LivelyWallpaper_97hta09mmv6hy\LocalCache\Local\Lively Wallpaper\ML\<ModelName>\`
 
 Where `<ModelName> ` are the following:
