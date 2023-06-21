@@ -1,5 +1,15 @@
 <img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/f01580a3-ea70-4afa-8164-a08a073dcc52">
 
+Lively leverages Machine Learning(ML) to create dynamic wallpapers.
+
+## Types of ML operation
+#### Depth Wallpaper
+<img width="250" src="https://github.com/rocksdanister/lively/assets/17554161/af94a337-77d8-4b0f-a1f6-874caf036479">
+
+Predict depth(distance from camera) of any 2D image and generate a 3D like parallax effect.
+
+_More coming soon_
+
 ## Frequently Asked Questions (FAQ)
 #### Q. Download failed, what do I do?
 First Verify that internet is working. The ML files are hosted on github, some locations or network maybe blocking them.
@@ -16,10 +26,21 @@ Installer
 Microsoft Store
 `%LocalAppData%\Packages\12030rocksdanister.LivelyWallpaper_97hta09mmv6hy\LocalCache\Local\Lively Wallpaper\ML\<ModelName>\`
 
-`<ModelName> `
+Where `<ModelName> ` are the following:
 
 Depth wallpaper : `Midas`
 
 Create directory if it does not exist.
 
-#### Q. How is the depth generated, can I modify the depth wallpaper?
+#### Q. How does Depth Wallpaper work, can I modify the it?
+Depth information or Depth Map is generated on the fly when creating the wallpaper. Depth Map shows the distance of object from the camera, in the following example darker region is further away from the camera and brighter near.
+
+<img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/ab64bf01-d839-4fd7-9896-45f4085eeb4f">
+
+Based on this information the image pixels are shifted more when closer and less when further. 
+
+Lively leverages GPU shaders to achieve this in a performant manner, the generated wallpaper is a webpage template:
+
+https://github.com/rocksdanister/depthmap-wallpaper
+
+This can be further modified by the user.
