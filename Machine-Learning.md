@@ -45,4 +45,4 @@ The generated wallpaper is a based on this webpage template:
 
 https://github.com/rocksdanister/depthmap-wallpaper
 
-This can be further modified by the user.
+As it is a standard webpage this can be further enhanced by users, for example add a visualizer using [Lively System API](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data)
