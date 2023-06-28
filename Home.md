@@ -11,6 +11,7 @@
   * [System Data][web_sysinfo]
   * [Web Video][web_video]
   * [Shader][web_shader]
+* [Machine Learning] [ml]
 * [Theme][theme]
 * [Screen Saver][screen_saver]
 * [Performance][perf]
@@ -47,3 +48,4 @@
 [app-wallpaper]: https://github.com/rocksdanister/lively/wiki/Application-Wallpaper
 [wp_tut]: https://github.com/rocksdanister/lively/wiki/Wallpaper-Tutorials
 [vid_tut]: https://github.com/rocksdanister/lively/wiki/Video-Tutorials
+[ml]: https://github.com/rocksdanister/lively/wiki/Machine-Learning
