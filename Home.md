@@ -11,7 +11,7 @@
   * [System Data][web_sysinfo]
   * [Web Video][web_video]
   * [Shader][web_shader]
-* [Machine Learning] [ml]
+* [Machine Learning][ml]
 * [Theme][theme]
 * [Screen Saver][screen_saver]
 * [Performance][perf]
