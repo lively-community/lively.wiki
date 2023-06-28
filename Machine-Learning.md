@@ -12,7 +12,7 @@ _More coming soon.._
 
 ## Frequently Asked Questions (FAQ)
 #### Q. Download failed, what do I do?
-First Verify that internet is working and try again. The files are hosted on github, some locations or network maybe blocking them.
+First verify that internet is working and try again. The files are hosted on github, some locations or network maybe blocking them.
 
 You can download the files directly from the browser by following the link:
  
