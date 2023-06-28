@@ -41,7 +41,7 @@ Based on this information the image pixels are shifted more when closer and less
 
 Lively leverages GPU shaders to shift the pixels for performance.
 
-The generated wallpaper is a based on this webpage template:
+The generated wallpaper is a based on this project template:
 
 https://github.com/rocksdanister/depthmap-wallpaper
 
