@@ -11,11 +11,12 @@
   * [System Data][web_sysinfo]
   * [Web Video][web_video]
   * [Shader][web_shader]
-* [Theme][theme]
+* [Machine Learning][ml]
 * [Screen Saver][screen_saver]
 * [Performance][perf]
 * [Command Line Controls][cmd]
 * [Taskbar Customization][_taskbar]
+* [Theme][theme]
 * [Differences Between Distributions][dist_diff]
 * [Common Problems][problems]
 * [Building][build]
@@ -47,3 +48,4 @@
 [app-wallpaper]: https://github.com/rocksdanister/lively/wiki/Application-Wallpaper
 [wp_tut]: https://github.com/rocksdanister/lively/wiki/Wallpaper-Tutorials
 [vid_tut]: https://github.com/rocksdanister/lively/wiki/Video-Tutorials
+[ml]: https://github.com/rocksdanister/lively/wiki/Machine-Learning
