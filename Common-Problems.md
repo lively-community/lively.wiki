@@ -13,8 +13,17 @@ Microsoft store:
  
 Share the file(s) along with more information by creating a [new Issue](https://github.com/rocksdanister/lively/issues) if its a problem or [discussion](https://github.com/rocksdanister/lively/discussions) if its a question.
 
+### Music wallpapers don't show albumart or track information?
+The music player needs to support this and show up in Windows volume control.
+
+For example in Spotify the following enable `show desktop overlay when media keys are used`
+
+Check for player compatibility:
+
+https://github.com/ModernFlyouts-Community/ModernFlyouts/blob/main/docs/GSMTC-Support-And-Popular-Apps.md
+
 #### When trying to open the program I get .Net Core required message?
-Install [.NET Core 6 x86 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.9-windows-x86-installer)
+Install [.NET Core 7 x86 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-7.0.8-windows-x86-installer)
 
 #### WallpaperNotFoundException/File not found message when selecting wallpaper?
 Unless its a `Lively .zip` file Lively only remembers the location of the wallpaper file; the original file may have been moved or deleted. Do not use temporary location such as Downloads folder to store the files.
