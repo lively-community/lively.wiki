@@ -1,5 +1,3 @@
-<img src="https://github.com/rocksdanister/lively/blob/core-separation/resources/wallpaper_html.gif" width="450" height="250"/>
-
 Lively supports webpages as wallpaper.
 
 Everything that works in browser will work in additional to Lively API for enhancements.
