@@ -19,7 +19,7 @@ The minimum hardware required to run Lively is as follows:
  
 Check the [Performance](https://github.com/rocksdanister/lively/wiki/Performance) page for additional information.
 
-For installer version of Lively [.NET Core 6 x86 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-6.0.9-windows-x86-installer) and [Visual C++ Redistributable](https://aka.ms/vs/16/release/vc_redist.x86.exe) are required to be installed on the host system. Installer will handles this, follow the instructions during installation.
+For installer version of Lively [.NET Core 7 x86 Desktop Runtime](Install [.NET Core 7 x86 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-7.0.8-windows-x86-installer)) and [Visual C++ Redistributable](https://aka.ms/vs/16/release/vc_redist.x86.exe) are required to be installed on the host system. Installer will handles this, follow the instructions during installation.
 
 For Microsoft store version of Lively no additional setup is required, to learn the difference between distributions [click here.](https://github.com/rocksdanister/lively/wiki/Differences-Between-Distributions)
 
