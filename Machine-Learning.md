@@ -1,10 +1,8 @@
-<img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/f01580a3-ea70-4afa-8164-a08a073dcc52">
-
 Lively can leverage Machine Learning(ML) inferencing to create dynamic wallpapers.
 
 ## Types of ML operation
 #### Depth Wallpaper
-<img width="250" src="https://raw.githubusercontent.com/rocksdanister/lively/core-separation/resources/wallpaper_depth.gif">
+<img width="350" src="https://raw.githubusercontent.com/rocksdanister/lively/core-separation/resources/wallpaper_depth.gif">
 
 Predict depth(distance from camera) of any 2D image and generate a 3D like parallax effect.
 
