@@ -13,7 +13,7 @@ Microsoft store:
  
 Share the file(s) along with more information by creating a [new Issue](https://github.com/rocksdanister/lively/issues) if its a problem or [discussion](https://github.com/rocksdanister/lively/discussions) if its a question.
 
-### Music wallpapers don't show albumart or track information?
+#### Music wallpapers don't show albumart or track information?
 The music player needs to support the feature and the track information should show up in Windows volume control.
 
 For example in Spotify the following enable `show desktop overlay when media keys are used`
