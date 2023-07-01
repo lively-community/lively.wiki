@@ -2,6 +2,9 @@
 #### Shadertoy.com shader port with interaction
 https://github.com/rocksdanister/shadertoy-heartfelt
 
+#### Weather fetching
+https://github.com/Gabrz/lively-alve
+
 #### Lively audio visualizer API demo
 https://github.com/rocksdanister/audio-visualizer-wallpaper
 
