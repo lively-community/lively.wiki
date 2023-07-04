@@ -21,3 +21,6 @@ This is the default and recommended player; uses the official mpv player build.
 Uses native Windows image control.
 
 (Still under development.)
+
+## Note
+For best performance GPU decode (dedicated video hardware) is used to render the video, if you experience any stability issues then turn this feature off.
