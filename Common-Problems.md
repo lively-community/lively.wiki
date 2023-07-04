@@ -60,7 +60,9 @@ Click **More info** -> **run anyway**
 #### Video wallpapers not working?
 If your Windows version is N/KN additional codec installation is required: https://www.codecguide.com/windows_media_codecs.htm
 
-Otherwise create a bug report.
+For best performance GPU decode (dedicated video hardware) is used to render the wallpaper, if you experience any stability issues then turn this feature off: https://github.com/rocksdanister/lively/wiki/Video-Guide
+
+If the issue persists create a bug report.
 
 #### Laptops/systems with multiple gpu?
 Windows by default may use the igpu/weaker gpu instead of the main gpu.
