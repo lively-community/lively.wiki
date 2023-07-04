@@ -39,5 +39,5 @@ Download latest [release](https://github.com/rocksdanister/lively/releases/downl
 
 In Settings select Wallpaper -> Video player -> wmf
 
-### Note
+## Note
 For best performance GPU decode (dedicated video hardware) is used to render the video, if you experience any stability issues then turn this feature off.
