@@ -142,7 +142,7 @@ Event is called each time a key is pressed.
 }
 ```
 #### Folder Dropdown
-<img width="278" alt="folder-dropdown" src="https://github.com/rocksdanister/lively/assets/17554161/46dce3b9-acdc-4270-893e-e07949d78470">
+<img width="278" alt="folder-dropdown" src="https://github.com/rocksdanister/lively/assets/17554161/2979f520-c128-484b-9cf4-178e8e22551d">
 
 Scans the given folder & populate the dropdown list automatically; has an optional FileDialog for adding more files.
 > **Returns**:  Relative file location if file exists, null otherwise.
@@ -172,7 +172,7 @@ Note:
 }
 ```
 #### Color Picker
-<img width="278" alt="color-picker" src="https://github.com/rocksdanister/lively/assets/17554161/8f67d1b0-c3a9-41f1-91b7-d13f9d5e6d39">
+<img width="278" alt="color-picker" src="https://github.com/rocksdanister/lively/assets/17554161/e629b0d6-bd16-4def-bdca-144c94cc587a">
 
 > **Returns**: hex color string in format #RRGGBB
 ```json
