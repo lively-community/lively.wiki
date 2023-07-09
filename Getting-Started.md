@@ -8,6 +8,8 @@ _Once started to open or quit Lively right-click the tray-icon._
 
 <img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/f1894ab8-c70e-4b17-ae15-0af2dca37e17">
 
+_Personalize wallpaper._
+
 ## Setup
 
 ### System Requirement
