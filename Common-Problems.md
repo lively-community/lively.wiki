@@ -16,9 +16,9 @@ Share the file(s) along with more information by creating a [new Issue](https://
 #### Music wallpapers don't show albumart or track information?
 The music player needs to support the feature and the track information should show up in Windows volume control.
 
-For example in Spotify the following enable `show desktop overlay when media keys are used`
+For example in Spotify the following setting needs to be turned on: `show desktop overlay when media keys are used`
 
-Check for player compatibility:
+Some players will require additional plugin, check for player compatibility:
 
 https://github.com/ModernFlyouts-Community/ModernFlyouts/blob/main/docs/GSMTC-Support-And-Popular-Apps.md
 
