@@ -1,7 +1,7 @@
 #### Having a problem, how do I get help / How to retrieve log files?
-<img width="203" alt="image" src="https://github.com/rocksdanister/lively/assets/17554161/11cce3cb-dc20-4f3e-a3ab-7897fe67ab5f">
-
 Right-click tray-icon -> Report Bug -> Create log report file.
+
+<img width="203" alt="image" src="https://github.com/rocksdanister/lively/assets/17554161/11cce3cb-dc20-4f3e-a3ab-7897fe67ab5f">
 
 Share the file along with more information by creating a [new Issue](https://github.com/rocksdanister/lively/issues) if its a problem or [discussion](https://github.com/rocksdanister/lively/discussions) if its a question.
 
