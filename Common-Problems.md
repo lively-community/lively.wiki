@@ -1,4 +1,6 @@
 #### Having a problem, how do I get help / How to retrieve log files?
+<img width="203" alt="image" src="https://github.com/rocksdanister/lively/assets/17554161/11cce3cb-dc20-4f3e-a3ab-7897fe67ab5f">
+
 Right-click tray-icon -> Report Bug -> Create log report file.
 
 or alternatively open logs folder in Lively's data folder:
