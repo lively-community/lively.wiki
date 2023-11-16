@@ -47,7 +47,7 @@ Most class libraries use .NET Standard 2.0 for compatibility.
 Some plugins may use .NET Framework 4.7.2 to reduce build size.
 
 ### Create wallpaper plugin
-Implement [IWallpaper](https://github.com/rocksdanister/lively/blob/core-separation/src/Lively/Lively/Core/IWallpaper.cs) and add it to [Wallpaper Factory.](https://github.com/rocksdanister/lively/blob/core-separation/src/Lively/Lively/Factories/WallpaperFactory.cs)
+Implement [IWallpaper](https://github.com/rocksdanister/lively/blob/core-separation/src/Lively/Lively/Core/IWallpaper.cs) and add it to [IWallpaperPluginFactory.](https://github.com/rocksdanister/lively/blob/core-separation/src/Lively/Lively/Factories/IWallpaperPluginFactory.cs)
 
 ### Debugging
 TODO
