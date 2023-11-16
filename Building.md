@@ -42,7 +42,7 @@ Lively's own wallpaper plugin programs are designed to close themselves in the e
 
 Lively and WinUI project use .NET 7 or latest.
 
-All class libraries use .NET Standard 2.0 for compatibility.
+Most class libraries use .NET Standard 2.0 for compatibility.
 
 Some plugins may use .NET Framework 4.7.2 to reduce build size.
 
