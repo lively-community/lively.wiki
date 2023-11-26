@@ -33,7 +33,7 @@ For example the wallpaper audio can by muted by running the following commands
 
 without PATH variable:
 
-`<install_location>\livelywpf.exe app --volume 0`
+`<install_location>\lively.exe app --volume 0`
 
 with PATH variable and command utility:
 
