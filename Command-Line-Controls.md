@@ -265,7 +265,7 @@ else
 ```
 
 ### Wallpaper shuffle
-Sets a random wallpaper from `wallpapers.txt` file.
+Sets a random wallpaper by creating `wallpapers.txt` file alongside ahk script.
 
 ```ahk
 ; Create the array, initially empty:
