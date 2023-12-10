@@ -1,4 +1,4 @@
-Default browser plugin does not support x264 codec due to licensing, only vp8/9 supported.
+CefSharp browser plugin does not support x264 codec due to licensing, only vp8/9 supported.
 
 ### Converting mp4(x264) videos to webm(vp8/9)
 1. To convert existing video files you can use third party software such as [HandBreak](https://handbrake.fr/)
