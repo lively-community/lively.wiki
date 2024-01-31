@@ -47,7 +47,7 @@ Most class libraries use .NET Standard 2.0 for compatibility.
 Some plugins may use .NET Framework 4.7.2 to reduce build size.
 
 #### External projects
-[Browser (CefSharp)](https://github.com/rocksdanister/lively-cef)
+[Browser (Lively CefSharp)](https://github.com/rocksdanister/lively-cef)
 
 [Video player (Mpv)](https://mpv.io/installation/)
 
