@@ -33,9 +33,9 @@ Wallpapers and settings are stored for each user based on the distribution:
 
 #### Installer
 
-`C:\Users\<UserName>\AppData\Local\Lively Wallpaper`
+`%LocalAppData%\Lively Wallpaper`
 
-`C:\Users\<UserName>\AppData\Local\Temp\Lively Wallpaper`
+`%LocalAppData%\Temp\Lively Wallpaper`
 
 #### Microsoft Store
 
