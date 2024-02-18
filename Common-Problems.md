@@ -31,6 +31,7 @@ https://www.autohotkey.com/boards/viewtopic.php?t=62266
 
 #### Lively does not start with Windows/ Startup is getting disabled?
 This usually happens when optimizers or tweaking software modify the registry.
+
 Try saving this as "StartupTasks.reg", merging it into the registry by double-clicking and accepting the prompt, then rebooting:
 ```
 Windows Registry Editor Version 5.00
