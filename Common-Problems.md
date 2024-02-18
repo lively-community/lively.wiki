@@ -29,6 +29,19 @@ If possible try submitting the file for analysis to your AV software directly:
 
 https://www.autohotkey.com/boards/viewtopic.php?t=62266
 
+#### Lively does not start with Windows/ Startup is getting disabled?
+This usually happens when optimizers or tweaking software modify the registry.
+Try saving this as "StartupTasks.reg", merging it into the registry by double-clicking and accepting the prompt, then rebooting:
+```
+Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System]
+"EnableFullTrustStartupTasks"=dword:00000002
+"EnableUwpStartupTasks"=dword:00000002
+"SupportFullTrustStartupTasks"=dword:00000001
+"SupportUwpStartupTasks"=dword:00000001
+```
+
 #### Display sleep/screensaver not working?
 Windows by default does not sleep when any active audio streams are open, change `Multimedia settings -> When sharing media` settings of your current Windows powerplan to `Allow the computer to enter away mode` or `Allow the computer to sleep`
 
