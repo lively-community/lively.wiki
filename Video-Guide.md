@@ -35,7 +35,7 @@ Uses official vlc player build.
 (Still under development.)
 
 #### Windows Media Foundation (wmf)
-Download latest [release](https://github.com/rocksdanister/lively/releases/download/v2.0.6.1/lively_wmf.zip) and extract the files to `<Lively install location>\plugins\wmf` folder.
+Download latest [release](https://github.com/rocksdanister/lively/releases/download/v2.0.7.0/lively_wmf.zip) and extract the files to `<Lively install location>\plugins\wmf` folder.
 
 In Settings select Wallpaper -> Video player -> wmf
 
