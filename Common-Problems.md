@@ -8,7 +8,8 @@ Share the file along with more information by creating a [new Issue](https://git
 
 #### Desktop icons are hidden when keyboard input enabled?
 This is done to avoid accidental selection of icons when pressing keyboard, icon visibility can be toggled in Windows setting by right-clicking empty space on desktop.
-<img width="304" alt="Screenshot 2024-04-13 085147" src="https://github.com/rocksdanister/lively/assets/17554161/78e8997e-b2d8-4ca5-8d26-1dd2ddb5f08e">
+
+<img width="226" src="https://github.com/rocksdanister/lively/assets/17554161/78e8997e-b2d8-4ca5-8d26-1dd2ddb5f08e">
 
 
 #### Music wallpapers don't show albumart or track information?
