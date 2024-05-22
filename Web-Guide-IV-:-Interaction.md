@@ -199,7 +199,7 @@ Note:
 ```
 
 #### Label
-<img width="278" alt="label" src="https://github.com/rocksdanister/lively/assets/17554161/acfc6fbc-b376-4a4c-8314-f13d8114e81a">
+<img width="278" alt="label" src="https://github.com/rocksdanister/lively/assets/17554161/ce89df1e-5738-445b-b19b-41d335edc371">
 
 > **Returns**: value String.
 ```json
