@@ -112,6 +112,10 @@ Set wallpaper project to primary screen.
 
 ```setwp --file "C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\xyz"```
 
+Set wallpaper to screen 1
+
+```setwp --file "C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\xyz" --monitor 1```
+
 Set a random wallpaper from library
 
 ```setwp --file random```
