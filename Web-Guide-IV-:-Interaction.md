@@ -265,6 +265,18 @@ Default _Lively Properties_ is used if user defined one is not present in the wa
     "type": "slider",
     "value": 1
   },
+  "scaler": {
+    "type": "scalerDropdown",
+    "value": 3,
+    "text": "Choose a Fit",
+    "help": "Wallpaper scaling algorithm",
+    "items": [
+      "None",
+      "Fill",
+      "Uniform",
+      "Uniform Fill"
+    ]
+  },
    "mute": {
     "type": "checkbox",
     "value": false,
