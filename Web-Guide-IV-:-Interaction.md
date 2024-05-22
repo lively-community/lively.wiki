@@ -142,7 +142,7 @@ Event is called each time a key is pressed.
 }
 ```
 #### Folder Dropdown
-<img width="278" alt="folder-dropdown" src="https://github.com/rocksdanister/lively/assets/17554161/d45bdd02-9a96-44e2-b9cd-bc293c425e48">
+<img width="278" alt="folder-dropdown" src="https://github.com/rocksdanister/lively/assets/17554161/fbc73bad-0ae0-45d4-80db-d29fa760b48d">
 
 Scans the given folder & populate the dropdown list automatically; has an optional FileDialog for adding more files.
 > **Returns**:  Relative file location if file exists, null otherwise.
