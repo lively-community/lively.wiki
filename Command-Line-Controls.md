@@ -103,7 +103,7 @@ Show currently running wallpaper as screen saver.
 
 **file-path:** 
 - Folder path containing LivelyInfo.json project file/File path of the wallpaper file (.html, .mp4..)
-- `random` to set a random file from library as wallpaper.
+- `random` to set random wallpaper(s) from library as wallpaper.
 
 This command will auto import wallpaper outside library only if its media file.
 
@@ -116,7 +116,7 @@ Set wallpaper to screen 1
 
 ```setwp --file "C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\xyz" --monitor 1```
 
-Set a random wallpaper from library
+Set random wallpaper(s) from library
 
 ```setwp --file random```
 
