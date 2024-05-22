@@ -108,7 +108,7 @@ LivelyProperties.json
 }
 ```
 #### Textbox
-<img width="278" alt="textbox" src="https://github.com/rocksdanister/lively/assets/17554161/a7cf4feb-0c0c-455a-ad32-51ec6ac6b186">
+<img width="278" alt="textbox" src="https://github.com/rocksdanister/lively/assets/17554161/f02fb54d-326d-42d2-81a1-27bb6b37178e">
 
 > **Returns**: String.
 
