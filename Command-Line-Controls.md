@@ -101,7 +101,11 @@ Show currently running wallpaper as screen saver.
 
 **screen-id:** (optional) The screen number as seen in Lively control panel, if not given primary screen is default.
 
-**file-path:** Folder path containing LivelyInfo.json project file/File path of the wallpaper file.
+**file-path:** 
+- Folder path containing LivelyInfo.json project file/File path of the wallpaper file.
+- "random" to set a random file from library as wallpaper.
+
+This command will auto import wallpaper outside library only if its media file.
 
 ###### Example:
 Set wallpaper project to primary screen.
