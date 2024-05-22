@@ -107,7 +107,7 @@ Show currently running wallpaper as screen saver.
 
 This command will auto import wallpaper outside library only if its media file.
 
-###### Example:
+###### Examples:
 Set wallpaper project to primary screen.
 
 ```setwp --file "C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\xyz"```
