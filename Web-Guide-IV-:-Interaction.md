@@ -123,7 +123,7 @@ Event is called each time a key is pressed.
 }
 ```
 #### Dropdown
-<img width="278" alt="dropdown" src="https://github.com/rocksdanister/lively/assets/17554161/0ce8b606-5246-45f7-a2f2-2147d4fb3855">
+<img width="278" alt="dropdown" src="https://github.com/rocksdanister/lively/assets/17554161/927098fa-bd7c-42d8-9465-577237ae7e5d">
 
 > **Returns**: item array index, starting from 0
 ```json
@@ -159,7 +159,7 @@ Scans the given folder & populate the dropdown list automatically; has an option
 Note: 
 * Only works for directory within parent html file, inner directories are ignored.
 #### Button
-<img width="278" alt="button" src="https://github.com/rocksdanister/lively/assets/17554161/ecd575a1-754e-4076-9219-9c7cd4fc425a">
+<img width="278" alt="button" src="https://github.com/rocksdanister/lively/assets/17554161/6054ed75-3111-42aa-a13d-09aca19dbee8">
 
 > **Returns**: value String.
 ```json
