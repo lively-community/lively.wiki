@@ -23,7 +23,7 @@ Lively can be controlled with commands from terminal which allows interaction th
 * [Arduino](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#arduino)
 
 ## Instruction
-Just send the commands through its main executable `Lively.exe`
+Just send the commands through its main executable.
 
 <img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/384717a4-b273-45b3-aa30-a2437959fd97">
 
