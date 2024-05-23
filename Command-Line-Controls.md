@@ -102,6 +102,8 @@ Starts exclusive screensaver mode in which:
 
 This command only has effect if Lively is not running, otherwise behaves same as `show` command.
 
+Only supported in installer version.
+
 ### Set Wallpaper
 ```setwp --file <file-path> --monitor <screen-id>```
 
