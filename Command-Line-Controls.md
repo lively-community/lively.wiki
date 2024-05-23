@@ -96,13 +96,13 @@ Manage Lively screensaver.
 
 `show`
 
-Saved screensaver(s) are started.
+Show screensaver(s)
 
 `showExclusive`
 
 Starts exclusive screensaver mode in which:
 * No wallpaper(s) are loaded.
-* Saved screensaver(s) are started.
+* Saved screensaver(s) are shown.
 * No further commands are processed.
 * On receiving user input screensaver closes and Lively stops running.
 
