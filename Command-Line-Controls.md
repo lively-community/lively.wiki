@@ -112,7 +112,7 @@ Set wallpaper to screen 1
 
 ```setwp --file "C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\xyz" --monitor 1```
 
-Set random wallpaper(s) from library to all screen(s.)
+Set random wallpaper(s) to all screen(s.)
 
 ```setwp --file random```
 
