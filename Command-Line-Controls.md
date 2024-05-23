@@ -88,15 +88,15 @@ Control desktop icon visibility.
 ### Screen Saver
 Manage Lively screensaver.
 
-```screensaver --<commands> <state>```
+```screensaver --<command> <state>```
 
 **command:**
 
 `show`
-* Saved screensaver(s) are started/stopped.
+Saved screensaver(s) are started.
 
 `showExclusive`
-* Starts exclusive screensaver mode in which:
+Starts exclusive screensaver mode in which:
 * No wallpaper is loaded.
 * Saved screensaver(s) are started.
 * No further command are processed.
