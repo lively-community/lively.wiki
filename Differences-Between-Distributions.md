@@ -17,6 +17,7 @@ Requires Windows 10 1809 or above.
 #### Limitations:
 1. No application wallpaper (unity, godot..) support.
 2. For the time being not possible to install additional wallpaper plugins.
+3. App needs to run in the background for screensaver(s) to work.
 
 **Download:** https://apps.microsoft.com/store/detail/9NTM2QC6QWS7
 
