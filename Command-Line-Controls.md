@@ -118,7 +118,7 @@ Set random wallpaper(s) to all screen(s.)
 
 Set random wallpaper to screen 1
 
-```setwp --file random 1```
+```setwp --file random --monitor 1```
 
 ### Close Wallpaper(s)
 Closes the running wallpaper on the given screen.
