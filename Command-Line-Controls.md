@@ -102,7 +102,7 @@ Starts exclusive screensaver mode in which:
 * No further command is processed.
 * On receiving user input screensaver closes and Lively stops running.
 
-This command only has effect if Lively is not running, otherwise behaves same as `show` command.
+This command only has effect if app is not running, otherwise behaves same as `show` command.
 This command only works with installer version of the app.
 
 ### Set Wallpaper
