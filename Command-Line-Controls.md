@@ -86,11 +86,21 @@ Control desktop icon visibility.
 **state:** true/false - show/hide desktop icons.
 
 ### Screen Saver
-Show currently running wallpaper as screen saver.
+Manage Lively screensaver.
 
 ```screensaver --show <state>```
 
 **state:** true/false - start/stop screen saver.
+
+```screensaver --showExclusive <state>```
+
+Starts exclusive screensaver mode in which:
+* No wallpaper is loaded.
+* Saved screensaver is shown.
+* No further command is processed.
+* On receiving user input screensaver closes and Lively stops running.
+
+This command only has effect if Lively is not running, otherwise behaves same as `show` command.
 
 ### Set Wallpaper
 ```setwp --file <file-path> --monitor <screen-id>```
