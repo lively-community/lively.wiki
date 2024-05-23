@@ -88,22 +88,25 @@ Control desktop icon visibility.
 ### Screen Saver
 Manage Lively screensaver.
 
-```screensaver --show <state>```
+```screensaver --<commands> <state>```
 
-**state:** true/false - start/stop screen saver.
+**command:**
 
-```screensaver --showExclusive <state>```
+`show`
+* Saved screensaver(s) are started/stopped.
 
-**state:** true/false - start/stop screen saver.
-
-Starts exclusive screensaver mode in which:
+`showExclusive`
+* Starts exclusive screensaver mode in which:
 * No wallpaper is loaded.
-* Saved screensaver is shown.
-* No further command is processed.
+* Saved screensaver(s) are started.
+* No further command are processed.
 * On receiving user input screensaver closes and Lively stops running.
 
 This command only has effect if app is not running, otherwise behaves same as `show` command.
+
 This command only works with installer version of the app.
+
+**state:** true/false - start/stop.
 
 ### Set Wallpaper
 ```setwp --file <file-path> --monitor <screen-id>```
