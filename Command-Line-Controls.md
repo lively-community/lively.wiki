@@ -90,23 +90,25 @@ Manage Lively screensaver.
 
 ```screensaver --<command> <state>```
 
+**state:** true/false - start/stop.
+
 **command:**
 
 `show`
+
 Saved screensaver(s) are started.
 
 `showExclusive`
+
 Starts exclusive screensaver mode in which:
-* No wallpaper is loaded.
+* No wallpaper(s) are loaded.
 * Saved screensaver(s) are started.
-* No further command are processed.
+* No further commands are processed.
 * On receiving user input screensaver closes and Lively stops running.
 
 This command only has effect if app is not running, otherwise behaves same as `show` command.
 
 This command only works with installer version of the app.
-
-**state:** true/false - start/stop.
 
 ### Set Wallpaper
 ```setwp --file <file-path> --monitor <screen-id>```
