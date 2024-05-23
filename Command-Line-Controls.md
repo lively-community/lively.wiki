@@ -23,7 +23,7 @@ Lively can be controlled with commands from terminal which allows interaction th
 * [Arduino](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#arduino)
 
 ## Instruction
-Make sure Lively is already running and then send the commands through its main executable.
+Just send the commands through its main executable `Lively.exe`
 
 <img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/384717a4-b273-45b3-aa30-a2437959fd97">
 
@@ -38,10 +38,6 @@ without PATH variable:
 with PATH variable and command utility:
 
 `livelycu app --volume 0`
-
-**Note:** 
-
-There will be a 1sec delay for script execution if you directly send message to Lively executable instead of the [command utility](https://github.com/rocksdanister/lively/releases)
 
 ## Commands
 
