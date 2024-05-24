@@ -290,7 +290,16 @@ else
 }
 ```
 
-### Wallpaper shuffle
+### Random Wallpaper (Easy)
+Sets a random wallpaper(s) to all screen(s) when pressing `Windows Key + Z`
+```ahk
+; hotkeys - winkey-z
+#z::
+command := "livelycu.exe setwp --file random"
+Run cmd.exe /c %command%,,hide
+```
+
+### Random Wallpaper (Medium)
 Sets a random wallpaper by creating `wallpapers.txt` file alongside ahk script.
 
 ```ahk
