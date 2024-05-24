@@ -106,6 +106,8 @@ Starts exclusive screensaver mode in which:
 * No further commands are processed.
 * On receiving user input screensaver closes and Lively stops running.
 
+###### Note:
+
 This command only has effect if app is not running, otherwise behaves same as `show` command.
 
 This command only works with installer version of the app.
