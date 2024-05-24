@@ -128,7 +128,7 @@ Set wallpaper project to primary screen.
 
 Set wallpaper to screen 1
 
-```setwp --file "C:\Users\rocks\AppData\Local\Lively Wallpaper\Library\wallpapers\xyz" --monitor 1```
+```setwp --file "D:\video_test\rabbit.mp4" --monitor 1```
 
 Set random wallpaper(s) to all screen(s.)
 
