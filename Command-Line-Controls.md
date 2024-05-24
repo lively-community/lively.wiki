@@ -29,23 +29,15 @@ Just send the commands through its main executable.
 
 (Alternatively download the [command utility](https://github.com/rocksdanister/lively/releases/download/v2.0.4.0/lively_command_utility.zip) which includes `--help` documentation and also if required set it as [PATH](https://www.howtogeek.com/118594/how-to-edit-your-system-path-for-easy-command-line-access/) for easy access.)
 
-For example the wallpaper audio can by muted by running the following commands: 
+For example the wallpaper audio can by muted by running the following commands
+
+without PATH variable:
 
 `<install_location>\lively.exe app --volume 0`
 
-**install_location:**
+with PATH variable and command utility:
 
-* For non-admin install:
-
-  `C:\Users\<UserName>\AppData\Local\Programs\Lively Wallpaper\`
-
-* For admin install:
-
-  `C:\Program Files (x86)\Lively Wallpaper\`
-
-* For Microsoft Store install:
-
-  `C:\Program Files\WindowsApps\12030rocksdanister.LivelyWallpaper_1.0.141.0_x64__97hta09mmv6hy\Build\`
+`livelycu app --volume 0`
 
 ## Commands
 
