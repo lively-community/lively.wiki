@@ -39,6 +39,19 @@ with PATH variable and command utility:
 
 `livelycu app --volume 0`
 
+#### Executable location
+* For non-admin install:
+
+  `C:\Users\<UserName>\AppData\Local\Programs\Lively Wallpaper\`
+
+* For admin install:
+
+  `C:\Program Files (x86)\Lively Wallpaper\`
+
+* For store install:
+
+  `C:\Program Files\WindowsApps\12030rocksdanister.LivelyWallpaper_1.0.141.0_x64__97hta09mmv6hy\Build\`
+
 ## Commands
 
 ### Open Application
