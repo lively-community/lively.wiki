@@ -11,7 +11,7 @@ Try the following:
 
 * For admin install:
 
-  `C:\Program Files (x86)\Lively Wallpaper\`
+  `C:\Program Files\Lively Wallpaper\`
 
 4. Open `\plugins\mpv\` folder, rename `yt-dlp` to `youtube-dl` and copy the file to this location.
 5. Close and re-open Lively, navigate `Lively Settings -> Wallpaper > Stream` to adjust `Video Quality` and check `Detect Streams.`
