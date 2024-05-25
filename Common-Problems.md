@@ -91,7 +91,7 @@ If performance is too slow make sure to change the gpu in windows/driver control
 #### Desktop Window Manager(DWM) high cpu usage?
 If you have multiple monitors, make sure they are all connected and using the same gpu.
 
-#### Some wallpapers are not working?
+#### Some/Webpage wallpapers are not working?
 Install latest Visual C++ Redistributable: [vc_redist.x64.exe](https://aka.ms/vs/17/release/vc_redist.x64.exe)
 
 #### Can I login to websites?
