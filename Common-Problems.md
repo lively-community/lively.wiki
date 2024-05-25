@@ -92,7 +92,7 @@ If performance is too slow make sure to change the gpu in windows/driver control
 If you have multiple monitors, make sure they are all connected and using the same gpu.
 
 #### Web wallpapers not working?
-Install latest Visual C++ Redistributable: [vc_redist.x86.exe](https://aka.ms/vs/16/release/vc_redist.x86.exe)
+Install latest Visual C++ Redistributable: [vc_redist.x64.exe](https://aka.ms/vs/17/release/vc_redist.x64.exe)
 
 #### Can I login to websites?
 Yes its possible, follow these [steps.](https://github.com/rocksdanister/lively/issues/10#issuecomment-696098947)
