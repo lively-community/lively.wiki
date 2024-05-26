@@ -101,10 +101,11 @@ Show screensaver(s)
 `showExclusive`
 
 Starts exclusive screensaver mode in which:
+* Lively process starts.
 * No wallpaper(s) are loaded.
 * Saved screensaver(s) are shown.
 * No further commands are processed.
-* On receiving user input screensaver closes and Lively stops running.
+* On receiving user input screensaver closes and Lively process stops.
 
 ###### Note:
 
