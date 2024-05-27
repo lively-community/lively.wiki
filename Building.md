@@ -4,7 +4,7 @@ Lively is developed using Visual Studio Community 2022 and require:
 2. .NET Desktop Development
 3. [WinUI 3 (Unpackaged)](https://docs.microsoft.com/en-us/windows/apps/winui/winui3/create-your-first-winui3-app?pivots=winui3-unpackaged-csharp)
 4. Required .Net Desktop SDK and .Net Framework 4.7.2
-5. Windows 10.0.18362 SDK
+5. Windows 10.0.18362 SDK or required.
 
 Set CPU architecture to x86 from Any CPU.
 
