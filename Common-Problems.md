@@ -23,9 +23,6 @@ https://github.com/ModernFlyouts-Community/ModernFlyouts/blob/main/docs/GSMTC-Su
 
 If the plugin does not work it is best to try asking the player devs directly to support this Windows feature (GSMTC.)
 
-#### When trying to open the program I get .Net Core required message?
-Install [.NET Core 7 x86 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-7.0.8-windows-x86-installer)
-
 #### WallpaperNotFoundException/File not found message when selecting wallpaper?
 Unless its a `Lively .zip` file Lively only remembers the location of the wallpaper file; the original file may have been moved or deleted. Do not use temporary location such as Downloads folder to store the files.
 
