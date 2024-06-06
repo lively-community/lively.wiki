@@ -121,7 +121,7 @@ This command only works with installer version of the app.
 **file-path:** 
 - Folder path containing LivelyInfo.json project file/File path of the wallpaper file (.html, .mp4..)
 - `random` to set random wallpaper(s) from library as wallpaper.
-- `reload` to restart all wallpaper(s)
+- `reload` to restart wallpaper(s.)
 
 ###### Examples:
 Set wallpaper project to primary screen.
