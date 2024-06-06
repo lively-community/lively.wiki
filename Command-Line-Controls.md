@@ -123,7 +123,7 @@ This command only works with installer version of the app.
 - `random` to set random wallpaper(s) from library as wallpaper.
 - `reload` to restart all wallpaper(s)
 
-If the wallpaper is not already installed in the library, this command will automatically import new wallpapers - provided they are media files (video, picture) for security reasons.
+If the wallpaper is not already installed in the library, this command will automatically import new wallpapers - provided they are media files (video, picture..) for security reasons.
 
 ###### Examples:
 Set wallpaper project to primary screen.
