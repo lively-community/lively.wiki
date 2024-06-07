@@ -142,7 +142,7 @@ Set random wallpaper to screen 1
 
 ###### Note:
 * If the wallpaper is not already installed in the library, this command will automatically import new wallpapers - provided they are media files (video, picture..) only.
-* In Microsoft Store version of Lively replace file-path `..AppData\Local\Packages\12030rocksdanister.LivelyWallpaper_97hta09mmv6hy\LocalCache\Local\Lively Wallpaper\Library\wallpapers\xn0quq52.bq2` with `..AppData\Local\Lively Wallpaper\Library\wallpapers\xn0quq52.bq2`
+* In Microsoft Store version of Lively replace package `file-path` with LocalAppData. Example: `..AppData\Local\Packages\12030rocksdanister.LivelyWallpaper_97hta09mmv6hy\LocalCache\Local\Lively Wallpaper\Library\wallpapers\xn0quq52.bq2` with `..AppData\Local\Lively Wallpaper\Library\wallpapers\xn0quq52.bq2`
 
 ### Close Wallpaper(s)
 Closes the running wallpaper on the given screen.
