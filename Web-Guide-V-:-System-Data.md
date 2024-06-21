@@ -74,7 +74,7 @@ Sample data:
 
 **Note**
 
-Any player that supports Windows media overlay will support this function, if not then check the player settings. Some data like Subtitle, Thumbnail.. may not be available for some media/player.
+Any player that supports Windows media overlay will support this function, if not then check the player settings. Some player [may require additional setup.](https://github.com/rocksdanister/lively/wiki/Common-Problems#music-wallpapers-dont-show-albumart-or-track-information)
 
 The event is fired whenever the track changes, wallpaper resuming from pause and if any new track data become available (thumbnail loaded.)
 
