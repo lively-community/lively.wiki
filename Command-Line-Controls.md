@@ -414,86 +414,8 @@ IfFalseAction=[!CommandMeasure "MeasureRunNight" "Run"]
 ```
 
 ## Arduino
-**This tutorial is not updated for Lively 2.0**
-
-Full project files can be downloaded from [here.](https://github.com/rocksdanister/lively-commandline-arduino)
 
 ### Rotary hue changer (video only)
 In this example color of wallpaper is changed using rotary hardware.
 
-C# Message receiver
-```csharp
-class Program
-{
-  private static int hue = 0;
-  private static readonly string uniqueAppName = "LIVELY:DESKTOPWALLPAPERSYSTEM";
-  private static readonly string pipeServerName = uniqueAppName + Environment.UserName;
-
-  static void Main(string[] args)
-  {
-    var connection = new SharerConnection("COM3", 115200);
-    connection.Connect();
-    connection.UserDataReceived += UserDataReceived;
-    Console.ReadKey();
-  }
-
-  private static void UserDataReceived(object sender, UserDataReceivedEventArgs e)
-  {
-    string msg = System.Text.Encoding.ASCII.GetString(e.Data);
-    if (int.TryParse(msg, out int val))
-    {
-      hue = val == 1 ? (hue+10) : (hue-10);
-      //or execute livelycu commandline commands..
-      livelywpf.Helpers.PipeClient.SendMessage(
-        pipeServerName, 
-        new string[] { "setprop", "--property", "hue=" + Clamp(hue, -100, 100)});
-    }
-  }
-
-  public static T Clamp<T>(T value, T min, T max) where T : IComparable<T>
-  {
-    if (value.CompareTo(min) < 0)
-      return min;
-    if (value.CompareTo(max) > 0)
-      return max;
-
-     return value;
-  }
-}
-```
-
-Arduino code
-```c
-#include <Sharer.h>
-#include <RotaryEncoder.h>
-
-#define PIN_IN1 15
-#define PIN_IN2 16
-
-RotaryEncoder encoder(PIN_IN1, PIN_IN2, RotaryEncoder::LatchMode::FOUR3);
-
-void setup() {
-  Sharer.init(115200); // Init Serial communication with 115200 bauds
-}
-
-void loop() {
-  Sharer.run();
-  Sharer.print(readRotatory());
-}
-
-int readRotatory(){
-  static int pos = 0;
-  encoder.tick();
-  int newPos = encoder.getPosition();
-  
-  if (pos != newPos){
-    pos = newPos;
-    int dir =(int)(encoder.getDirection());
-    if ( dir == -1) 
-      return 1;
-    else if(dir == 1) 
-      return -1;
-  }
-  return 0;
-}
-```
+Full project files can be downloaded from [here.](https://github.com/rocksdanister/lively-commandline-arduino)
