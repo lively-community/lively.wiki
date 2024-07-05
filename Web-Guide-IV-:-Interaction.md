@@ -11,7 +11,6 @@
   * [Checkbox](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#checkbox)
   * [Label](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#label)
 * [Video Player](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#video-player)
-* [Source Code](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#source-code)
 * [JSON Schema](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#json-schema)
 
 ## Mouse & Keyboard
@@ -285,9 +284,6 @@ Default _Lively Properties_ is used if user defined one is not present in the wa
   }
 }
 ```
-
-## Source Code
-Command line control definition can be found [here.](https://github.com/rocksdanister/lively/blob/core-separation/src/Lively/Lively.Common/AutomationArgs.cs)
 
 ## JSON Schema
 JSON Schema for _Lively Properties_ can be found [here](https://github.com/rocksdanister/lively/tree/core-separation/schemas) and [Schema Store](https://www.schemastore.org/json/)
