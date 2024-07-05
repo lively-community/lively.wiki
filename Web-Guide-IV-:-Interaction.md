@@ -287,7 +287,7 @@ Default _Lively Properties_ is used if user defined one is not present in the wa
 ```
 
 ## Source Code
-Command line control definition can be found [https://github.com/rocksdanister/lively/blob/core-separation/src/Lively/Lively.Common/AutomationArgs.cs](here.)
+Command line control definition can be found [here.](https://github.com/rocksdanister/lively/blob/core-separation/src/Lively/Lively.Common/AutomationArgs.cs)
 
 ## JSON Schema
 JSON Schema for _Lively Properties_ can be found [here](https://github.com/rocksdanister/lively/tree/core-separation/schemas) and [Schema Store](https://www.schemastore.org/json/)
