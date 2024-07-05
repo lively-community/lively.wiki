@@ -231,7 +231,7 @@ Reset properties: `setprop --monitor 1 --property "lively_default_settings_reloa
 
 Button press: `setprop --monitor 1 --property "button_name=true"`
 
-The default Livelyproperty of media files can be [referred](https://github.com/rocksdanister/lively/wiki/Video-Guide) here.
+The default Livelyproperty of media files can be referred [here.](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#video-player)
 
 ### Placement Method
 Changes the wallpaper placement method after closing the running wallpapers.
