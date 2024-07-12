@@ -100,3 +100,5 @@ _If you still wish to proceed exclude lively folder & exe in the antivirus softw
  
 Lively is fully opensource, meaning the whole [code](https://github.com/rocksdanister/lively) is visible to anyone - you are free to audit/ build the software.
 
+#### `Lively WndProc` and `Lively WndProc (Input)` window appears on starting the application?
+If you use any third party window manager application glazewm create an [ignore rule.](https://github.com/glzr-io/glazewm?tab=readme-ov-file#window-rules)
