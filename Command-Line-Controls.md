@@ -272,8 +272,6 @@ def runCommand(args):
 setWallpaper('D:\\test\\test_clip.mp4', 1)
 #changeProperty('hue', 30, 1)
 ```
-Requires adding Lively command utility to system PATH variable.
-
 
 ## AutoHotkey
 The following [AutoHotkey](https://www.autohotkey.com/) scripts execute when `Win + Z` key is pressed.
