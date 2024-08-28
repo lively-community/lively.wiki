@@ -7,7 +7,7 @@ Lively can be controlled with commands from terminal which allows interaction th
 * [Commands](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#commands)
   * [Open App](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#open-application)
   * [Quit App](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#quit-application)
-  * [Playback(Pause/Play)](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#wallpaper-playback)
+  * [Playback (Pause/Play)](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#wallpaper-playback)
   * [Volume](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#wallpaper-volume)
   * [Screenshot](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#screenshot)
   * [Desktop Icon](https://github.com/rocksdanister/lively/wiki/Command-Line-Controls#desktop-icon)
