@@ -92,13 +92,7 @@ If you have multiple monitors, make sure they are all connected and using the sa
 Install latest Visual C++ Redistributable: [vc_redist.x64.exe](https://aka.ms/vs/17/release/vc_redist.x64.exe)
 
 #### Can I login to websites?
-Yes its possible, follow these [steps.](https://github.com/rocksdanister/lively/issues/10#issuecomment-696098947)
-
 Starting in June 2019 Google blocks logins from CEF based browsers to Google Services, this includes Gmail, Drive, Docs etc..
-
-_If you still wish to proceed exclude lively folder & exe in the antivirus software settings._
- 
-Lively is fully opensource, meaning the whole [code](https://github.com/rocksdanister/lively) is visible to anyone - you are free to audit/ build the software.
 
 #### `Lively WndProc` and `Lively WndProc (Input)` window appears on starting the application?
 If you use any third party window manager application such as glazewm create an [ignore rule.](https://github.com/glzr-io/glazewm?tab=readme-ov-file#window-rules)
