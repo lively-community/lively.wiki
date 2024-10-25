@@ -12,7 +12,7 @@ Lively screensavers can be setup in several ways, follow any one of the followin
 
 #### 1. Windows Screensaver file
 1. Download the screensaver file for [Lively v2.1](https://github.com/rocksdanister/lively/releases/download/v2.1.0.6/lively_screen_saver.zip) or [Lively v2.0](https://github.com/rocksdanister/lively/releases/download/v2.0.3.2/lively_screen_saver.zip)
-2. Extract the zip, copy the .scr file to `C:\Windows\`
+2. Extract the zip, copy the .scr file to `C:\Windows\Lively.scr`
 3. Right-click the copied .scr file -> Install.
 4. Select `Lively` screensaver in [Windows settings.](https://www.windowscentral.com/how-enable-screen-savers-windows-10)
 5. Configure it - set the time out and enjoy!
