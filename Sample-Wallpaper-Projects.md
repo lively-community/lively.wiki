@@ -1,6 +1,4 @@
 ### Web Wallpapers
-#### Shadertoy.com shader port with interaction
-https://github.com/rocksdanister/shadertoy-heartfelt
 
 #### Lively audio visualizer API demo
 https://github.com/rocksdanister/audio-visualizer-wallpaper
@@ -18,6 +16,9 @@ https://github.com/rocksdanister/system-stats-wallpaper
 https://github.com/rocksdanister/weather-fetch-wallpaper
 
 https://github.com/Gabrz/lively-alve
+
+#### Shadertoy.com shader port with interaction
+https://github.com/rocksdanister/shadertoy-heartfelt
 
 #### Webpage Video
 https://github.com/rocksdanister/lively/wiki/Web-Guide-VI-:-Webpage-Video-Support
