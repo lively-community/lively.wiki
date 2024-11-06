@@ -2,7 +2,7 @@ https://github.com/rocksdanister/lively/assets/17554161/6af9d8f7-81ee-4408-b492-
 
 Lively supports running [Windows Screensaver.](https://en.wikipedia.org/wiki/Screensaver)
 
-Works with all Lively wallpaper types - video, online stream, gif, webpage, games..
+Works with all Lively wallpaper types (videos, picture and gifs, webpages..)
 
 Think of Lively as a powerful screen saver manager with modern features like multiple monitor support.
 
