@@ -6,7 +6,7 @@ Works with all Lively wallpaper types - video, online stream, gif, webpage, game
 
 Think of Lively as a powerful screen saver manager with modern features like multiple monitor support.
 
-### Note
+#### Note
 In the Microsoft Store version, the Lively app must run in the background for screensavers to work. However, in the installer version, screensavers can run independently without the app being open.
 
 ## Setup instructions
