@@ -1,6 +1,6 @@
 https://github.com/rocksdanister/lively/assets/17554161/6af9d8f7-81ee-4408-b492-a4581018610d
 
-Lively can set currently running wallpapers as fullscreen [Screensaver.](https://en.wikipedia.org/wiki/Screensaver)
+Lively supports [Screensaver.](https://en.wikipedia.org/wiki/Screensaver)
 
 Supports all Lively wallpaper types - video, online stream, gif, webpage, games..
 
