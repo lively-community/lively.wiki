@@ -36,7 +36,7 @@ https://github.com/rocksdanister/lively/wiki/Command-Line-Controls
 
 ## Removing Screensaver
 1. Unselect Lively screensaver in [Windows settings.](https://www.windowscentral.com/how-enable-screen-savers-windows-10)
-2. Delete the .scr file from `C:\Windows\`
+2. Delete the Lively .scr file from `C:\Windows\`
 
 ## Disclaimer
 Most modern LCD and LED displays do not suffer from burn-in issue and therefore any wallpaper can be used as screensaver.
