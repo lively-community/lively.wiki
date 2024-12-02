@@ -1,4 +1,6 @@
 #### Having a problem, how do I get help / How to retrieve log files?
+First try [searching](https://github.com/rocksdanister/lively/issues) to see if someone else have the same problem to avoid creating spam.
+
 Right-click tray-icon -> Report Bug -> Create log report file.
 
 <img width="226" alt="image" src="https://github.com/rocksdanister/lively/assets/17554161/469bfc76-8b8e-4e6d-9f69-f07190d9e9f2">
