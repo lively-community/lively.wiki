@@ -18,4 +18,4 @@ Try the following:
 6. Simply drag and drop the video website address into lively window to set as wallpaper.
 
 ### Note
-This is mainly intended for live streams and will consume internet data.
+This is mainly intended for live streams and will consume internet data, for regular videos it is recommended to download the video file to use as wallpaper instead.
