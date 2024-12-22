@@ -25,7 +25,7 @@ or application data folder:
 
 Installer: `C:\Users\<UserName>\AppData\Local\Lively Wallpaper\Mpv\portable_config\`
 
-Windows store: `%LocalAppData%\Packages\12030rocksdanister.LivelyWallpaper_97hta09mmv6hy\LocalCache\Local\Lively Wallpaper\Mpv\portable_config\`
+Windows store (paste this path to explorer addressbar) : `%LocalAppData%\Packages\12030rocksdanister.LivelyWallpaper_97hta09mmv6hy\LocalCache\Local\Lively Wallpaper\Mpv\portable_config\`
 
 and follow the [manual](https://mpv.io/manual/master/) for mpv commands.
 
