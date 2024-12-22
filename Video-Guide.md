@@ -25,7 +25,7 @@ Windows store: `%LocalAppData%\Packages\12030rocksdanister.LivelyWallpaper_97hta
 
 and follow the [manual](https://mpv.io/manual/master/) for mpv commands.
 
-It is also possible to implement [Lively Properties](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction) with mpv commands for real-time customization. 
+It is also possible to implement [Lively Properties](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#video-player) with mpv commands for real-time customization. 
 
 #### Vlc
 Uses official vlc player build.
