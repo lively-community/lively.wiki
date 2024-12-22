@@ -17,6 +17,20 @@ This is the default and recommended player; uses the official mpv player build.
 
 [Integer/Nearest-neighbor interpolation](https://en.wikipedia.org/wiki/Image_scaling#Algorithms) is used for improved GIF sharpness.
 
+Custom configuration file can be used, create `mpv.conf` file in: 
+
+`<Lively install location>\plugins\mpv\portable_config\`
+
+or application data folder:
+
+Installer: `C:\Users\<UserName>\AppData\Local\Lively Wallpaper\Mpv\portable_config\`
+
+Windows store: `%LocalAppData%\Packages\12030rocksdanister.LivelyWallpaper_97hta09mmv6hy\LocalCache\Local\Lively Wallpaper\Mpv\portable_config\`
+
+and follow the [manual](https://mpv.io/manual/master/) for mpv commands.
+
+It is also possible to implement [Lively Properties](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction) with mpv commands for real-time customization. 
+
 #### Win10
 Uses native Windows image control.
 
