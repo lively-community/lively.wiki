@@ -13,7 +13,7 @@ Try the following:
 
   `C:\Program Files\Lively Wallpaper\`
 
-4. Open `\plugins\mpv\` folder, rename `yt-dlp` to `youtube-dl` and copy the file to this location.
+4. Open `\plugins\mpv\` folder, rename `yt-dlp.exe` to `youtube-dl.exe` and copy the file to this location.
 5. Close and re-open Lively, navigate `Lively Settings -> Wallpaper > Stream` to adjust `Video Quality` and check `Detect Streams.`
 6. Simply drag and drop the video website address into lively window to set as wallpaper.
 
