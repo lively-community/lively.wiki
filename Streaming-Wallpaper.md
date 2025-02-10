@@ -1,7 +1,7 @@
-Lively can play online video streams as wallpaper.
+Lively can play online video streams as wallpaper (by default uses the browser.)
 
 ## Not working?
-Try the following:
+Try the following to switch to using mpv player:
 1. Download the latest version of [yt-dlp.exe](https://github.com/yt-dlp/yt-dlp/releases) software.
 2. Close any running video wallpapers.
 3. Navigate to Lively install location.
