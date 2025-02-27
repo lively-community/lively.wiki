@@ -18,4 +18,4 @@ Try the following to switch to using mpv player:
 6. Simply drag and drop the video website address into lively window to set as wallpaper.
 
 ### Note
-This is mainly intended for live streams and will consume internet data, for regular videos it is recommended to download the video file (using third party tools) to use as wallpaper instead.
+This is mainly for live streams and will use internet data; for regular videos, it's better to download the file instead. If you face stability issues, switch to a downloaded video.
