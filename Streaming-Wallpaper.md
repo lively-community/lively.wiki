@@ -17,5 +17,5 @@ Try the following to switch to using mpv player:
 5. Close and re-open Lively, navigate `Lively Settings -> Wallpaper > Stream` to adjust `Video Quality` and check `Detect Streams.`
 6. Simply drag and drop the video website address into lively window to set as wallpaper.
 
-### Note
+#### Note
 This is mainly for live streams and will use internet data; for regular videos, it's better to download the file instead. If you face stability issues, switch to a downloaded video.
