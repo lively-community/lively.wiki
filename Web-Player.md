@@ -32,7 +32,7 @@ Support x264 video codec.
 
 Follow the following steps to use WebView2 for rendering web wallpapers (Installer version only.):
 1. Download the WebView2 plugin from [Release page.](https://github.com/rocksdanister/lively/releases/download/v2.0.6.1/lively_webview2.zip)
-2. Extract and copy `Wv2` plugin folder to `<install_location>/Plugins/Wv2/`
+2. Extract and copy the files into plugin folder `<install_location>/Plugins/Wv2/`
 3. Install WebView2 runtime `Evergreen Standalone Installer x86` [(Click here to download.)](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section)
 4. Enable `Lively settings -> Wallpaper -> Web Browser -> Engine -> WebView2`
 
