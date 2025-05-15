@@ -307,12 +307,12 @@ Example:
     },
     "zh-CN": {
       "slider": {
-        "text": "slider_速度",
-        "help": "slider_调整动画的速度"
+        "text": "速度",
+        "help": "调整动画的速度"
       },
       "button": {
-        "text": "button_点击按钮",
-        "value": "button_开始"
+        "text": "点击按钮",
+        "value": "开始"
       }
     }
   }
