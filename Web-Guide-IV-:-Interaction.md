@@ -11,6 +11,7 @@
   * [Checkbox](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#checkbox)
   * [Label](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#label)
 * [Video Player](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#video-player)
+* [Localization](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#localization)
 * [JSON Schema](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#json-schema)
 
 ## Mouse & Keyboard
@@ -281,6 +282,39 @@ Default _Lively Properties_ is used if user defined one is not present in the wa
     "type": "checkbox",
     "value": false,
     "text": "Mute"
+  }
+}
+```
+
+## Localization
+**(This feature is under development, not available in release.)**
+
+Create `LivelyProperties.loc.json` file in the wallpaper directory.
+
+Example:
+```json
+{
+  "Languages": {
+    "en": {
+      "slider": {
+        "text": "Speed",
+        "help": "Adjust the animation speed"
+      },
+      "button": {
+        "text": "Start",
+        "value": "Start"
+      }
+    },
+    "zh-CN": {
+      "slider": {
+        "text": "slider_速度",
+        "help": "slider_调整动画的速度"
+      },
+      "button": {
+        "text": "button_点击按钮",
+        "value": "button_开始"
+      }
+    }
   }
 }
 ```
