@@ -296,21 +296,21 @@ Example:
 {
   "Languages": {
     "en": {
-      "slider": {
+      "speedSlider": {
         "text": "Speed",
         "help": "Adjust the animation speed"
       },
-      "button": {
-        "text": "Start",
+      "startButton": {
+        "text": "Click button",
         "value": "Start"
       }
     },
     "zh-CN": {
-      "slider": {
+      "speedSlider": {
         "text": "速度",
         "help": "调整动画的速度"
       },
-      "button": {
+      "startButton": {
         "text": "点击按钮",
         "value": "开始"
       }
