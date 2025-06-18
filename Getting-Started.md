@@ -39,7 +39,7 @@ Wallpapers and settings are stored for each user based on the distribution:
 
 #### Microsoft Store
 
-`%LocalAppData%\Packages\12030rocksdanister.LivelyWallpaper_97hta09mmv6hy\LocalCache\Local\Lively Wallpaper`
+`%LocalAppData%\Packages\12030rocksdanister.LivelyWallpaper_97hta09mmv6hy\LocalCache\`
 
 For installer version when uninstalling user will be prompted whether to delete this folder.
 
