@@ -277,6 +277,8 @@ Similarly for metadata `LivelyInfo.loc.json`:
 }
 ```
 
+For the language code, [click here.](https://github.com/rocksdanister/lively/blob/core-separation/src/Lively/Lively.Common/Languages.cs)
+
 ## JSON Schema
 JSON Schema for _Lively Properties_ can be found [here](https://github.com/rocksdanister/lively/tree/core-separation/schemas) and [Schema Store](https://www.schemastore.org/json/)
 
