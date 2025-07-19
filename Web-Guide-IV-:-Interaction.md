@@ -228,7 +228,7 @@ For example for the following file:
     "value": 0
   },
   "scaler": {
-    "type": "scalerDropdown",
+    "type": "dropdown",
     "value": 3,
     "text": "Choose a Fit",
     "help": "Wallpaper scaling algorithm",
