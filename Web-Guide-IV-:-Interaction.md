@@ -216,6 +216,7 @@ Note:
 **(This feature is under development, not available in release.)**
 
 Create `LivelyProperties.loc.json` file in the wallpaper directory.
+
 For example for the following file:
 ```json
 {
