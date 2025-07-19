@@ -216,8 +216,32 @@ Note:
 **(This feature is under development, not available in release.)**
 
 Create `LivelyProperties.loc.json` file in the wallpaper directory.
-
-Example:
+For example for the following file:
+```json
+{
+  "saturation": {
+    "max": 100,
+    "min": -100,
+    "tick": 200,
+    "text": "Saturation",
+    "type": "slider",
+    "value": 0
+  },
+  "scaler": {
+    "type": "scalerDropdown",
+    "value": 3,
+    "text": "Choose a Fit",
+    "help": "Wallpaper scaling algorithm",
+    "items": [
+      "None",
+      "Fill",
+      "Uniform",
+      "Uniform Fill"
+    ]
+  }
+}
+```
+the localization file:
 ```json
 {
   "Languages": {
@@ -245,8 +269,8 @@ Similarly for metadata `LivelyInfo.loc.json`:
 {
   "Languages": {
     "zh-CN": {
-      "Title": "夜之城",
-      "Desc": "来自游戏赛博朋克 2077。"
+      "Title": "标题",
+      "Desc": "描述"
     }
   }
 }
