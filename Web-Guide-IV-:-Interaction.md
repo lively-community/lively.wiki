@@ -221,25 +221,32 @@ Example:
 ```json
 {
   "Languages": {
-    "en": {
-      "speedSlider": {
-        "text": "Speed",
-        "help": "Adjust the animation speed"
-      },
-      "startButton": {
-        "text": "Click button",
-        "value": "Start"
-      }
-    },
     "zh-CN": {
-      "speedSlider": {
-        "text": "速度",
-        "help": "调整动画的速度"
+      "saturation": {
+        "text": "饱和度"
       },
-      "startButton": {
-        "text": "点击按钮",
-        "value": "开始"
+      "scaler": {
+        "text": "选择适配方式",
+        "help": "壁纸缩放算法",
+        "items": [
+          "无",
+          "填充",
+          "等比缩放",
+          "裁剪填充"
+        ]
       }
+    }
+  }
+}
+```
+
+Similarly for metadata `LivelyInfo.loc.json`:
+```json
+{
+  "Languages": {
+    "zh-CN": {
+      "Title": "夜之城",
+      "Desc": "来自游戏赛博朋克 2077。"
     }
   }
 }
