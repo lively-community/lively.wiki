@@ -98,6 +98,10 @@ Manage Lively screensaver.
 
 Show screensaver(s)
 
+`fadeIn`
+
+Show fade-in transition when starting screensaver, to be used alongside `show` command.
+
 `showExclusive`
 
 Starts exclusive screensaver mode in which:
