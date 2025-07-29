@@ -65,9 +65,14 @@ Control wallpaper playback state.
 ### Wallpaper Volume
 Set global sound level of all wallpapers.
 
-```--volume <volume-level>```
+```--volume <value>```
 
-**volume-level:** Number in the range 0-100.
+**value:** Absolute volume in the range 0-100 or Increment/decrement from current value when starting with +/- respectively.
+
+###### Examples:
+`--volume 100`
+
+`--volume +10`
 
 ### Screenshot
 Take wallpaper screenshot.
