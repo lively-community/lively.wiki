@@ -6,7 +6,7 @@ Right-click tray-icon -> Report Bug -> Create log report file.
 <img width="226" alt="image" src="https://github.com/rocksdanister/lively/assets/17554161/469bfc76-8b8e-4e6d-9f69-f07190d9e9f2">
 <img width="224" alt="image" src="https://github.com/rocksdanister/lively/assets/17554161/4308daad-a578-4e2d-929e-75c4b3096a1f">
 
-then create a [new issue](https://github.com/rocksdanister/lively/issues) for problems or a [discussion](https://github.com/rocksdanister/lively/discussions) for questions, attach the log file, and fill out the bug report template—if the template does not appear, use [this format.](https://raw.githubusercontent.com/rocksdanister/lively/refs/heads/core-separation/.github/ISSUE_TEMPLATE/bug_report.md).
+then create a [new issue](https://github.com/rocksdanister/lively/issues) for problems or a [discussion](https://github.com/rocksdanister/lively/discussions) for questions, attach the log file, and fill out the bug report template—if the template does not appear, use [this this.](https://raw.githubusercontent.com/rocksdanister/lively/refs/heads/core-separation/.github/ISSUE_TEMPLATE/bug_report.md)
 
 #### Desktop icons are hidden when keyboard input enabled?
 This is done to avoid accidental selection of icons when pressing keyboard, icon visibility can be toggled in Windows setting by right-clicking empty space on desktop View -> Show desktop icons.
