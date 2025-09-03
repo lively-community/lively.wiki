@@ -12,7 +12,7 @@ Currently lively supports these web players:
 #### WebView2 (Microsoft Edge)
 Uses the native operating system Chromium Edge browser.
 
-WebView2 is included with Windows and kept up-to-date via Windows updates. If it is missing you can install it by visiting [here](https://go.microsoft.com/fwlink/p/?LinkId=2124703)
+WebView2 is included with Windows and kept up-to-date via Windows updates. If it is missing you can install it by [clicking here.](https://go.microsoft.com/fwlink/p/?LinkId=2124703)
 
 #### Cef (Chromium Embedded Framework)
 Chromium rendering engine using CefSharp library.
