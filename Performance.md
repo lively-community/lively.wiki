@@ -69,7 +69,7 @@ This algorithm is reliable and works across most situations with any number of W
 To see the detection in real time, right-click the Lively tray icon and choose Report Bug -> Grid Detection Overlay.
 
 ##### All Process
-Pauses wallpapers when any running application is covering the screen.
+Pauses wallpapers when any running application is covering the screen, does not work in some situations like multiple window side by side.
 
 ##### Foreground Process
 Pauses wallpapers when the active application is covering the screen.
