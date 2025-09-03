@@ -56,14 +56,17 @@ Lively implements several logic for pausing wallpaper, can be changed by:
 
 `Settings -> Performance -> Wallpaper Playback -> Pause Algorithm`
 
-##### Foreground Process
-Current default, checks foreground program to determine wallpaper playback behavior. 
+##### Grid (Default)
+The screen is divided into a grid (tiles), and intersection calculation is used to check if windows are visually covering the display.
 
 ##### All Process
-Checks all running programs to determine wallpaper playback behavior (work in progress.)
+Pauses wallpapers when any running application is covering the screen.
+
+##### Foreground Process
+Pauses wallpapers when the active application is covering the screen.
 
 ##### Direct3D
-Checks if a full-screen (exclusive mode) Direct3D application is running; none of the additional performance settings have any effect in this mode.
+Checks if a full-screen (exclusive mode) Direct3D application is running; none of the additional performance settings have any effect in this mode, not recommended.
 
 ###### Note 
 The data collected during operation is stored only in-memory and never shared anywhere.
