@@ -64,7 +64,7 @@ The screen is divided into a grid (tiles), and intersection calculation is used 
 
 This algorithm is reliable and works across most situations with any number of Window arrangement and displays.
 
-You can see live visualization of this by `right-click Lively traymenu -> Report bug -> Grid Detection Overlay.`
+To see the detection in real time, right-click the Lively tray icon and choose Report Bug -> Grid Detection Overlay.
 
 ##### All Process
 Pauses wallpapers when any running application is covering the screen.
