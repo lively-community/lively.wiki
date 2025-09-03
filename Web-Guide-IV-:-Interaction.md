@@ -213,7 +213,7 @@ Note:
 ```
 
 ## Localization
-**This feature require Lively v2.1.1.0 or above.**
+**This feature require Lively v2.2.0.0 or above.**
 
 Create `LivelyProperties.loc.json` file in the wallpaper directory.
 
