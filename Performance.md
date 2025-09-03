@@ -29,28 +29,6 @@ Every cpu & gpu runs at various clockspeed based on performance demand, for exam
 
 > High usage can be due to low clockspeed, third party utility like gpu-z can be used to observe this.
 
-If you are still worried about performance, I recommend the following:
- 
-Navigate to Settings -> Performance -> Wallpaper Playback
-* Other Application Fullscreen -> Pause or Kill
-* Other Application Focused -> Pause
-* Display Pause Rule(multiple screen system) -> All Display(s)
-* Pause Algorithm -> Foreground Process
-
- Also for Laptops:
-* When on Battery power -> Pause or Kill
-
-### Laptops/systems with multiple gpu?
-Windows by default may use the igpu/weaker gpu instead of the main gpu.
-
-If performance is too slow make sure to change the gpu in windows/driver control panel for the following programs:
-* `<install_location>/Plugins/UI/Lively.UI.WinUI.exe`
-* `<install_location>/Plugins/Cef/Lively.PlayerCefSharp.exe`
-* `<install_location>/Plugins/Mpv/mpv.exe`
-
-### Desktop Window Manager(DWM) high cpu usage?
-If you have multiple monitors, make sure they are all connected to the same gpu.
-
 ### Pause algorithms
 Lively implements several logic for pausing wallpaper, can be changed by:
 
