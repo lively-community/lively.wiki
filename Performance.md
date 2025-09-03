@@ -62,7 +62,7 @@ Lively implements several logic for pausing wallpaper, can be changed by:
 
 The screen is divided into a grid (tiles), and intersection calculation is used to check if windows are visually covering the display.
 
-You can see live visualization of this by right-click Lively traymenu -> Report bug -> Grid Detection Overlay.
+You can see live visualization of this by `right-click Lively traymenu -> Report bug -> Grid Detection Overlay.`
 
 ##### All Process
 Pauses wallpapers when any running application is covering the screen.
