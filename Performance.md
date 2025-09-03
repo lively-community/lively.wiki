@@ -40,6 +40,17 @@ Navigate to Settings -> Performance -> Wallpaper Playback
  Also for Laptops:
 * When on Battery power -> Pause or Kill
 
+### Laptops/systems with multiple gpu?
+Windows by default may use the igpu/weaker gpu instead of the main gpu.
+
+If performance is too slow make sure to change the gpu in windows/driver control panel for the following programs:
+* `<install_location>/Plugins/UI/Lively.UI.WinUI.exe`
+* `<install_location>/Plugins/Cef/Lively.PlayerCefSharp.exe`
+* `<install_location>/Plugins/Mpv/mpv.exe`
+
+### Desktop Window Manager(DWM) high cpu usage?
+If you have multiple monitors, make sure they are all connected to the same gpu.
+
 ### Pause algorithms
 Lively implements several logic for pausing wallpaper, can be changed by:
 
@@ -55,18 +66,4 @@ Checks all running programs to determine wallpaper playback behavior (work in pr
 Checks if a full-screen (exclusive mode) Direct3D application is running; none of the additional performance settings have any effect in this mode.
 
 ###### Note 
-The data collected is stored only in-memory and never shared anywhere.
-
-### Laptops/systems with multiple gpu?
-Windows by default may use the igpu/weaker gpu instead of the main gpu.
-
-If performance is too slow make sure to change the gpu in windows/driver control panel for the following programs:
-* `<install_location>/Plugins/UI/Lively.UI.WinUI.exe`
-* `<install_location>/Plugins/Cef/Lively.PlayerCefSharp.exe`
-* `<install_location>/Plugins/Mpv/mpv.exe`
-
-### Desktop Window Manager(DWM) high cpu usage?
-If you have multiple monitors, make sure they are all connected to the same gpu.
-
-### Disclaimer
-Currently [Application](https://github.com/rocksdanister/lively/wiki/Application-Wallpaper) type wallpaper pausing is not implemented due to pending issues.
+The data collected during operation is stored only in-memory and never shared anywhere.
