@@ -24,7 +24,7 @@ How to install CefSharp:
 2. Extract and copy the Cef` folder into plugin folder `<install_location>/Plugins/`
 3. Select `Settings -> Wallpaper -> Web Browser -> Engine -> CefSharp`
 
-#### Some difference between Lively browser from regular browser behavior
+#### Some difference between Lively web player from regular browser 
 * Video/audio autoplay is allowed, no need to mute audio.
 * Lively API support for [System Data](https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data) and [Input.](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction)
 * Hyperlinks open in the same instance.
