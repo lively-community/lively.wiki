@@ -1,5 +1,5 @@
 ## WebView2
-WebView2 supports H.264 out of the box and does not require convertion
+WebView2 supports H.264 out of the box and does not require convertion.
 
 ## CefSharp
 
