@@ -217,7 +217,7 @@ Note:
 
 Create `LivelyProperties.loc.json` file in the wallpaper directory.
 
-For example for the following `LivelyProperties.loc.json` file:
+For example for the following `LivelyProperties.json` file:
 ```json
 {
   "saturation": {
