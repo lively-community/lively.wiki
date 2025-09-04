@@ -1,7 +1,7 @@
 ## WebView2
 WebView2 supports H.264 out of the box.
 
-##CefSharp
+## CefSharp
 
 CefSharp browser plugin does not support H.264 codec due to licensing, only vp8/9 supported.
 
@@ -19,7 +19,7 @@ CefSharp browser plugin does not support H.264 codec due to licensing, only vp8/
   <img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/c917761e-af0f-4bd6-a52a-7642a8897895">
 </p>
 
-###  (Developers) Creating a webm video webpage
+## Creating a webm video webpage
 1. Make sure installed version of Lively is **v0.9.6** or above.
 2. Video files need to be in **.webm** format with **VP8** or higher codec, this is a licensing limitation.
 3. Create a new text file, open in notepad and paste the following code:
