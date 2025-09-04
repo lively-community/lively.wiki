@@ -40,8 +40,8 @@ CefSharp browser plugin does not support H.264 codec due to licensing, only vp8/
 </body>
 </html>
 ```
-5. Save & change the file extension to html.
-6. Place the video file in the same folder with the correct name: video_file_name.webm
-7. (Optional) Use Livelypropertie's [Folder Dropdown](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#folder-dropdown) to change video clip during playback.
+2. Save & change the file extension to html.
+3. Place the video file in the same folder with the correct name: video_file_name.webm
+4. (Optional) Use Livelypropertie's [Folder Dropdown](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#folder-dropdown) to change video clip during playback.
 
 
