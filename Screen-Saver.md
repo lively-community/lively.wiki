@@ -14,7 +14,7 @@ In the Microsoft Store version, the Lively app must run in the background for sc
 Lively screensavers can be setup in several ways, follow any one of the following methods.
 
 #### 1. Windows Screensaver file
-1. Download the screensaver [file.](https://github.com/rocksdanister/lively/releases/download/v2.1.0.6/lively_screen_saver.zip)
+1. Download the screensaver file [lively_screen_saver.zip](https://github.com/rocksdanister/lively/releases/download/v2.1.0.6/lively_screen_saver.zip)
 2. Extract the zip, copy the .scr file to `C:\Windows\Lively.scr`
 3. Right-click the copied .scr file -> Install.
 4. Select `Lively` screensaver in [Windows settings.](https://www.windowscentral.com/how-enable-screen-savers-windows-10)
