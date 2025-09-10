@@ -21,7 +21,7 @@ Chromium rendering engine using CefSharp library.
 
 How to install CefSharp:
 1. Download the `lively_player_cefsharp.zip` plugin from [release page.](https://github.com/rocksdanister/lively/releases)
-2. Extract and copy the Cef` folder into plugin folder `<install_location>/Plugins/`
+2. Extract and copy the `Cef` folder into plugin folder `<install_location>/Plugins/`
 3. Select `Settings -> Wallpaper -> Web Browser -> CefSharp`
 
 #### Some difference between Lively web player from regular browser 
