@@ -19,7 +19,7 @@ If it is missing you can install it by visiting [here.](https://go.microsoft.com
 #### Cef (Chromium Embedded Framework)
 Chromium rendering engine using CefSharp library.
 
-How to install CefSharp:
+How to install CefSharp (only for installer version of Lively):
 1. Download the `lively_player_cefsharp.zip` plugin from [release page.](https://github.com/rocksdanister/lively/releases)
 2. Extract and copy the `Cef` folder into plugin folder `<install_location>/Plugins/`
 3. Select `Settings -> Wallpaper -> Web Browser -> CefSharp`
