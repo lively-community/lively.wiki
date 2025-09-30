@@ -98,3 +98,6 @@ Starting in June 2019 Google blocks logins from CEF based browsers to Google Ser
 
 #### `Lively WndProc` and `Lively WndProc (Input)` window appears on starting the application?
 If you use any third party window manager application such as glazewm create an [ignore rule.](https://github.com/glzr-io/glazewm?tab=readme-ov-file#window-rules)
+
+#### Black square on top left?
+This is a compatibility issue with WindHawk mode [Translucent windows](https://github.com/rocksdanister/lively/issues/2890#issuecomment-3352704643) Add exclusion to mpv.exe and lively.exe in [WindHawk](https://github.com/ramensoftware/windhawk/wiki/Troubleshooting#windhawk-isnt-compatible-with-a-specific-program)
