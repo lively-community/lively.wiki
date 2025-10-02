@@ -27,9 +27,15 @@ Windows store: `%LocalAppData%\Packages\12030rocksdanister.LivelyWallpaper_97hta
 and follow the [manual](https://mpv.io/manual/master/) for mpv commands.
 
 It is also possible to implement [Lively Properties](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#video-player) with mpv commands for real-time customization. 
+
 #### libVlc
 Uses official Vlc player back end.
 
+Download asset `lively_player_libvlc.zip` from latest [release.](https://github.com/rocksdanister/lively-beta/releases)
+
+Extract the archive and copy `libvlc` folder to `<Lively install location>\plugins\`
+
+In settings select Wallpaper -> Video player -> libVlc
 
 #### Vlc
 Uses official Vlc player build.
