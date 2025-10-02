@@ -13,7 +13,7 @@ Currently lively supports these video players:
 
 **Note:** Microsoft Store version of the software only supports the default Mpv player, additional plugin cannot be installed.
 
-#### Mpv
+### Mpv
 This is the **default** and **recommended** player; uses the official mpv player build.
 
 Custom configuration file can be used, create `mpv.conf` file in: 
@@ -30,7 +30,7 @@ and follow the [manual](https://mpv.io/manual/master/) for mpv commands.
 
 It is also possible to implement [Lively Properties](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#video-player) with mpv commands for real-time customization. 
 
-#### libVlc
+### libVlc
 Uses official Vlc player back end.
 
 Download asset `lively_player_libvlc.zip` from latest [release.](https://github.com/rocksdanister/lively-beta/releases)
@@ -41,14 +41,14 @@ In settings select Wallpaper -> Video player -> libVlc
 
 **Note:** This is currently under testing, only available in BETA version of the software.
 
-#### Vlc
+### Vlc
 Uses official Vlc player build.
 
 [Setup instructions](https://youtu.be/8vgrsoBGoHI?t=88)
 
 **Note:** still under development, not recommended.
 
-#### Windows Media Foundation (wmf)
+### Windows Media Foundation (wmf)
 Download latest [release](https://github.com/rocksdanister/lively/releases/download/v2.0.7.0/lively_wmf.zip) and extract the files to `<Lively install location>\plugins\wmf` folder.
 
 In Settings select Wallpaper -> Video player -> wmf
