@@ -11,6 +11,8 @@ Currently lively supports these video players:
 
 <img width="500" src="https://github.com/rocksdanister/lively/assets/17554161/657b1617-ff32-4d1f-84c3-33ce0e397fe2">
 
+**Note: ** Microsoft Store version of the software only supports the default Mpv player, additional plugin cannot be installed.
+
 #### Mpv
 This is the **default** and **recommended** player; uses the official mpv player build.
 
