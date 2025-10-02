@@ -5,6 +5,7 @@ Lively can play any video files as system wallpaper.
 ## Video Player Setup
 Currently lively supports these video players:
 * [Mpv](https://github.com/rocksdanister/lively/wiki/Video-Guide#mpv)
+* [libVlc](https://github.com/rocksdanister/lively/wiki/Video-Guide#libVlc)
 * [Vlc](https://github.com/rocksdanister/lively/wiki/Video-Guide#vlc)
 * [Windows Media Foundation (wmf)](https://github.com/rocksdanister/lively/wiki/Video-Guide#windows-media-foundation-wmf)
 
@@ -26,13 +27,16 @@ Windows store: `%LocalAppData%\Packages\12030rocksdanister.LivelyWallpaper_97hta
 and follow the [manual](https://mpv.io/manual/master/) for mpv commands.
 
 It is also possible to implement [Lively Properties](https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction#video-player) with mpv commands for real-time customization. 
+#### libVlc
+Uses official Vlc player back end.
+
 
 #### Vlc
-Uses official vlc player build.
+Uses official Vlc player build.
 
 [Setup instructions](https://youtu.be/8vgrsoBGoHI?t=88)
 
-(Still under development.)
+**Note:** still under development, not recommended.
 
 #### Windows Media Foundation (wmf)
 Download latest [release](https://github.com/rocksdanister/lively/releases/download/v2.0.7.0/lively_wmf.zip) and extract the files to `<Lively install location>\plugins\wmf` folder.
