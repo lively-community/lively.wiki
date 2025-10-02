@@ -37,6 +37,8 @@ Extract the archive and copy `libvlc` folder to `<Lively install location>\plugi
 
 In settings select Wallpaper -> Video player -> libVlc
 
+**Note:** This is currently under testing, only available in BETA version of the software.
+
 #### Vlc
 Uses official Vlc player build.
 
