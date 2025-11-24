@@ -9,6 +9,8 @@ https://github.com/NowbodyAnybody/Lively-Audio-Visualizer
 
 https://github.com/rocksdanister/WebGL-Fluid-Simulation
 
+https://github.com/brkeejp/lively-gradient-ribbons
+
 #### Lively system information API demo
 https://github.com/rocksdanister/system-stats-wallpaper
 
