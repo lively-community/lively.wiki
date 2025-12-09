@@ -33,7 +33,7 @@ It is also possible to implement [Lively Properties](https://github.com/rocksdan
 ### libVlc
 Uses official Vlc player back end.
 
-Download asset `lively_player_libvlc.zip` from latest [release.](https://github.com/rocksdanister/lively-beta/releases)
+Download asset `lively_player_libvlc.zip` from latest [release.](https://github.com/rocksdanister/lively-beta/releases/download/v2.2.1.2/lively_player_libvlc.zip)
 
 Extract the archive and copy `libvlc` folder to `<Lively install location>\plugins\`
 
