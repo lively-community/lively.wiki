@@ -87,6 +87,8 @@ If performance is too slow make sure to change the gpu in windows/driver control
 * `<install_location>/Plugins/Cef/Lively.PlayerCefSharp.exe`
 * `<install_location>/Plugins/Mpv/mpv.exe`
 
+[Discussion](https://github.com/rocksdanister/lively/discussions/3057)
+
 #### Desktop Window Manager(DWM) high cpu usage?
 If you have multiple monitors, make sure they are all connected and using the same gpu.
 
