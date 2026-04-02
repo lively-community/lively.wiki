@@ -1,9 +1,7 @@
 #### Programmer
 For how to build lively and project structure check [Building Instructions.](https://github.com/rocksdanister/lively/wiki/Building)
 
-Before starting code work make a github issue and discuss it with the maintainers.
-
-Contributors will be required to sing CLA.
+Before starting code work make a github issue and discuss it with the maintainers, contributors will be required to sign CLA.
 
 Fully AI generated submissions will not be accepted.
 
