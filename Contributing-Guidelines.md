@@ -3,7 +3,7 @@ For how to build lively and project structure check [Building Instructions.](htt
 
 Before starting code work make a github issue and discuss it with the maintainers.
 
-While AI assist is fine but entirely AI generated submissions without effort will not be accepted.
+Fully AI generated submissions will not be accepted.
 
 #### Designer
 If you have UI/UX suggestions or mockups then create a [issue.](https://github.com/rocksdanister/lively/issues)
