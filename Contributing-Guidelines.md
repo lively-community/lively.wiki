@@ -3,6 +3,8 @@ For how to build lively and project structure check [Building Instructions.](htt
 
 Before starting code work make a github issue and discuss it with the maintainers.
 
+Contributors will be required to sing [CLA.](https://cla-assistant.io/rocksdanister/lively)
+
 Fully AI generated submissions will not be accepted.
 
 #### Designer
