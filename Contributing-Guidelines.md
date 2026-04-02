@@ -9,3 +9,5 @@ If you have UI/UX suggestions or mockups then create a [issue.](https://github.c
 #### Localization
 Help translate Lively to more languages, [learn more..](https://crwd.in/lively-wallpaper)
 
+#### Note
+Please do not submit AI generated code.
