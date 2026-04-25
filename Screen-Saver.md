@@ -13,7 +13,13 @@ In the Microsoft Store version, the Lively app must run in the background for sc
 
 Lively screensavers can be setup in several ways, follow any one of the following methods.
 
-#### 1. Windows Screensaver file
+#### 1. Built-in Screensaver manager
+Navigate to Settings -> Screensaver and follow the instructions.
+
+<img width="450" src="https://github.com/user-attachments/assets/cf46ed06-a4f2-4584-b16e-9874ff84a8e0" />
+
+
+#### 2. Windows Screensaver file
 1. Download the screensaver file [lively_utility_screensaver.zip](https://github.com/rocksdanister/lively/releases/download/v2.2.0.0/lively_utility_screensaver.zip)
 2. Extract the zip, copy the .scr file to `C:\Windows\Lively.scr`
 3. Right-click the copied .scr file -> Install.
@@ -29,7 +35,7 @@ Lively screensavers can be setup in several ways, follow any one of the followin
 
 Some third party Anti-Virus software may flag the file, it is [False-Positive.](https://github.com/rocksdanister/lively/discussions/1504)
 
-#### 2. Command Line / Shortcut
+#### 3. Command Line / Shortcut
 You can also start the screensaver using command line control/autohotkey shortcut.
 
 **Instructions:**
