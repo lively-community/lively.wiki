@@ -14,7 +14,7 @@ In the Microsoft Store version, the Lively app must run in the background for sc
 Lively screensavers can be setup in several ways, follow any one of the following methods.
 
 #### 1. Built-in Screensaver manager
-Navigate to Settings -> Screensaver and follow the instructions.
+For Microsoft Store navigate to Settings -> Screensaver and follow the instructions.
 
 <img width="450" src="https://github.com/user-attachments/assets/cf46ed06-a4f2-4584-b16e-9874ff84a8e0" />
 
