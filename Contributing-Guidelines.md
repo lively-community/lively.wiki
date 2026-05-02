@@ -1,7 +1,9 @@
 #### Programmer
 For how to build lively and project structure check [Building Instructions.](https://github.com/rocksdanister/lively/wiki/Building)
 
-Before starting code work make a github issue and discuss it with the maintainers, contributors will be required to sign CLA.
+1. Open an issue first to discuss your proposed changes with the maintainers.
+2. Follow the existing code style and limit your changes strictly to files relevant to your contribution.
+3. Contributors will be required to sign CLA (Contributor License Agreement) for the code to be merged.
 
 Fully AI generated submissions will not be accepted.
 
