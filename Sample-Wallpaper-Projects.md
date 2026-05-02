@@ -22,6 +22,9 @@ https://github.com/Gabrz/lively-alve
 #### Shadertoy.com shader port with interaction
 https://github.com/rocksdanister/shadertoy-heartfelt
 
+#### Photorealistic real-time 3-D Earth
+https://github.com/vvanhee/earth-wallpaper
+
 #### Webpage Video
 https://github.com/rocksdanister/lively/wiki/Web-Guide-VI-:-Webpage-Video-Support
 
