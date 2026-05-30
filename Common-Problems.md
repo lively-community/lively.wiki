@@ -102,5 +102,5 @@ Starting in June 2019 Google blocks logins from CEF based browsers to Google Ser
 If you use any third party window manager application such as glazewm create an [ignore rule.](https://github.com/glzr-io/glazewm?tab=readme-ov-file#window-rules)
 
 #### Black square on top left?
-This is a compatibility issue with [WindHawk plugin.](https://github.com/rocksdanister/lively/issues/2890#issuecomment-3352704643) 
+This is a compatibility issue with [WindHawk plugin](https://github.com/rocksdanister/lively/issues/2890#issuecomment-3352704643) or other Windows modifying utility.
 Add exclusion to mpv.exe and lively.exe in [WindHawk settings](https://github.com/ramensoftware/windhawk/wiki/Troubleshooting#windhawk-isnt-compatible-with-a-specific-program)
