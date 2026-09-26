@@ -44,20 +44,13 @@ Most class libraries use .NET Standard 2.0 for compatibility.
 
 Some plugins may use .NET Framework 4.7.2 to reduce build size.
 
-#### External projects
-
-[Video player (Mpv)](https://mpv.io/installation/)
-
-### Create wallpaper plugin
-Implement [IWallpaper](https://github.com/rocksdanister/lively/blob/core-separation/src/Lively/Lively/Core/IWallpaper.cs) and add it to [IWallpaperPluginFactory.](https://github.com/rocksdanister/lively/blob/core-separation/src/Lively/Lively/Factories/IWallpaperPluginFactory.cs)
-
 ### Build Process
 
 Installer (x64):
 
 1. Set [IsMsixRelease](https://github.com/rocksdanister/lively/blob/core-separation/src/Lively/Lively.UI.WinUI/Directory.Build.props) in Build.props to false.
 2. Include default wallpaper in 'Lively\Bundle\Wallpapers\' and theme 'Lively\Bundle\Themes\' folder in filename 0.zip,1.zip..etc
-3. Download [mpv player x86](https://sourceforge.net/projects/mpv-player-windows/files/) and place in  `Lively/Plugins/Mpv` folder.
+3. Download [mpv player x64](https://sourceforge.net/projects/mpv-player-windows/files/) and place in  `Lively/Plugins/Mpv` folder.
 4. Publish win10-x64 build of [Lively UI](https://github.com/rocksdanister/lively/tree/core-separation/src/Lively/Lively.UI.WinUI) with Frame-work dependent (installer will install runtime on host system.) setting and copy to `Lively/Plugins/UI/`
 5. Publish win-x64 build of [Lively core](https://github.com/rocksdanister/lively/tree/core-separation/src/Lively/Lively) with `Frame-work dependent` setting (visual studio will copy bundle and plugins to output.)
 7. Package using [Inno installer script.](https://github.com/rocksdanister/lively/tree/core-separation/src/installer)
