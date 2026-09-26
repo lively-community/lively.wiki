@@ -60,7 +60,7 @@ Microsoft store:
 2. Same as installer.
 3. Same as installer.
 4. Publish win-x64 build of [Lively core](https://github.com/rocksdanister/lively/tree/core-separation/src/Lively/Lively) with `Frame-work included` setting.
-5. Copy (5) output to `Lively.UI.WinUI\Build` folder.
+5. Copy (4) output to `Lively.UI.WinUI\Build` folder.
 6. Package and publish `Lively.UI.WinUI` into msix.
 7. Copy the msix file into src folder and convert to msixbundle file by using cmd:
-``` "C:\Program Files (x86)\Windows Kits\10\bin\10.0.18362.0\x86\MakeAppx.exe" bundle /d "C:\src" /p C:\dest\out.msixbundle```
+``` "C:\Program Files (x86)\Windows Kits\10\bin\10.0.19041.0\x86\MakeAppx.exe" bundle /d "C:\src" /p C:\dest\out.msixbundle```
