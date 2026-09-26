@@ -1,1 +1,0 @@
-Lively can play online video streams as wallpaper (by default uses the browser.)
