@@ -2,7 +2,6 @@
 * [Home][home]
 * [Getting Started][setup]
 * [Video Wallpaper][video]
-* [Streaming Wallpaper][y-tube]
 * [Application Wallpaper][app-wallpaper]
 * [GIF Wallpaper][gif]
 * Web Wallpaper
@@ -28,7 +27,6 @@
 [home]: https://github.com/rocksdanister/lively/wiki
 [setup]: https://github.com/rocksdanister/lively/wiki/Getting-Started
 [video]: https://github.com/rocksdanister/lively/wiki/Video-Guide
-[y-tube]: https://github.com/rocksdanister/lively/wiki/Streaming-Wallpaper
 [gif]: https://github.com/rocksdanister/lively/wiki/GIF-Guide
 [web_player]: https://github.com/rocksdanister/lively/wiki/Web-Player
 [web_video]: https://github.com/rocksdanister/lively/wiki/Web-Guide-VI-:-Webpage-Video-Support
