@@ -32,10 +32,11 @@ Lively's own wallpaper plugin programs are designed to close themselves in the e
 * `Lively.Models` - Data models shared between projects.
 * `Lively.Common` - Helper functions and constants shared between projects.
 * `Lively.Common.Services` - Commonly used services shared between projects.
+* `Lively.UI.Shared` - Shared project with common UI code.
 * `Lively.UI.WinUI` - Primary UI front-end.
 * `Lively.Grpc.Common` - Grpc classes and proto files.
 * `Lively.Grpc.Client` - Client library used to interact with the core.
-* `Lively.ML` - ML library (Example: Depth wallpaper.)
+* `Lively.ML` - Machine Learning library (Example: Depth wallpaper.)
 * `Lively.Player.Vlc` - libVLC media wallpaper player.
 * `Lively.Player.WebView2` - WebView2 html wallpaper player.
 * `Lively.Player.CefSharp` - CefSharp html wallpaper player.
