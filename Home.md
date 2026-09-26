@@ -13,7 +13,6 @@
 * [Screen Saver][screen_saver]
 * [Performance][perf]
 * [Command Line Controls][cmd]
-* [Taskbar Customization][_taskbar]
 * [Theme][theme]
 * [Differences Between Distributions][dist_diff]
 * [Common Problems][problems]
@@ -35,7 +34,6 @@
 [perf]: https://github.com/rocksdanister/lively/wiki/Performance
 [theme]: https://github.com/rocksdanister/lively/wiki/UI-Theme
 [cmd]: https://github.com/rocksdanister/lively/wiki/Command-Line-Controls
-[_taskbar]: https://github.com/rocksdanister/lively/wiki/Taskbar
 [problems]: https://github.com/rocksdanister/lively/wiki/Common-Problems
 [build]: https://github.com/rocksdanister/lively/wiki/Building
 [pull-request]: https://github.com/rocksdanister/lively/wiki/Contributing-Guidelines
