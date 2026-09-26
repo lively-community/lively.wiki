@@ -9,7 +9,6 @@
   * [Interaction][web_interaction]
   * [System Data][web_sysinfo]
   * [Web Video][web_video]
-  * [Shader][web_shader]
 * [Machine Learning][ml]
 * [Screen Saver][screen_saver]
 * [Performance][perf]
@@ -31,7 +30,6 @@
 [web_player]: https://github.com/rocksdanister/lively/wiki/Web-Player
 [web_video]: https://github.com/rocksdanister/lively/wiki/Web-Guide-VI-:-Webpage-Video-Support
 [web_sysinfo]: https://github.com/rocksdanister/lively/wiki/Web-Guide-V-:-System-Data
-[web_shader]: https://github.com/rocksdanister/lively/wiki/Web-Guide-III-:-Shaders
 [web_interaction]: https://github.com/rocksdanister/lively/wiki/Web-Guide-IV-:-Interaction
 [screen_saver]: https://github.com/rocksdanister/lively/wiki/Screen-Saver
 [perf]: https://github.com/rocksdanister/lively/wiki/Performance
