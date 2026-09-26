@@ -50,3 +50,25 @@ Some plugins may use .NET Framework 4.7.2 to reduce build size.
 
 ### Create wallpaper plugin
 Implement [IWallpaper](https://github.com/rocksdanister/lively/blob/core-separation/src/Lively/Lively/Core/IWallpaper.cs) and add it to [IWallpaperPluginFactory.](https://github.com/rocksdanister/lively/blob/core-separation/src/Lively/Lively/Factories/IWallpaperPluginFactory.cs)
+
+### Build Process
+
+Installer (x64):
+
+1. Set [IsMsixRelease](https://github.com/rocksdanister/lively/blob/core-separation/src/Lively/Lively.UI.WinUI/Directory.Build.props) in Build.props to false.
+2. Include default wallpaper in 'Lively\Bundle\Wallpapers\' and theme 'Lively\Bundle\Themes\' folder in filename 0.zip,1.zip..etc
+3. Download [mpv player x86](https://sourceforge.net/projects/mpv-player-windows/files/) and place in  `Lively/Plugins/Mpv` folder.
+4. Publish win10-x64 build of [Lively UI](https://github.com/rocksdanister/lively/tree/core-separation/src/Lively/Lively.UI.WinUI) with Frame-work dependent (installer will install runtime on host system.) setting and copy to `Lively/Plugins/UI/`
+5. Publish win-x64 build of [Lively core](https://github.com/rocksdanister/lively/tree/core-separation/src/Lively/Lively) with `Frame-work dependent` setting (visual studio will copy bundle and plugins to output.)
+7. Package using [Inno installer script.](https://github.com/rocksdanister/lively/tree/core-separation/src/installer)
+
+Microsoft store:
+1. Set [IsMsixRelease](https://github.com/rocksdanister/lively/blob/core-separation/src/Lively/Lively.UI.WinUI/Directory.Build.props) in Build.props to true.
+2. Same as installer.
+3. Same as installer.
+4. Same as installer.
+5. Publish win-x64 build of [Lively core](https://github.com/rocksdanister/lively/tree/core-separation/src/Lively/Lively) with `Frame-work included` setting.
+6. Copy (5) output to `Lively.UI.WinUI\Build` folder.
+7. Package and publish `Lively.UI.WinUI` into msix.
+8. Copy the msix file into src folder and convert to msixbundle file by using cmd:
+``` "C:\Program Files (x86)\Windows Kits\10\bin\10.0.18362.0\x86\MakeAppx.exe" bundle /d "C:\src" /p C:\dest\out.msixbundle```
