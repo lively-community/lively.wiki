@@ -20,7 +20,6 @@
 * [Contributing Guidelines][pull-request]
 * [Wallpaper Tutorials][wp_tut]
   * [Sample Projects][wp_sample]
-  * [Video Tutorials][vid_tut]
 
 [home]: https://github.com/rocksdanister/lively/wiki
 [setup]: https://github.com/rocksdanister/lively/wiki/Getting-Started
@@ -41,5 +40,4 @@
 [dist_diff]: https://github.com/rocksdanister/lively/wiki/Differences-Between-Distributions
 [app-wallpaper]: https://github.com/rocksdanister/lively/wiki/Application-Wallpaper
 [wp_tut]: https://github.com/rocksdanister/lively/wiki/Wallpaper-Tutorials
-[vid_tut]: https://github.com/rocksdanister/lively/wiki/Video-Tutorials
 [ml]: https://github.com/rocksdanister/lively/wiki/Machine-Learning
