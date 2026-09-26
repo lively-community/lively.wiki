@@ -35,6 +35,11 @@ Lively's own wallpaper plugin programs are designed to close themselves in the e
 * `Lively.UI.WinUI` - Primary UI front-end.
 * `Lively.Grpc.Common` - Grpc classes and proto files.
 * `Lively.Grpc.Client` - Client library used to interact with the core.
+* `Lively.ML` - ML library (Example: Depth wallpaper.)
+* `Lively.Player.Vlc` - libVLC media wallpaper player.
+* `Lively.Player.WebView2` - WebView2 html wallpaper player.
+* `Lively.Player.CefSharp` - CefSharp html wallpaper player.
+* `Lively.Player.Wmf` - Windows Media Foundation media wallpaper player.
 * `Lively.Utility.ConsoleDemo` - Sample console project using `Lively.Grpc.Client` library.
 * `Lively.Utility.Watchdog` - Program that monitors and cleans up resources in the event Lively core crashes unexpectedly.
 * `Lively.Utility.Screensaver` - [Screensaver](https://github.com/rocksdanister/lively/wiki/Screen-Saver) utility.
