@@ -17,10 +17,12 @@ The wallpaper player plugins are also separate projects and has no dependency on
 
 Plugins are structured in the Core folder as follows:
 * ../Plugins/UI
-* ../Plugins/Wv2
+* ../Plugins/WebView2
+* ../Plugins/Mpv
 * ../Plugins/Cef
 * ../Plugins/Wmf
-* ../Plugins/Mpv
+* ../Plugins/Vlc
+* ../Plugins/Libvlc
 * ../Plugins/Watchdog
 
 Create a `Plugins` folder inside the Core project, build and copy the required plugin (for basic functioning Cef, Mpv, UI and Watchdog is recommended) there - the core project will copy it to output during build.
@@ -58,7 +60,8 @@ Installer (x64):
 2. Include default wallpaper in `Lively\Bundle\Wallpapers\` and theme `Lively\Bundle\Themes\` folder in filename 0.zip,1.zip..etc
 3. Download [mpv player x64](https://sourceforge.net/projects/mpv-player-windows/files/) and place in  `Lively/Plugins/Mpv` folder.
 4. Publish win10-x64 build of [Lively UI](https://github.com/rocksdanister/lively/tree/core-separation/src/Lively/Lively.UI.WinUI) with Frame-work dependent (installer will install runtime on host system.) setting and copy to `Lively/Plugins/UI/`
-5. Publish win-x64 build of [Lively core](https://github.com/rocksdanister/lively/tree/core-separation/src/Lively/Lively) with `Frame-work dependent` setting (visual studio will copy bundle and plugins to output.)
+5. For beta build set `Constants.ApplicationType.IsTestBuild` to `true`.
+6. Publish win-x64 build of [Lively core](https://github.com/rocksdanister/lively/tree/core-separation/src/Lively/Lively) with `Frame-work dependent` setting (visual studio will copy bundle and plugins to output.)
 7. Package using [Inno installer script.](https://github.com/rocksdanister/lively/tree/core-separation/src/installer)
 
 Microsoft store:
