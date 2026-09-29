@@ -15,15 +15,17 @@ The Core (Lively project) is a wpf project and has no dependency on the main UI 
 
 The wallpaper player plugins are also separate projects and has no dependency on Core or UI project.
 
-Plugins are structured in the Core folder as follows:
+Plugins are structured in the Core folder as follows (Required):
 * ../Plugins/UI
 * ../Plugins/WebView2
 * ../Plugins/Mpv
+* ../Plugins/Watchdog
+
+Optional plugins:
 * ../Plugins/Cef
 * ../Plugins/Wmf
 * ../Plugins/Vlc
 * ../Plugins/Libvlc
-* ../Plugins/Watchdog
 
 Create a `Plugins` folder inside the Core project, build and copy the required plugin (for basic functioning Cef, Mpv, UI and Watchdog is recommended) there - the core project will copy it to output during build.
 
